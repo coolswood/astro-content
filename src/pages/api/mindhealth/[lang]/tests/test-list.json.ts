@@ -131,7 +131,7 @@ export const GET: APIRoute = async ({ params }) => {
         {
           id: 'anxiety',
           title: constants.anxiety,
-          color: '#FFBC97',
+          color: '#00BEFB',
           levels: {
             44: {
               title: anxiety.result.normal.title,
@@ -173,7 +173,7 @@ export const GET: APIRoute = async ({ params }) => {
         {
           id: 'sdvg',
           title: constants.sdvg,
-          color: '#00BEFB',
+          color: '#FFBC97',
           levels: {
             30: {
               title: sdvg.result.low.title,
@@ -219,7 +219,7 @@ export const GET: APIRoute = async ({ params }) => {
         {
           id: 'hopeless',
           title: constants.hopelessness,
-          color: '#9B9B9B',
+          color: '#F46181',
           levels: {
             9: {
               title: hopelessness.result.positive.title,
@@ -242,7 +242,7 @@ export const GET: APIRoute = async ({ params }) => {
         {
           id: 'burnout',
           title: constants.burnout,
-          color: '#F46181',
+          color: '#90AEE9',
           levels: {
             32: {
               title: burnout.result.low.title,
@@ -307,7 +307,7 @@ export const GET: APIRoute = async ({ params }) => {
         {
           id: 'bipolar',
           title: constants.bipolar,
-          color: '#90AEE9',
+          color: '#9B9B9B',
           levels: {
             5: {
               title: bipolar.result.normal.title,
