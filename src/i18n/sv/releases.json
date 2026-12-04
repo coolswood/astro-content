@@ -1,5 +1,36 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Nu finns värme – en mätare för självvård: du samlar värme genom att skriva i dagboken, logga humör, göra andningsövningar och andra nyttiga aktiviteter. Värmen försvinner aldrig och låser upp nya utseenden till gåsen.",
+      "Korten för de psykologiska testen har fått ett nytt designutseende.",
+      "Supportchatten kommer ihåg hela konversationen: när du scrollar upp laddas tidigare meddelanden in. Vi har även åtgärdat problemet där bilder och ljud försvann för användare i Ukraina."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "Köpknappen i dagbokens introduktion fungerar igen, och misslyckade betalningar i rubel förbrukar inte längre provperioden.",
+      "Appens sidor följer nu återigen appens tema, och dagbokens kalender öppnas i den vanliga veckovyn.",
+      "Återställning av köp sker nu automatiskt när du loggar in på ditt konto."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Vi har fixat uppstarten på iOS 17 och senare: i versionerna 5.22.0–5.24.3 kraschade appen direkt vid öppning."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
