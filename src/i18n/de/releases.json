@@ -1,13 +1,44 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Wärme ist da – Ihr neuer Selbstfürsorge-Zähler: Sammeln Sie Wärme durch Tagebucheinträge, das Tracking Ihres Befindens, Atemübungen und andere hilfreiche Aktivitäten. Die Wärme verfällt nicht, sondern schaltet neue Outfits für die Gans frei.",
+      "Die Karten der psychologischen Tests wurden in einem neuen Design gestaltet.",
+      "Der Support-Chat speichert nun den gesamten Verlauf: Beim Hochscrollen werden ältere Nachrichten geladen. Zudem wurde das Problem behoben, durch das Bilder und Töne bei Nutzern in der Ukraine nicht angezeigt wurden."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "Die Kauf-Schaltfläche im Tagebuch-Tutorial funktioniert wieder, und fehlgeschlagene Zahlungen in Rubel verbrauchen nun nicht mehr den Testzeitraum.",
+      "Die App-Seiten sind nun wieder einheitlich im App-Design gestaltet, und der Kalender des Tagebuchs öffnet sich wieder in der gewohnten Wochenansicht.",
+      "Der Wiederherstellungsprozess für Käufe läuft nach dem Login nun automatisch ab."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Der Start auf iOS 17 und neuer wurde behoben: In den Versionen 5.22.0–5.24.3 stürzte die App beim Öffnen sofort ab."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
     ],
     "notes": [
-      "Wir haben die Tagebücher aktualisiert: Wochenkalender, Einträge und Einstellungen befinden sich nun auf einer Seite, und Einträge können per Swipe gelöscht werden.",
-      "Auf dem Bildschirm „Ruhe“ gibt es jetzt die Kachel „Aktivitäten“.",
-      "Ein Absturz unter iOS bei der Textauswahl wurde behoben, zudem wurden Wasserzeichen und Überschriften in den Wellness-Bereichen korrigiert."
+      "Die Tagebücher wurden aktualisiert: Wochenkalender, Eintragskarten und Einstellungen befinden sich nun auf einer Seite, und Einträge können per Swipe gelöscht werden.",
+      "Auf dem Bildschirm „Ruhe“ gibt es nun die Kachel „Aktivitäten“.",
+      "Ein Absturz auf iOS beim Markieren von Text wurde behoben, zudem wurden Wasserzeichen und Überschriften in den Wellness-Bereichen korrigiert."
     ]
   },
   {
@@ -16,9 +47,9 @@
       "2043"
     ],
     "notes": [
-      "Die Tagebuch-Statistik wurde aktualisiert: Der neue Bildschirm „Ihr Fortschritt“ zeigt die Verteilung der Einträge auf die 4 Tagebücher, Ihr bevorzugtes Tagebuch, Ihr Angstniveau sowie die Dynamik der Einträge der letzten Woche.",
-      "Fehler bei der Zahlung via SBP behoben: Falls die Bank nach dem Klicken auf „Bezahlen“ nicht automatisch geöffnet wird, geht die Zahlung nicht mehr verloren – Sie können zur Bankenliste zurückkehren und den Vorgang abschließen.",
-      "Zahlungen in Rubel erfordern nun eine Anmeldung im Konto."
+      "Die Tagebuch-Statistik wurde aktualisiert: Der neue Bildschirm „Ihr Fortschritt“ zeigt die Verteilung der Einträge auf die 4 Tagebücher, Ihr liebstes Tagebuch, Ihr Angstniveau sowie die Dynamik der Einträge der letzten Woche.",
+      "Die Zahlung via SBP wurde korrigiert: Falls die Bank nach dem Klick auf „Bezahlen“ nicht automatisch geöffnet wird, geht die Zahlung nicht mehr verloren – Sie können zur Bankenliste zurückkehren und den Vorgang abschließen.",
+      "Zahlungen in Rubel erfordern nun einen Login."
     ]
   },
   {
@@ -29,8 +60,8 @@
     ],
     "notes": [
       "Premium ist jetzt mit nur wenigen Klicks abschließbar – sogar ohne Registrierung.",
-      "KI-Dialoge funktionieren ohne Anmeldung, sofern Premium bereits aktiviert ist; nach der Anmeldung werden alle Daten in Ihr Konto übertragen.",
-      "Alle psychologischen Tests sind nun kostenlos verfügbar."
+      "KI-Dialoge funktionieren auch ohne Login, sofern Premium bereits aktiviert wurde; nach dem Login werden alle Daten mit dem Konto verknüpft.",
+      "Alle psychologischen Tests sind ab sofort kostenlos."
     ]
   },
   {
@@ -39,9 +70,9 @@
       "1785"
     ],
     "notes": [
-      "Der helle Modus ist nun in der warmen Farbpalette des neuen Designs gestaltet.",
+      "Das helle Design ist nun in der warmen Farbpalette des neuen Designs gehalten.",
       "Die Home-Widgets für die Tagesreihen wurden komplett überarbeitet: mit sauberem Layout und einer präzisen Zählung der Streaks.",
-      "Fehler im Tagebuch behoben: Schnelle Bearbeitungen und das Hinzufügen von Fotos führen nicht mehr zu Abstürzen."
+      "Das Tagebuch wurde stabilisiert: Schnelle Bearbeitungen und das Hinzufügen von Fotos führen nicht mehr zu Fehlern."
     ]
   },
   {
@@ -50,8 +81,8 @@
       "1621"
     ],
     "notes": [
-      "Abstürze beim Öffnen unter iOS 15–17 wurden behoben.",
-      "Login via Apple und Push-Benachrichtigungen wurden wiederhergestellt."
+      "Abstürze beim Öffnen auf iOS 15–17 wurden behoben.",
+      "Der Login via Apple und die Push-Benachrichtigungen wurden wiederhergestellt."
     ]
   },
   {
@@ -60,9 +91,9 @@
       "1611"
     ],
     "notes": [
-      "Die Skala zur Einschätzung des Befindens wurde in drei Stufen unterteilt – „Gut“, „Ausgezeichnet“ und „Ideal“ – und mit neuen Illustrationen ergänzt.",
-      "Die Login- und Onboarding-Bildschirme wurden aktualisiert: warmer Hintergrund, ein neuer Apple-Login-Button und frische Icons für die Bereiche.",
-      "Fehler bei der Abonnement-Bestätigung behoben: Der Kaufbeleg geht bei instabiler Internetverbindung nicht mehr verloren und das Abo wird automatisch aktiviert."
+      "Die Skala zur Einschätzung der Erholung wurde in drei Stufen unterteilt – „Gut“, „Ausgezeichnet“ und „Ideal“ – und mit neuen Illustrationen ergänzt.",
+      "Die Login- und Onboarding-Bildschirme wurden aktualisiert: ein warmer Hintergrund, ein neuer Apple-Login-Button und frische Icons für die Bereiche.",
+      "Die Abonnement-Bestätigung wurde behoben: Der Kaufbeleg geht bei instabiler Verbindung nicht mehr verloren und wird automatisch aktiviert."
     ]
   },
   {
@@ -71,9 +102,9 @@
       "1590"
     ],
     "notes": [
-      "Die Skala zur Einschätzung des Befindens wurde in drei Stufen unterteilt – „Gut“, „Ausgezeichnet“ und „Perfekt“ – und mit neuen Illustrationen ergänzt.",
-      "Die Login- und Onboarding-Bildschirme wurden aktualisiert: warmer Hintergrund, ein neuer Apple-Login-Button und frische Icons für die Bereiche.",
-      "Fehler bei der Abonnement-Bestätigung behoben: Der Kaufbeleg geht bei instabiler Verbindung nicht mehr verloren und wird automatisch aktiviert."
+      "Die Skala zur Einschätzung der Erholung wurde in drei Stufen unterteilt – „Gut“, „Ausgezeichnet“ und „Ideal“ – und mit neuen Illustrationen ergänzt.",
+      "Die Login- und Onboarding-Bildschirme wurden aktualisiert: ein warmer Hintergrund, ein neuer Apple-Login-Button und frische Icons für die Bereiche.",
+      "Die Abonnement-Bestätigung wurde behoben: Der Kaufbeleg geht bei instabiler Verbindung nicht mehr verloren und wird automatisch aktiviert."
     ]
   },
   {
@@ -82,8 +113,8 @@
       "1482"
     ],
     "notes": [
-      "Die Lerngeschichten wurden korrigiert: Slides ohne Video zeigen nun wieder ein Smartphone-Mockup mit Screenshot an, und auf kleineren Bildschirmen wird nichts mehr abgeschnitten.",
-      "Der Coping-Bildschirm ist nun in allen App-Sprachen verfügbar."
+      "Die Lerngeschichten wurden behoben: Slides ohne Video zeigen nun wieder ein Smartphone-Mockup mit einem Screenshot an, und auf kleineren Bildschirmen wird nichts mehr abgeschnitten.",
+      "Der Coping-Bildschirm ist nun in allen Sprachen der App verfügbar."
     ]
   },
   {
@@ -92,9 +123,9 @@
       "1449"
     ],
     "notes": [
-      "Rückerstattungen für Abonnements können direkt über den Support-Chat beantragt werden, ohne eine separate E-Mail schreiben zu müssen; während der Testphase ist die Kündigung nun in nur wenigen Schritten möglich.",
-      "Die Kursseiten und die Kursübersicht wurden aktualisiert; die Kopfzeilen der internen Bildschirme wurden gemäß dem neuen Layout vereinheitlicht.",
-      "Die „Reflexion“-Bildschirme haben nun einen warmen Hintergrund; Inhalte werden bei einer schwachen Internetverbindung jetzt zuverlässiger geladen."
+      "Rückerstattungen für Abonnements können direkt im Support-Chat beantragt werden, ohne eine E-Mail schreiben zu müssen; die Kündigung während der Testphase erfolgt in nur wenigen Schritten.",
+      "Die Kursseiten und die Kursübersicht wurden aktualisiert; die Kopfzeilen der internen Bildschirme haben nun ein einheitliches Design.",
+      "Die „Reasoning“-Bildschirme haben nun einen warmen Hintergrund; Inhalte werden bei schwacher Internetverbindung zuverlässiger geladen."
     ]
   },
   {
@@ -103,9 +134,9 @@
       "1305"
     ],
     "notes": [
-      "Das Hinzufügen von Gefühlen, die Coping-Karten und die PIN-Code-Funktion sind nun für alle kostenlos – ein Abonnement ist dafür nicht mehr erforderlich.",
-      "Das Design wurde aktualisiert: ein neuer „Zurück“-Chevron auf allen Bildschirmen, frische Kopfzeilen für die Bereiche sowie für die Schlafgeräusche und neue Farben für die Stories und den Player.",
-      "Weiße Blitze beim Wechsel in den Dark Mode wurden behoben; das Deaktivieren der automatischen Verlängerung führt nicht mehr zum sofortigen Entzug des Zugangs vor Ende des bereits bezahlten Zeitraums."
+      "Das Hinzufügen von Gefühlen, die Coping-Karten und der PIN-Code sind nun für alle kostenlos – ein Abonnement ist dafür nicht mehr erforderlich.",
+      "Das Design wurde aktualisiert: ein neuer „Zurück“-Chevron auf allen Bildschirmen, frische Kopfzeilen für die Bereiche sowie für den Schlaf-Sound-Bildschirm und neue Farben für die Geschichten und den Player.",
+      "Weiße Blitze beim Wechsel zum Dark Mode wurden behoben; das Stornieren der automatischen Verlängerung führt nicht mehr dazu, dass der Zugriff vor Ende des bezahlten Zeitraums entzogen wird."
     ]
   },
   {
@@ -272,7 +303,7 @@
       "593"
     ],
     "notes": [
-      "Das Ausfüllen des Gedankentagebuchs fühlt sich jetzt wie eine Therapiesitzung an. Im „Empathischen Dialog“ können Sie einfach in Ihren eigenen Worten erzählen, was passiert ist – Ihr Assistent wird Sie sanft leiten und die notwendigen Schritte im Tagebuch automatisch für Sie ausfüllen. So können Sie sich ganz auf Ihre Erinnerungen, Gedanken und Gefühle konzentrieren, ohne sich um die Struktur des Tagebuchs kümmern zu müssen."
+      "Das Ausfüllen des Gedankentagebuchs fühlt sich jetzt fast wie eine Therapiesitzung an. Im „Einfühlsamen Dialog“ können Sie einfach in Ihren eigenen Worten erzählen, was passiert ist – Ihr Assistent wird Sie sanft leiten und die notwendigen Schritte im Tagebuch automatisch für Sie ausfüllen. So können Sie sich ganz auf Ihre Erinnerungen, Gedanken und Gefühle in diesem Moment konzentrieren, ohne sich mit der Struktur des Tagebuchs aufhalten zu müssen."
     ]
   },
   {
@@ -311,7 +342,7 @@
       "587"
     ],
     "notes": [
-      "Großes Update für den KI-Assistenten! Die Analyse ist jetzt erst der Anfang. Wir haben einen interaktiven Dialog hinzugefügt: Besprechen Sie Ihre Erkenntnisse und führen Sie psychologische Übungen unter der einfühlsamen Anleitung der künstlichen Intelligenz durch. Dies ist erst der erste Schritt zu einer völlig neuen Ebene der Unterstützung!"
+      "Ein großes Update für den KI-Assistenten! Die Analyse ist jetzt erst der Anfang. Wir haben einen interaktiven Dialog hinzugefügt: Besprechen Sie Ihre Erkenntnisse und führen Sie psychologische Übungen unter der einfühlsamen Anleitung der künstlichen Intelligenz durch. Dies ist erst der erste Schritt zu einer völlig neuen Ebene der Unterstützung!"
     ]
   },
   {
@@ -392,7 +423,7 @@
       "574"
     ],
     "notes": [
-      "Entdecken Sie den neuen Bereich in den Übungen – Atemtechniken! 🧘‍♂️ Sie helfen Ihnen, Stress abzubauen, mit Panik umzugehen oder im Gegenteil, neue Energie zu tanken! ⚡️"
+      "Neu in den Übungen: Atemübungen! 🧘‍♂️ Sie helfen Ihnen dabei, Stress abzubauen, Panik zu bewältigen oder im Gegenteil, neue Energie zu tanken! ⚡️"
     ]
   },
   {
@@ -419,7 +450,7 @@
       "570"
     ],
     "notes": [
-      "Gute Nachrichten: Wir haben beschlossen, die App noch zugänglicher zu machen! Ab heute werden wir mehr Premium-Optionen für die kostenlose Nutzung freischalten. Wir beginnen mit den Entspannungsklängen: Der Sleep-Timer ist ab sofort dauerhaft kostenlos!"
+      "Gute Nachrichten: Wir möchten die App noch zugänglicher machen! Ab heute werden wir mehr Premium-Optionen für die kostenlose Nutzung freischalten. Wir beginnen mit den Entspannungsklängen: Der Sleep-Timer ist ab sofort dauerhaft kostenlos!"
     ]
   },
   {

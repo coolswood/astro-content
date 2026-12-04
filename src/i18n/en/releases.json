@@ -1,13 +1,44 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Warmth is here! Introducing your self-care tracker: earn Warmth by journaling, logging your mood, practicing breathing, and other helpful activities. Warmth never expires and unlocks new looks for your Goose.",
+      "Psychological test cards have a brand-new design.",
+      "The support chat now remembers your entire history: scroll up to load earlier messages. Fixed an issue where images and sounds were missing for users in Ukraine."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "The purchase button in the journal tutorial is working again, and failed RUB payments no longer consume your trial period.",
+      "App pages are back to the consistent app theme, and the journal calendar now opens in the familiar weekly view.",
+      "Purchase restoration now continues automatically after you log in to your account."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Fixed launch issues on iOS 17 and later: the app was crashing immediately upon opening in versions 5.22.0–5.24.3."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
     ],
     "notes": [
       "Updated the journals: the weekly calendar, entry cards, and settings are now all on one page, and you can delete entries with a swipe.",
-      "Added an “Activities” tile to the “Calm” screen.",
-      "Fixed an iOS crash when selecting text and improved watermarks and headings in the wellness sections."
+      "An “Activities” tile has been added to the Calm screen.",
+      "Fixed an iOS crash when selecting text, and improved watermarks and headings in the wellness sections."
     ]
   },
   {
@@ -17,8 +48,8 @@
     ],
     "notes": [
       "Updated journal statistics: a new “Your Progress” screen shows your entry distribution across 4 journals, your favorite journal, anxiety levels, and weekly entry trends.",
-      "Fixed SBP payments: if the bank app doesn’t open after tapping “Pay,” the payment is no longer lost — you can return to the bank list and complete the transaction.",
-      "Rubles-based payments now require an account login."
+      "Fixed SBP payments: if your bank doesn’t open after tapping “Pay,” the payment is no longer lost—you can return to the bank list and complete it.",
+      "RUB payments now require you to be logged in to your account."
     ]
   },
   {
@@ -28,7 +59,7 @@
       "1942"
     ],
     "notes": [
-      "Premium can now be purchased in just a few taps — even without registering.",
+      "Get Premium in just a few taps—even without registering.",
       "AI dialogues work without logging in if you already have Premium; once you log in, everything is synced to your account.",
       "All psychological tests are now free."
     ]
@@ -39,7 +70,7 @@
       "1785"
     ],
     "notes": [
-      "The light theme now features a warm palette from our new design.",
+      "Light mode now features a warm palette from our new design.",
       "Home widgets for the day series have been completely redesigned: cleaner layout and accurate streak counting.",
       "Fixed the journal: quick edits and adding photos no longer cause crashes."
     ]
@@ -50,7 +81,7 @@
       "1621"
     ],
     "notes": [
-      "Fixed a crash when opening on iOS 15–17.",
+      "Fixed crashes when opening on iOS 15–17.",
       "Restored Sign in with Apple and push notifications."
     ]
   },
@@ -60,9 +91,9 @@
       "1611"
     ],
     "notes": [
-      "The recovery rating scale has been split into three levels — “Good,” “Great,” and “Perfect” — and we’ve added new illustrations for them.",
-      "Updated the login and onboarding screens: warm backgrounds, a new Sign in with Apple button, and fresh section icons.",
-      "Fixed subscription confirmation: purchase receipts are no longer lost on unstable networks and will activate automatically."
+      "The recovery rating scale has been divided into three levels — “Good”, “Great”, and “Perfect” — and we’ve added new illustrations for them.",
+      "Updated the login and onboarding screens: a warm background, a new Sign in with Apple button, and fresh section icons.",
+      "Fixed subscription confirmation: purchase receipts are no longer lost during unstable network connections and will now activate automatically."
     ]
   },
   {
@@ -71,9 +102,9 @@
       "1590"
     ],
     "notes": [
-      "Split the recovery scale into three levels — “Good,” “Great,” and “Perfect” — and added new illustrations.",
-      "Updated login and onboarding screens: warm backgrounds, a new Sign in with Apple button, and fresh section icons.",
-      "Fixed subscription confirmation: purchase receipts are no longer lost during unstable network connections and will activate automatically."
+      "The recovery rating scale has been divided into three levels — “Good”, “Great”, and “Perfect” — and we’ve added new illustrations for them.",
+      "Updated the login and onboarding screens: a warm background, a new Sign in with Apple button, and fresh section icons.",
+      "Fixed subscription confirmation: purchase receipts are no longer lost during unstable network connections and will now activate automatically."
     ]
   },
   {
@@ -92,9 +123,9 @@
       "1449"
     ],
     "notes": [
-      "Subscription refunds are now processed directly in the support chat — no need to email support; canceling during the trial period now takes just a few steps.",
-      "Updated course pages and the full course list; internal screen headers are now unified according to the new layout.",
-      "“Reasoning” screens now feature a warm background; content loads more reliably on weak connections."
+      "Subscription refunds can now be processed directly in the support chat without needing to send an email; canceling during the trial period is now just a few steps.",
+      "Updated course pages and the full course list; internal screen headers now follow a consistent design.",
+      "“Reasoning” screens now feature a warm background, and content loads more reliably on weak connections."
     ]
   },
   {
@@ -272,7 +303,7 @@
       "593"
     ],
     "notes": [
-      "Filling out your automatic thought journal now feels more like a session with a psychologist. With “Gentle Dialogue,” you can simply describe what happened in your own words — the AI assistant will gently guide you and fill in the necessary journal steps for you. This lets you focus on your memories, thoughts, and feelings in the moment, without worrying about the journal’s structure."
+      "Filling out your automatic thought journal now feels more like a session with a psychologist. With “Gentle Dialogue,” you can simply describe what happened in your own words—your AI assistant will gently guide you and fill in the necessary journal steps for you. This lets you focus on your memories, thoughts, and feelings in the moment without worrying about the journal’s structure."
     ]
   },
   {
@@ -311,7 +342,7 @@
       "587"
     ],
     "notes": [
-      "A major AI assistant update! Now, Analysis is just the beginning. We’ve added a full interactive dialogue: discuss your insights and work through psychological exercises under the expert guidance of our AI. This is just the first step toward a whole new level of support!"
+      "A major AI assistant update! Analysis is now just the beginning. We’ve added a full interactive dialogue: discuss your insights and work through psychological exercises under the gentle guidance of our AI. This is just the first step toward a whole new level of support!"
     ]
   },
   {
@@ -392,7 +423,7 @@
       "574"
     ],
     "notes": [
-      "Meet our new exercise category — Breathing Practices! 🧘‍♂️ They’ll help you relieve stress, manage panic, or even boost your energy! ⚡️"
+      "Meet our new exercises section — Breathing Practices! 🧘‍♂️ They’ll help you relieve stress, manage panic, or even boost your energy! ⚡️"
     ]
   },
   {
@@ -419,7 +450,7 @@
       "570"
     ],
     "notes": [
-      "Great news: we’ve decided to make the app even more accessible! From now on, we’ll be unlocking more Premium features for free use. We’re starting with relaxing sounds: the sleep timer is now free forever!"
+      "Great news: we’ve decided to make the app even more accessible! From today, we’ll be unlocking more Premium features for free use. We’re starting with relaxing sounds: the stop timer is now free forever!"
     ]
   },
   {

@@ -1,13 +1,44 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "La chaleur est arrivée ! Découvrez votre compteur de chaleur : gagnez de la chaleur en remplissant votre journal, en suivant votre humeur, en pratiquant la respiration ou d’autres activités utiles. Cette chaleur est cumulable et vous permet de débloquer de nouveaux looks pour l’oie.",
+      "Le design des fiches de tests psychologiques a été renouvelé.",
+      "Le chat de soutien mémorise désormais tout l’historique : faites défiler vers le haut pour charger les messages précédents. Nous avons également résolu le problème de disparition des images et des sons pour les utilisateurs en Ukraine."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "Le bouton d’achat dans le tutoriel du journal est de nouveau fonctionnel, et un échec de paiement en roubles n’impacte plus la période d’essai.",
+      "L’interface de l’application respecte à nouveau son thème visuel, et le calendrier du journal s’ouvre désormais dans sa vue hebdomadaire habituelle.",
+      "La restauration des achats s’effectue désormais automatiquement après la connexion au compte."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Correction du lancement sur iOS 17 et versions ultérieures : l’application se fermait brusquement lors de l’ouverture sur les versions 5.22.0 à 5.24.3."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
     ],
     "notes": [
-      "Mise à jour des journaux : le calendrier hebdomadaire, les entrées et les paramètres sont désormais regroupés sur une seule page. Vous pouvez aussi supprimer une entrée d’un simple balayage.",
-      "Un nouveau bloc « Activités » est apparu sur l’écran « Sérénité ».",
-      "Correction d’un crash sur iOS lors de la sélection de texte, et ajustements des filigranes et des titres dans les sections de bien-être."
+      "Mise à jour des journaux : le calendrier hebdomadaire, les fiches d’entrées et les paramètres sont désormais regroupés sur une seule page, et vous pouvez supprimer une entrée d’un simple glissement.",
+      "Un nouvel encadré « Activités » est apparu sur l’écran « Sérénité ».",
+      "Correction du plantage sur iOS lors de la sélection de texte, et ajustements des filigranes et des titres dans les sections bien-être."
     ]
   },
   {
@@ -16,8 +47,8 @@
       "2043"
     ],
     "notes": [
-      "Mise à jour des statistiques du journal : nouvel écran « Votre progression » présentant la répartition de vos entrées entre les 4 journaux, votre journal favori, votre niveau d’anxiété et la dynamique de vos saisies sur la semaine.",
-      "Correction du paiement via SBP : si l’application bancaire ne s’ouvre pas après avoir cliqué sur « Payer », le paiement n’est plus perdu — vous pouvez revenir à la liste des banques et finaliser l’opération.",
+      "Mise à jour des statistiques du journal : nouvel écran « Votre progression » comprenant la répartition des entrées entre les 4 journaux, votre journal favori, votre niveau d’anxiété et la dynamique de vos saisies sur la semaine.",
+      "Correction du paiement via SBP : si la banque ne s’ouvre pas après avoir cliqué sur « Payer », le paiement n’est plus perdu — vous pouvez revenir à la liste des banques pour finaliser l’opération.",
       "Le paiement en roubles nécessite désormais une connexion au compte."
     ]
   },
@@ -29,7 +60,7 @@
     ],
     "notes": [
       "L’abonnement Premium s’active désormais en quelques clics, même sans inscription.",
-      "Les dialogues avec l’IA sont accessibles sans connexion si le Premium est déjà actif, et tout est synchronisé avec votre compte lors de la connexion.",
+      "Les dialogues avec l’IA sont accessibles sans connexion si le Premium est déjà actif ; lors de la connexion, tout est automatiquement transféré sur votre compte.",
       "Tous les tests psychologiques sont désormais gratuits."
     ]
   },
@@ -39,8 +70,8 @@
       "1785"
     ],
     "notes": [
-      "Le mode clair adopte désormais la palette chaleureuse de notre nouveau design.",
-      "Les widgets d’accueil de la série des jours ont été entièrement repensés : une mise en page soignée et un décompte précis de votre série (streak).",
+      "Le mode clair adopte désormais la palette de couleurs chaleureuse du nouveau design.",
+      "Les widgets d’accueil de la série « Jours » ont été entièrement repensés : mise en page soignée et suivi précis de votre série (streak).",
       "Correction du journal : les modifications rapides et l’ajout de photos ne provoquent plus de plantages."
     ]
   },
@@ -50,7 +81,7 @@
       "1621"
     ],
     "notes": [
-      "Correction d’un crash lors de l’ouverture sur iOS 15–17.",
+      "Correction du plantage lors de l’ouverture sur iOS 15 à 17.",
       "Rétablissement de la connexion via Apple et des notifications push."
     ]
   },
@@ -60,9 +91,9 @@
       "1611"
     ],
     "notes": [
-      "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Très bien » et « Idéal » — avec de nouvelles illustrations.",
-      "Mise à jour des écrans de connexion et d’onboarding : fond chaleureux, nouveau bouton de connexion via Apple et nouvelles icônes pour les sections.",
-      "Correction de la confirmation d’abonnement : le reçu d’achat n’est plus perdu en cas de réseau instable et l’abonnement s’active automatiquement."
+      "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Excellent » et « Idéal » — et de nouvelles illustrations ont été ajoutées.",
+      "Mise à jour des écrans de connexion et d’onboarding : un fond chaleureux, un nouveau bouton de connexion via Apple et des icônes de section rafraîchies.",
+      "Correction de la confirmation d’abonnement : le reçu d’achat n’est plus perdu en cas de réseau instable et s’active automatiquement."
     ]
   },
   {
@@ -71,8 +102,8 @@
       "1590"
     ],
     "notes": [
-      "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Excellent » et « Idéal » — avec de nouvelles illustrations.",
-      "Mise à jour des écrans de connexion et d’onboarding : fond chaleureux, nouveau bouton de connexion via Apple et nouvelles icônes pour les sections.",
+      "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Excellent » et « Idéal » — et de nouvelles illustrations ont été ajoutées.",
+      "Mise à jour des écrans de connexion et d’onboarding : un fond chaleureux, un nouveau bouton de connexion via Apple et des icônes de section rafraîchies.",
       "Correction de la confirmation d’abonnement : le reçu d’achat n’est plus perdu en cas de réseau instable et s’active automatiquement."
     ]
   },
@@ -92,9 +123,9 @@
       "1449"
     ],
     "notes": [
-      "Le remboursement de l’abonnement s’effectue directement dans le chat d’assistance, sans avoir à envoyer d’e-mail ; l’annulation durant la période d’essai se fait en quelques étapes.",
-      "Mise à jour des pages de cours et de la liste complète des cours ; les en-têtes des écrans internes sont désormais uniformisés selon la nouvelle maquette.",
-      "Les écrans de « Raisonnement » disposent désormais d’un fond chaleureux ; le contenu se charge plus efficacement en cas de connexion faible."
+      "Le remboursement de l’abonnement peut désormais se faire directement dans le chat d’assistance, sans avoir à envoyer d’e-mail ; l’annulation durant la période d’essai se fait en quelques étapes.",
+      "Mise à jour des pages de cours et de la liste complète des cours ; les en-têtes des écrans internes ont été uniformisés selon la nouvelle maquette.",
+      "Les écrans de « Raisonnement » disposent désormais d’un fond chaleureux ; le contenu se charge plus efficacement en cas de réseau faible."
     ]
   },
   {
@@ -103,8 +134,8 @@
       "1305"
     ],
     "notes": [
-      "L’ajout d’émotions, les fiches de coping et le code PIN sont désormais gratuits pour tous — l’abonnement n’est plus nécessaire pour ces fonctionnalités.",
-      "Refonte du design : nouveau chevron « retour » sur tous les écrans, nouveaux en-têtes pour les sections et l’écran des sons pour le sommeil, ainsi que de nouvelles couleurs pour les histoires et le lecteur.",
+      "L’ajout d’émotions, les fiches de recommandation et le code PIN sont désormais gratuits pour tous — l’abonnement n’est plus nécessaire pour ces fonctionnalités.",
+      "Refonte du design : nouveau chevron « retour » sur tous les écrans, nouveaux en-têtes de section et de l’écran de sons pour le sommeil, ainsi que de nouvelles couleurs pour les histoires et le lecteur.",
       "Correction des flashs blancs lors des transitions en mode sombre ; l’annulation du renouvellement automatique ne coupe plus l’accès avant la fin de la période payée."
     ]
   },
@@ -272,7 +303,7 @@
       "593"
     ],
     "notes": [
-      "Remplir le journal des pensées automatiques ressemble désormais à une séance avec un psychologue. Grâce au « Dialogue bienveillant », racontez simplement avec vos propres mots ce qui s’est passé — l’assistant vous guidera avec douceur et remplira lui-même les étapes nécessaires du journal. Vous pourrez ainsi vous concentrer sur vos souvenirs, vos pensées et vos ressentis du moment, sans être distrait par la structure du journal."
+      "Remplir votre journal des pensées automatiques ressemble désormais à une séance avec un psychologue. Grâce au « Dialogue bienveillant », racontez simplement ce qui s’est passé avec vos propres mots — l’assistant vous guidera avec douceur et remplira lui-même les étapes nécessaires du journal. Vous pourrez ainsi vous concentrer sur vos souvenirs, vos pensées et vos émotions, sans vous soucier de la structure du journal."
     ]
   },
   {
@@ -311,7 +342,7 @@
       "587"
     ],
     "notes": [
-      "Mise à jour majeure de l’assistant IA ! Désormais, l’analyse n’est que le début. Nous avons ajouté un véritable dialogue interactif : discutez de vos prises de conscience et réalisez des pratiques psychologiques sous la direction attentive de l’intelligence artificielle. Et ce n’est que la première étape vers un tout nouveau niveau de soutien !"
+      "Mise à jour majeure de l’assistant IA ! L’analyse n’est désormais que le début. Nous avons ajouté un véritable dialogue interactif : discutez de vos prises de conscience et réalisez des pratiques psychologiques sous la direction attentive de l’intelligence artificielle. Et ce n’est que la première étape vers un tout nouveau niveau de soutien !"
     ]
   },
   {
@@ -387,39 +418,12 @@
     ]
   },
   {
-    "version": "5.15.0",
-    "builds": [
-      "574"
-    ],
-    "notes": [
-      "Découvrez la nouvelle section des exercices : les techniques de respiration ! 🧘‍♂️ Elles vous aideront à évacuer le stress, à gérer la panique ou, au contraire, à mobiliser toute votre énergie ! ⚡️"
-    ]
-  },
-  {
-    "version": "5.14.10",
-    "builds": [
-      "573"
-    ]
-  },
-  {
-    "version": "5.14.9",
-    "builds": [
-      "572"
-    ]
-  },
-  {
-    "version": "5.14.8",
-    "builds": [
-      "571"
-    ]
-  },
-  {
     "version": "5.14.7",
     "builds": [
       "570"
     ],
     "notes": [
-      "Bonne nouvelle : nous avons décidé de rendre l’application encore plus accessible ! Dès aujourd’hui, nous allons ouvrir davantage d’options premium pour une utilisation gratuite. Commençons par les sons de relaxation : le minuteur de fin est désormais gratuit pour toujours !"
+      "Découvrez notre nouvelle section d’exercices : les techniques de respiration ! 🧘‍♂️ Elles vous aideront à évacuer le stress, à gérer les crises de panique ou, au contraire, à mobiliser toute votre énergie ! ⚡️"
     ]
   },
   {
@@ -444,6 +448,9 @@
     "version": "5.14.3",
     "builds": [
       "566"
+    ],
+    "notes": [
+      "Excellente nouvelle : nous avons décidé de rendre l’application encore plus accessible ! Dès aujourd’hui, nous ouvrons davantage d’options premium pour un usage gratuit. Commençons par les sons de relaxation : le minuteur de mise en veille est désormais gratuit pour toujours !"
     ]
   },
   {
@@ -456,6 +463,30 @@
     "version": "5.14.1",
     "builds": [
       "564"
+    ]
+  },
+  {
+    "version": "5.14.0",
+    "builds": [
+      "563"
+    ]
+  },
+  {
+    "version": "5.13.3",
+    "builds": [
+      "562"
+    ]
+  },
+  {
+    "version": "5.13.2",
+    "builds": [
+      "561"
+    ]
+  },
+  {
+    "version": "5.13.1",
+    "builds": [
+      "560"
     ]
   },
   {

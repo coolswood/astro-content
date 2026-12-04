@@ -1,13 +1,44 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Ha llegado la «calidez»: un contador de autocuidado. Al escribir en el diario, registrar su estado de ánimo, practicar la respiración y realizar otras actividades útiles, acumulará calidez. Esta no se pierde y le permitirá desbloquear nuevos looks para el Ganso.",
+      "Las tarjetas de los tests psicológicos tienen un nuevo diseño.",
+      "El chat de apoyo ahora recuerda todo el historial: al desplazarse hacia arriba, se cargarán los mensajes anteriores. Se ha solucionado el problema de la desaparición de imágenes y sonidos para los usuarios en Ucrania."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "El botón de compra en el tutorial del diario vuelve a funcionar, y los pagos fallidos en rublos ya no consumen el periodo de prueba.",
+      "Las páginas de la aplicación vuelven a seguir el tema visual de la app, y el calendario del diario se abre en la vista semanal habitual.",
+      "La restauración de las compras se realiza automáticamente tras iniciar sesión en su cuenta."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Se ha solucionado el problema de inicio en iOS 17 y versiones superiores: en las versiones 5.22.0–5.24.3, la aplicación se cerraba inmediatamente al abrirla."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
     ],
     "notes": [
-      "Hemos actualizado los diarios: el calendario semanal, las tarjetas de registro y la configuración ahora se encuentran en una misma página, y ahora puede eliminar los registros deslizando.",
-      "Se ha añadido el bloque «Actividades» en la pantalla «Calma».",
-      "Se ha solucionado el error de cierre inesperado en iOS al seleccionar texto y se han corregido las marcas de agua y los encabezados en las secciones de bienestar."
+      "Hemos actualizado los diarios: el calendario semanal, las tarjetas de las entradas y la configuración ahora se encuentran en una misma página, y las entradas se pueden eliminar deslizando.",
+      "En la pantalla de «Calma» ha aparecido el bloque de «Actividades».",
+      "Se ha solucionado el cierre inesperado en iOS al seleccionar texto, y se han corregido las marcas de agua y los encabezados en las secciones de bienestar."
     ]
   },
   {
@@ -16,8 +47,8 @@
       "2043"
     ],
     "notes": [
-      "Hemos actualizado las estadísticas del diario: nueva pantalla «Su progreso», que muestra la distribución de las entradas en los 4 diarios, su diario favorito, el nivel de ansiedad y la dinámica de las entradas de la semana.",
-      "Se ha corregido el error en los pagos mediante SBP: si el banco no se abre al pulsar «Pagar», el pago ya no se pierde; ahora puede volver a la lista de bancos y completar la operación.",
+      "Hemos actualizado las estadísticas del diario: nueva pantalla de «Su progreso», que muestra la distribución de las entradas en los 4 diarios, su diario favorito, el nivel de ansiedad y la dinámica de las entradas durante la semana.",
+      "Se ha solucionado el problema con el pago mediante SBP: si el banco no se abre al pulsar «Pagar», el pago ya no se pierde; puede volver a la lista de bancos y completar la operación.",
       "Los pagos en rublos ahora requieren iniciar sesión en su cuenta."
     ]
   },
@@ -28,8 +59,8 @@
       "1942"
     ],
     "notes": [
-      "Ahora puede suscribirse a Premium con solo un par de toques, incluso sin registrarse.",
-      "Los diálogos con la IA funcionan sin iniciar sesión si ya tiene Premium activo; al iniciar sesión, todo se sincronizará con su cuenta.",
+      "Ahora puede suscribirse a Premium en un par de toques, incluso sin registrarse.",
+      "Los diálogos con la IA funcionan sin iniciar sesión si ya tiene Premium; al iniciar sesión, todo se sincronizará con su cuenta.",
       "Todos los tests psicológicos ahora son gratuitos."
     ]
   },
@@ -39,9 +70,9 @@
       "1785"
     ],
     "notes": [
-      "El tema claro ahora cuenta con la paleta de colores cálidos del nuevo diseño.",
-      "Se han rediseñado por completo los widgets de la serie de días: con un diseño más limpio y un contador de rachas preciso.",
-      "Hemos corregido el diario: las ediciones rápidas y la adición de fotos ya no causan errores."
+      "El tema claro ahora utiliza la paleta de colores cálidos del nuevo diseño.",
+      "Los widgets de la serie de días en la pantalla de inicio han sido rediseñados por completo: con un diseño más limpio y un contador de rachas preciso.",
+      "Se ha solucionado un error en el diario: las ediciones rápidas y la adición de fotos ya no provocan fallos."
     ]
   },
   {
@@ -50,7 +81,7 @@
       "1621"
     ],
     "notes": [
-      "Se ha solucionado el error de cierre inesperado al abrir la aplicación en iOS 15–17.",
+      "Se ha solucionado el cierre inesperado al abrir la aplicación en iOS 15–17.",
       "Se ha restablecido el inicio de sesión con Apple y las notificaciones push."
     ]
   },
@@ -60,9 +91,9 @@
       "1611"
     ],
     "notes": [
-      "Hemos dividido la escala de evaluación de la recuperación en tres niveles —«Bien», «Excelente» e «Ideal»— y hemos añadido nuevas ilustraciones.",
-      "Hemos actualizado las pantallas de inicio de sesión y de onboarding: fondo cálido, nuevo botón de inicio de sesión con Apple y nuevos iconos para las secciones.",
-      "Se ha corregido la confirmación de la suscripción: el comprobante de compra ya no se pierde con una conexión inestable y se activa automáticamente."
+      "La escala de evaluación de la recuperación se ha dividido en tres niveles —«Bien», «Excelente» e «Ideal»— y se han añadido nuevas ilustraciones.",
+      "Hemos actualizado las pantallas de inicio y de onboarding: un fondo cálido, un nuevo botón de inicio de sesión con Apple y nuevos iconos para las secciones.",
+      "Se ha solucionado la confirmación de la suscripción: el comprobante de compra ya no se pierde con una conexión inestable y se activa automáticamente."
     ]
   },
   {
@@ -71,9 +102,9 @@
       "1590"
     ],
     "notes": [
-      "Se ha dividido la escala de evaluación de la recuperación en tres niveles —«Bien», «Excelente» e «Ideal»— y se han añadido nuevas ilustraciones.",
-      "Hemos actualizado las pantallas de inicio e incorporación: fondo cálido, nuevo botón de inicio con Apple e iconos de secciones renovados.",
-      "Se ha corregido la confirmación de la suscripción: el comprobante de compra ya no se pierde con una conexión inestable y se activa automáticamente."
+      "La escala de evaluación de la recuperación se ha dividido en tres niveles —«Bien», «Excelente» e «Ideal»— y se han añadido nuevas ilustraciones.",
+      "Hemos actualizado las pantallas de inicio y de onboarding: un fondo cálido, un nuevo botón de inicio de sesión con Apple y nuevos iconos para las secciones.",
+      "Se ha solucionado la confirmación de la suscripción: el comprobante de compra ya no se pierde con una conexión inestable y se activa automáticamente."
     ]
   },
   {
@@ -82,8 +113,8 @@
       "1482"
     ],
     "notes": [
-      "Se han corregido las historias de aprendizaje: las diapositivas sin vídeo vuelven a mostrar el diseño del smartphone con la captura de pantalla, y el contenido ya no se corta en pantallas pequeñas.",
-      "La pantalla de las tarjetas de afrontamiento ya está disponible en todos los idiomas de la aplicación."
+      "Se han solucionado los errores en las historias de aprendizaje: las diapositivas sin vídeo vuelven a mostrar el diseño del smartphone con una captura de pantalla, y nada se corta en pantallas pequeñas.",
+      "La pantalla de afrontamiento ya está disponible en todos los idiomas de la aplicación."
     ]
   },
   {
@@ -92,9 +123,9 @@
       "1449"
     ],
     "notes": [
-      "El reembolso de la suscripción se gestiona directamente en el chat de soporte, sin necesidad de enviar un correo; en el periodo de prueba, la cancelación se realiza en un par de pasos.",
-      "Hemos actualizado las páginas de los cursos y la lista completa de cursos; los encabezados de las pantallas internas ahora siguen un diseño uniforme.",
-      "Las pantallas de «Razonamiento» ahora tienen un fondo cálido; el contenido se carga de forma más estable con una conexión débil."
+      "El reembolso de la suscripción se puede solicitar directamente en el chat de apoyo, sin necesidad de enviar un correo; la cancelación durante el periodo de prueba se realiza en un par de pasos.",
+      "Hemos actualizado las páginas de los cursos y la lista de todos los cursos; los encabezados de las pantallas internas ahora tienen un diseño uniforme.",
+      "Las pantallas de «Razonamientos» ahora tienen un fondo cálido; el contenido se carga de forma más fiable con una conexión débil."
     ]
   },
   {
@@ -103,9 +134,9 @@
       "1305"
     ],
     "notes": [
-      "Añadir emociones, las tarjetas de recomendaciones y el código PIN ahora son gratuitos para todos; ya no es necesaria una suscripción para estas funciones.",
-      "Hemos actualizado el diseño: nuevo icono de «atrás» en todas las pantallas, nuevos encabezados en las secciones y en la pantalla de sonidos para dormir, y nuevos colores en las historias y en el reproductor.",
-      "Se han corregido los destellos blancos al cambiar entre temas en el modo oscuro; cancelar la renovación automática ya no interrumpe el acceso hasta el final del periodo pagado."
+      "Añadir emociones, las tarjetas de recomendaciones y el código PIN ahora son gratuitos para todos; ya no es necesaria la suscripción para estas funciones.",
+      "Hemos actualizado el diseño: un nuevo icono de «atrás» en todas las pantallas, nuevos encabezados de sección y de la pantalla de sonidos para dormir, y nuevos colores para las historias y el reproductor.",
+      "Se han solucionado los destellos blancos al cambiar a la versión oscura; la cancelación de la renovación automática ya no interrumpe el acceso hasta el final del periodo pagado."
     ]
   },
   {
@@ -272,7 +303,7 @@
       "593"
     ],
     "notes": [
-      "Ahora, completar el diario de pensamientos automáticos se parece más a una sesión con un psicólogo. Con el «Diálogo cuidadoso», simplemente cuente con sus propias palabras todo lo que ha sucedido; el asistente le guiará con suavidad y completará los pasos necesarios del diario por usted. Así, podrá centrarse en sus recuerdos, pensamientos y emociones de ese momento, sin tener que preocuparse por la estructura del diario."
+      "Ahora, completar el diario de pensamientos automáticos se parece más a una sesión con un psicólogo. En el «Diálogo empático», simplemente cuente con sus propias palabras todo lo que ha sucedido; el asistente le guiará suavemente y completará los pasos necesarios del diario por usted. Así podrá centrarse en sus recuerdos, pensamientos y sensaciones de aquel momento, sin distraerse con la estructura del diario."
     ]
   },
   {
@@ -311,7 +342,7 @@
       "587"
     ],
     "notes": [
-      "¡Gran actualización del asistente de IA! Ahora, el Análisis es solo el comienzo. Hemos añadido un diálogo interactivo completo: explore los «insights» obtenidos y realice prácticas psicológicas bajo la atenta guía de la inteligencia artificial. ¡Y este es solo el primer paso hacia un nivel de apoyo totalmente nuevo!"
+      "¡Gran actualización del asistente de IA! Ahora, el Análisis es solo el comienzo. Hemos añadido un diálogo interactivo completo: debata los insights obtenidos y realice prácticas psicológicas bajo la guía experta de la inteligencia artificial. ¡Y este es solo el primer paso hacia un nivel de apoyo totalmente nuevo!"
     ]
   },
   {
@@ -387,39 +418,12 @@
     ]
   },
   {
-    "version": "5.15.0",
-    "builds": [
-      "574"
-    ],
-    "notes": [
-      "¡Descubra la nueva sección en los ejercicios: prácticas de respiración! 🧘‍♂️ ¡Le ayudarán a reducir el estrés, afrontar los ataques de pánico o, por el contrario, movilizar toda su energía! ⚡️"
-    ]
-  },
-  {
-    "version": "5.14.10",
-    "builds": [
-      "573"
-    ]
-  },
-  {
-    "version": "5.14.9",
-    "builds": [
-      "572"
-    ]
-  },
-  {
-    "version": "5.14.8",
-    "builds": [
-      "571"
-    ]
-  },
-  {
     "version": "5.14.7",
     "builds": [
       "570"
     ],
     "notes": [
-      "Buenas noticias: ¡hemos decidido hacer la aplicación aún más accesible! A partir de hoy, habilitaremos más opciones premium para su uso gratuito. Empezamos con los sonidos relajantes: ¡el temporizador de apagado ahora es gratuito para siempre!"
+      "¡Ya está aquí una nueva sección en los ejercicios: prácticas de respiración! 🧘‍♂️ ¡Podrán ayudarle a reducir el estrés, afrontar los ataques de pánico o, por el contrario, a movilizar toda su energía! ⚡️"
     ]
   },
   {
@@ -444,6 +448,9 @@
     "version": "5.14.3",
     "builds": [
       "566"
+    ],
+    "notes": [
+      "Buenas noticias: ¡hemos decidido que la aplicación sea aún más accesible! A partir de hoy, habilitaremos más opciones premium para su uso gratuito. Empezamos con los sonidos para relajarse: ¡el temporizador de apagado ahora es gratuito para siempre!"
     ]
   },
   {
@@ -456,6 +463,30 @@
     "version": "5.14.1",
     "builds": [
       "564"
+    ]
+  },
+  {
+    "version": "5.14.0",
+    "builds": [
+      "563"
+    ]
+  },
+  {
+    "version": "5.13.3",
+    "builds": [
+      "562"
+    ]
+  },
+  {
+    "version": "5.13.2",
+    "builds": [
+      "561"
+    ]
+  },
+  {
+    "version": "5.13.1",
+    "builds": [
+      "560"
     ]
   },
   {

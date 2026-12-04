@@ -1,13 +1,44 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Kehangatan kini hadir — penghitung perawatan diri: Anda akan mendapatkan kehangatan dari menulis jurnal, mencatat suasana hati, latihan pernapasan, dan aktivitas bermanfaat lainnya. Kehangatan ini tidak akan hangus dan dapat membuka tampilan-tampilan Angsa yang baru.",
+      "Kartu tes psikologis kini hadir dengan desain baru.",
+      "Chat dukungan kini mengingat seluruh riwayat percakapan: pesan lama akan dimuat saat Anda menggulir ke atas. Masalah hilangnya gambar dan suara bagi pengguna di Ukraina telah diperbaiki."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "Tombol pembelian di tutorial jurnal kini berfungsi kembali, dan kegagalan pembayaran dalam rubel tidak akan lagi memotong masa uji coba Anda.",
+      "Halaman aplikasi kini kembali menggunakan tema aplikasi, dan kalender jurnal terbuka dalam tampilan mingguan yang biasa.",
+      "Pemulihan pembelian akan berlanjut secara otomatis setelah Anda masuk ke akun."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Perbaikan peluncuran pada iOS 17 ke atas: pada versi 5.22.0–5.24.3, aplikasi sempat langsung tertutup saat dibuka."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
     ],
     "notes": [
-      "Pembaruan pada jurnal: kalender mingguan, kartu catatan, dan pengaturan kini berada di satu halaman, serta catatan dapat dihapus dengan cara menggeser (swipe).",
-      "Ubin “Aktivitas” kini tersedia di layar “Ketenangan”.",
-      "Memperbaiki masalah aplikasi tertutup sendiri (crash) pada iOS saat memilih teks, serta memperbaiki watermark dan judul di bagian wellness."
+      "Pembaruan jurnal: kalender mingguan, kartu catatan, dan pengaturan kini berada dalam satu halaman, serta catatan dapat dihapus dengan menggeser (swipe).",
+      "Kotak “Aktivitas” kini tersedia di layar “Ketenangan”.",
+      "Perbaikan masalah aplikasi tertutup pada iOS saat memilih teks, serta perbaikan watermark dan judul pada bagian wellness."
     ]
   },
   {
@@ -16,9 +47,9 @@
       "2043"
     ],
     "notes": [
-      "Pembaruan statistik jurnal: layar baru “Progres Anda” — distribusi catatan di 4 jurnal, jurnal favorit, tingkat kecemasan, dan dinamika catatan selama seminggu terakhir.",
-      "Perbaikan pembayaran via SBP: jika bank tidak terbuka saat tombol “Bayar” ditekan, pembayaran tidak akan hilang lagi — Anda dapat kembali ke daftar bank dan menyelesaikan pembayaran.",
-      "Pembayaran dalam mata uang Rubel kini memerlukan login ke akun."
+      "Pembaruan statistik jurnal: layar baru “Progres Anda” — distribusi catatan di 4 jurnal, jurnal favorit, tingkat kecemasan, dan dinamika catatan selama seminggu.",
+      "Perbaikan pembayaran via SBP: jika bank tidak terbuka saat menekan tombol “Bayar”, pembayaran tidak akan hilang lagi — Anda dapat kembali ke daftar bank dan menyelesaikan pembayaran.",
+      "Pembayaran dalam rubel kini memerlukan masuk ke akun."
     ]
   },
   {
@@ -28,9 +59,9 @@
       "1942"
     ],
     "notes": [
-      "Langganan Premium kini dapat dilakukan hanya dengan beberapa ketukan — bahkan tanpa registrasi.",
-      "Dialog AI dapat digunakan tanpa login jika Premium sudah aktif, dan semua data akan dipindahkan ke akun saat Anda login.",
-      "Semua tes psikologis kini tersedia secara gratis."
+      "Langganan Premium kini bisa dilakukan hanya dengan beberapa ketukan — bahkan tanpa registrasi.",
+      "Dialog AI dapat digunakan tanpa masuk jika Premium sudah aktif, dan saat Anda masuk, semuanya akan dipindahkan ke akun Anda.",
+      "Semua tes psikologis kini menjadi gratis."
     ]
   },
   {
@@ -39,9 +70,9 @@
       "1785"
     ],
     "notes": [
-      "Tema terang kini hadir dengan palet warna hangat dalam desain baru.",
-      "Widget beranda jurnal harian telah diperbarui sepenuhnya: tata letak yang lebih rapi dan penghitungan streak yang lebih akurat.",
-      "Perbaikan pada jurnal: pengeditan cepat dan penambahan foto tidak lagi menyebabkan error."
+      "Tema terang kini hadir dalam palet hangat dari desain baru.",
+      "Widget beranda untuk seri hari telah dirombak total: tata letak yang lebih rapi dan penghitungan streak yang lebih akurat.",
+      "Perbaikan jurnal: pengeditan cepat dan penambahan foto tidak akan lagi menyebabkan error."
     ]
   },
   {
@@ -50,8 +81,8 @@
       "1621"
     ],
     "notes": [
-      "Memperbaiki masalah aplikasi tertutup sendiri (crash) saat dibuka pada iOS 15–17.",
-      "Mengembalikan fitur login melalui Apple dan push-notifikasi."
+      "Perbaikan masalah aplikasi tertutup saat dibuka pada iOS 15–17.",
+      "Fitur masuk melalui Apple dan push-notifikasi telah dikembalikan."
     ]
   },
   {
@@ -60,9 +91,9 @@
       "1611"
     ],
     "notes": [
-      "Skala penilaian pemulihan kini dibagi menjadi tiga tingkat—“Baik”, “Sangat Baik”, dan “Sempurna”—lengkap dengan ilustrasi baru.",
-      "Pembaruan layar login dan onboarding: latar belakang yang hangat, tombol login via Apple yang baru, dan ikon bagian yang lebih segar.",
-      "Perbaikan konfirmasi langganan: bukti pembelian tidak akan hilang lagi saat koneksi tidak stabil dan akan aktif secara otomatis."
+      "Skala penilaian pemulihan kini dibagi menjadi tiga tingkat—“Baik”, “Sangat Baik”, dan “Sempurna”—serta dilengkapi dengan ilustrasi baru.",
+      "Pembaruan pada layar masuk dan on-boarding: latar belakang yang hangat, tombol masuk baru melalui Apple, dan ikon bagian yang baru.",
+      "Perbaikan konfirmasi langganan: bukti pembelian tidak akan hilang lagi saat jaringan tidak stabil dan akan aktif secara otomatis."
     ]
   },
   {
@@ -71,9 +102,9 @@
       "1590"
     ],
     "notes": [
-      "Skala penilaian pemulihan kini dibagi menjadi tiga tingkat — “Baik”, “Sangat Baik”, dan “Sempurna” — lengkap dengan ilustrasi baru.",
-      "Pembaruan pada layar login dan onboarding: latar belakang yang hangat, tombol baru untuk login melalui Apple, dan ikon bagian yang baru.",
-      "Perbaikan konfirmasi langganan: bukti pembelian tidak akan hilang lagi saat koneksi tidak stabil dan akan aktif secara otomatis."
+      "Skala penilaian pemulihan kini dibagi menjadi tiga tingkat—“Baik”, “Sangat Baik”, dan “Sempurna”—serta dilengkapi dengan ilustrasi baru.",
+      "Pembaruan pada layar masuk dan on-boarding: latar belakang yang hangat, tombol masuk baru melalui Apple, dan ikon bagian yang baru.",
+      "Perbaikan konfirmasi langganan: bukti pembelian tidak akan hilang lagi saat jaringan tidak stabil dan akan aktif secara otomatis."
     ]
   },
   {
@@ -82,8 +113,8 @@
       "1482"
     ],
     "notes": [
-      "Perbaikan pada cerita edukasi: slide tanpa video kini kembali menampilkan mockup smartphone dengan tangkapan layar, dan tidak ada elemen yang terpotong pada layar kecil.",
-      "Layar kartu koping kini tersedia dalam semua bahasa aplikasi."
+      "Perbaikan pada cerita edukasi: slide tanpa video kini kembali menampilkan mockup ponsel dengan tangkapan layar, dan tidak ada konten yang terpotong pada layar yang pendek.",
+      "Layar koping kini tersedia dalam semua bahasa aplikasi."
     ]
   },
   {
@@ -92,9 +123,9 @@
       "1449"
     ],
     "notes": [
-      "Pengembalian dana langganan kini dapat dilakukan langsung melalui chat dukungan — tanpa perlu mengirim email; pembatalan selama masa percobaan dapat dilakukan hanya dalam beberapa langkah saja.",
-      "Memperbarui halaman kursus dan daftar semua kursus; header pada layar internal kini telah diseragamkan sesuai desain.",
-      "Layar “Penalaran” kini menggunakan latar belakang yang hangat; konten dimuat dengan lebih stabil pada koneksi internet yang lemah."
+      "Pengembalian dana langganan kini dapat dilakukan langsung melalui chat dukungan—tanpa perlu mengirim email ke dukungan; pembatalan selama masa uji coba dapat dilakukan dalam beberapa langkah.",
+      "Pembaruan halaman kursus dan daftar semua kursus; header pada layar internal kini memiliki desain yang seragam.",
+      "Layar “Penalaran” kini menggunakan latar belakang yang hangat; konten dimuat lebih stabil saat jaringan lemah."
     ]
   },
   {
@@ -103,9 +134,9 @@
       "1305"
     ],
     "notes": [
-      "Penambahan emosi, kartu koping, dan PIN kini gratis untuk semua orang — langganan tidak lagi diperlukan untuk fitur-fitur ini.",
-      "Memperbarui tampilan: chevron “kembali” baru di semua layar, header bagian dan layar suara untuk tidur yang baru, serta warna baru untuk cerita dan pemutar musik.",
-      "Memperbaiki kedipan putih saat transisi pada tema gelap; pembatalan perpanjangan otomatis tidak lagi mencabut akses hingga akhir periode yang telah dibayar."
+      "Penambahan emosi, kartu rekomendasi, dan PIN kini gratis untuk semua orang—langganan tidak lagi diperlukan untuk fitur-fitur ini.",
+      "Pembaruan tampilan: chevron “kembali” baru di semua layar, header bagian dan layar suara untuk tidur yang baru, serta warna baru untuk cerita dan pemutar musik.",
+      "Perbaikan kilatan putih saat transisi dalam tema gelap; pembatalan perpanjangan otomatis tidak akan lagi mencabut akses hingga akhir periode yang telah dibayar."
     ]
   },
   {
@@ -272,7 +303,7 @@
       "593"
     ],
     "notes": [
-      "Sekarang mengisi jurnal pikiran otomatis terasa lebih seperti sesi dengan psikolog. Dalam “Dialog yang Menenangkan”, Anda cukup menceritakan semua yang terjadi dengan kata-kata Anda sendiri—asisten AI akan membimbing Anda dengan lembut dan mengisi langkah-langkah jurnal yang diperlukan secara otomatis. Anda dapat fokus pada ingatan, pikiran, dan perasaan Anda pada saat itu tanpa perlu terganggu oleh struktur jurnal."
+      "Kini mengisi jurnal pikiran otomatis terasa seperti sesi dengan psikolog. Dalam fitur “Dialog yang Menenangkan”, Anda cukup menceritakan semua yang terjadi dengan kata-kata Anda sendiri—asisten AI akan membimbing Anda dengan lembut dan mengisi langkah-langkah jurnal yang diperlukan secara otomatis. Anda dapat lebih fokus pada ingatan, pikiran, dan perasaan Anda pada saat itu, tanpa perlu terganggu oleh struktur jurnal."
     ]
   },
   {
@@ -311,7 +342,7 @@
       "587"
     ],
     "notes": [
-      "Pembaruan besar untuk asisten AI! Sekarang, Analisis hanyalah sebuah awal. Kami telah menambahkan dialog interaktif yang lengkap: diskusikan wawasan yang Anda dapatkan dan lakukan latihan psikologis di bawah panduan cerdas dari kecerdasan buatan. Dan ini hanyalah langkah pertama menuju tingkat dukungan yang sepenuhnya baru!"
+      "Pembaruan besar untuk asisten AI! Kini, analisis hanyalah sebuah awal. Kami telah menambahkan dialog interaktif yang lengkap: diskusikan wawasan yang Anda dapatkan dan lakukan latihan psikologis di bawah bimbingan asisten AI. Dan ini barulah langkah pertama menuju tingkat dukungan yang sepenuhnya baru!"
     ]
   },
   {
@@ -392,7 +423,7 @@
       "574"
     ],
     "notes": [
-      "Kenali bagian baru dalam latihan—Latihan Pernapasan! 🧘‍♂️ Ini akan membantu Anda meredakan stres, mengatasi serangan panik, atau justru memobilisasi seluruh energi Anda! ⚡️"
+      "Hadirkan bagian baru dalam latihan—latihan pernapasan! 🧘‍♂️ Ini akan membantu Anda meredakan stres, mengatasi serangan panik, atau memobilisasi seluruh energi Anda! ⚡️"
     ]
   },
   {
@@ -419,7 +450,7 @@
       "570"
     ],
     "notes": [
-      "Kabar gembira: kami memutuskan untuk membuat aplikasi ini lebih mudah diakses! Mulai hari ini, kami akan membuka lebih banyak opsi premium untuk digunakan secara gratis. Kita mulai dengan suara relaksasi: sekarang timer untuk menghentikan suara sudah gratis selamanya!"
+      "Kabar baik: kami memutuskan untuk membuat aplikasi ini lebih mudah diakses! Mulai hari ini, kami membuka lebih banyak opsi premium untuk digunakan secara gratis. Kami mulai dengan suara relaksasi: sekarang timer penghenti sudah menjadi gratis selamanya!"
     ]
   },
   {
