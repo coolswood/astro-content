@@ -1,5 +1,36 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "O acolhimento chegou — agora temos um contador de acolhimento: ao fazer registros no diário, registrar seu humor, praticar respiração e outras atividades úteis, você ganha acolhimento. Ele não expira e permite desbloquear novos visuais para o Ganso.",
+      "Os cartões dos testes psicológicos ganharam um novo design.",
+      "O chat de suporte agora preserva todo o histórico: ao rolar para cima, as mensagens anteriores são carregadas. Corrigimos também o problema de desaparecimento de imagens e sons para usuários da Ucrânia."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "O botão de compra no tour de introdução do diário voltou a funcionar, e falhas no pagamento não consomem mais o período de teste.",
+      "As páginas do aplicativo voltaram ao tema padrão e o calendário do diário agora abre na visualização semanal habitual.",
+      "A restauração de compras agora acontece automaticamente após o login na conta."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Corrigimos a inicialização no iOS 17 ou superior: nas versões 5.22.0–5.24.3, o aplicativo fechava inesperadamente logo ao abrir."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"

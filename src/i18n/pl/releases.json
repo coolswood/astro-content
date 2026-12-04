@@ -1,5 +1,36 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Pojawiło się Ciepło – licznik dbania o siebie: za wpisy w dzienniku, nastrój, praktyki oddechowe i inne pomocne działania otrzymujesz ciepło, które nie przepada i pozwala odblokować nowe stroje dla Gęsi.",
+      "Karty testów psychologicznych otrzymały nowy design.",
+      "Czat wsparcia pamięta całą historię rozmów: podczas przewijania w górę ładują się wcześniejsze wiadomości. Naprawiono problem z nieprawidłowym wyświetlaniem obrazów i dźwięków u użytkowników z Ukrainy."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "Przycisk zakupu w samouczku dziennika ponownie działa, a nieudana płatność w rublach nie skraca już okresu próbnego.",
+      "Strony aplikacji ponownie są zgodne z motywem przewodnim, a kalendarz dziennika otwiera się w standardowym widoku tygodniowym.",
+      "Przywracanie zakupów odbywa się teraz automatycznie po zalogowaniu na konto."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Naprawiono uruchamianie na systemach iOS 17 i nowszych: w wersjach 5.22.0–5.24.3 aplikacja wyłączała się natychmiast po otwarciu."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"

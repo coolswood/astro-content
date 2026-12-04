@@ -1,5 +1,36 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "O calor chegou — um contador de autocuidado: ao fazer anotações no diário, registar o humor, praticar respiração e outras atividades úteis, você ganha calor. O calor não expira e permite desbloquear novos visuais para o Ganso.",
+      "Os cartões de testes psicológicos agora têm um novo design.",
+      "O chat de suporte agora guarda todo o histórico: ao rolar para cima, as mensagens anteriores são carregadas. Corrigido o problema de desaparecimento de imagens e sons para utilizadores da Ucrânia."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "O botão de compra no tutorial do diário voltou a funcionar e falhas no pagamento em rublos já não consomem o período de teste.",
+      "As páginas do aplicativo voltaram a seguir o tema visual e o calendário do diário abre no formato semanal habitual.",
+      "A restauração de compras agora ocorre automaticamente após o login na conta."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Corrigido o erro de inicialização no iOS 17 ou superior: nas versões 5.22.0 a 5.24.3, o aplicativo fechava imediatamente ao abrir."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
