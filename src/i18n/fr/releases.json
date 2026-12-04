@@ -1,5 +1,36 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "La chaleur est arrivée ! Découvrez votre compteur de chaleur : gagnez de la chaleur en remplissant votre journal, en suivant votre humeur, en pratiquant la respiration ou d’autres activités utiles. Cette chaleur est cumulable et vous permet de débloquer de nouveaux looks pour l’oie.",
+      "Le design des fiches de tests psychologiques a été renouvelé.",
+      "Le chat de soutien mémorise désormais tout l’historique : faites défiler vers le haut pour charger les messages précédents. Nous avons également résolu le problème de disparition des images et des sons pour les utilisateurs en Ukraine."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "Le bouton d’achat dans le tutoriel du journal est de nouveau fonctionnel, et un échec de paiement en roubles n’impacte plus la période d’essai.",
+      "L’interface de l’application respecte à nouveau son thème visuel, et le calendrier du journal s’ouvre désormais dans sa vue hebdomadaire habituelle.",
+      "La restauration des achats s’effectue désormais automatiquement après la connexion au compte."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Correction du lancement sur iOS 17 et versions ultérieures : l’application se fermait brusquement lors de l’ouverture sur les versions 5.22.0 à 5.24.3."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"

@@ -1,5 +1,36 @@
 [
   {
+    "version": "5.25.0",
+    "builds": [
+      "2373"
+    ],
+    "notes": [
+      "Ha llegado la «calidez»: un contador de autocuidado. Al escribir en el diario, registrar su estado de ánimo, practicar la respiración y realizar otras actividades útiles, acumulará calidez. Esta no se pierde y le permitirá desbloquear nuevos looks para el Ganso.",
+      "Las tarjetas de los tests psicológicos tienen un nuevo diseño.",
+      "El chat de apoyo ahora recuerda todo el historial: al desplazarse hacia arriba, se cargarán los mensajes anteriores. Se ha solucionado el problema de la desaparición de imágenes y sonidos para los usuarios en Ucrania."
+    ]
+  },
+  {
+    "version": "5.24.5",
+    "builds": [
+      "2243"
+    ],
+    "notes": [
+      "El botón de compra en el tutorial del diario vuelve a funcionar, y los pagos fallidos en rublos ya no consumen el periodo de prueba.",
+      "Las páginas de la aplicación vuelven a seguir el tema visual de la app, y el calendario del diario se abre en la vista semanal habitual.",
+      "La restauración de las compras se realiza automáticamente tras iniciar sesión en su cuenta."
+    ]
+  },
+  {
+    "version": "5.24.4",
+    "builds": [
+      "2194"
+    ],
+    "notes": [
+      "Se ha solucionado el problema de inicio en iOS 17 y versiones superiores: en las versiones 5.22.0–5.24.3, la aplicación se cerraba inmediatamente al abrirla."
+    ]
+  },
+  {
     "version": "5.24.3",
     "builds": [
       "2128"
