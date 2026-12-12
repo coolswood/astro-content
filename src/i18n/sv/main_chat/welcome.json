@@ -1,0 +1,113 @@
+{
+  "welcome": {
+    "greeting": "Hej! 👋",
+    "greetingNamed": "Hej, **{name}**! 👋",
+    "intro": "Här kan du reda ut dina tankar och känslor, hitta stöd, förstå dig själv bättre och steg för steg förändra det som står i vägen för ditt liv.",
+    "lead": "Jag är lite mer än en vanlig AI-chatt:",
+    "tiles": {
+      "memory": {
+        "title": "Långtidsminne",
+        "text": "Jag minns sammanhanget i våra samtal, så du slipper berätta allt från början varje gång."
+      },
+      "personal": {
+        "title": "Personligt upplägg",
+        "text": "Jag stöttar dig inte bara – jag leder dig genom en personlig plan och förstår dig bättre för varje samtal."
+      },
+      "summary": {
+        "title": "Daglig sammanfattning",
+        "text": "På kvällen summerar jag din dag: var din styrka visade sig, vad som har förändrats och vad som är värt att jobba med."
+      },
+      "model": {
+        "title": "En unik modell",
+        "text": "I min grund finns en unik modell, speciellt tränad för att föra psykologiska samtal, förstå känslor nyanserat och hjälpa dig att förstå dig själv."
+      }
+    },
+    "outro": "Du behöver inte hitta de rätta orden eller vänta på ett särskilt tillfälle för att prata. Börja med det du känner just nu.",
+    "question": "Berätta – hur mår du idag?"
+  },
+  "quickReplies": {
+    "fallback": {
+      "vent": "Behöver bara få prata av mig",
+      "insight": "Vill förstå mig själv bättre",
+      "techniques": "Tipsa om en teknik som hjälper mig att lugna ner mig",
+      "explore": "Berätta hur du hjälper till"
+    },
+    "goals": {
+      "vent": {
+        "anxiety": "Just nu är jag väldigt orolig och vill berätta vad jag bär på",
+        "panic": "Ibland får jag panikattacker, och jag behöver prata om det",
+        "burnout": "Helt slut på ork, och det är tungt att hålla allt inne",
+        "partner": "Svårigheter i relationen – jag vill prata om det med dig",
+        "depression": "Inget känns roligt längre; lyssna på mig, är du snäll",
+        "family": "Hemma är det ständigt spänt; prata med mig om det",
+        "sleep": "Sover dåligt och har ingen att dela det med – jag berättar för dig",
+        "loneliness": "Känner mig ensam; stanna bara hos mig och lyssna",
+        "selfesteem": "Kritiserar mig själv hela tiden, och jag vill säga det högt",
+        "grief": "Förlust av en närstående: det är tungt, och jag vill dela det med dig",
+        "anger": "Ofta blir jag arg – jag berättar som det är",
+        "procrastination": "Allt skjuts upp, och jag behöver få ut allt",
+        "other": "Vill bara prata av mig"
+      },
+      "insight": {
+        "anxiety": "Ofta känner jag oro och vill förstå var den kommer ifrån",
+        "panic": "Varför får man panikattacker? Jag vill förstå det",
+        "burnout": "Ständig trötthet – hjälp mig förstå vad som ligger bakom",
+        "partner": "Vi bråkar hela tiden. Vad ligger bakom?",
+        "depression": "Inget känns roligt längre – jag vill komma till botten med varför",
+        "family": "Konflikter i familjen – var finns roten?",
+        "sleep": "Kan inte sova ordentligt; hjälp mig förstå varför",
+        "loneliness": "Ensamheten är alltid där, och jag vill förstå varför",
+        "selfesteem": "Kritiserar mig själv hela tiden – hjälp mig förstå varför",
+        "grief": "Efter förlusten av en närstående vill jag förstå hur jag ska leva vidare",
+        "anger": "Varifrån kommer min ilska? Jag vill förstå det",
+        "procrastination": "Skjuter hela tiden upp saker – hjälp mig reda ut det",
+        "other": "Vill förstå mig själv – var ska jag börja?"
+      },
+      "techniques": {
+        "anxiety": "Tipsa mig om vad jag kan göra när oron svämmar över",
+        "panic": "Hur ska jag bete mig under en panikattack?",
+        "burnout": "Vad hjälper mot ständig trötthet?",
+        "partner": "Finns det något sätt att prata om svåra saker med sin partner utan att bråka?",
+        "depression": "Säg mig vad jag kan göra när inget känns roligt längre",
+        "family": "Var ska jag börja för att konflikterna hemma ska bli lugnare?",
+        "sleep": "Vilka sätt finns för att somna in snabbare?",
+        "loneliness": "Kan man lära sig något som gör ensamheten lättare?",
+        "selfesteem": "Vill sluta kritisera mig själv – vilka tekniker hjälper?",
+        "grief": "Hjälp mig med ett råd: hur tar jag mig igenom smärtan efter en förlust?",
+        "anger": "Lär mig en teknik som hjälper mot ilska",
+        "procrastination": "Kanske finns det en teknik mot prokrastinering?",
+        "other": "Visa mig en enkel teknik som hjälper mig att lugna ner mig"
+      },
+      "track": {
+        "anxiety": "Från och med idag vill jag börja anteckna min oro",
+        "panic": "Tänker anteckna varje gång jag får en panikattack",
+        "burnout": "Hjälp mig att märka när jag är helt slut på ork",
+        "partner": "Låt oss anteckna tillsammans hur det går med min relation",
+        "depression": "Ska försöka föra dagbok: vad som gläder och vad som inte gör det",
+        "family": "Hur antecknar man bäst om dagen hemma har varit lugn?",
+        "sleep": "Lär mig att följa hur jag sover",
+        "loneliness": "För mig är det viktigt att märka när det känns ensamt och när det inte gör det",
+        "selfesteem": "Behöver anteckna hur jag ser på mig själv under dagen",
+        "grief": "Med start idag vill jag märka hur jag har det efter förlusten",
+        "anger": "Kan man följa när jag blir arg och vad som triggar det?",
+        "procrastination": "Finns det något sätt att anteckna när jag skjuter upp saker och varför?",
+        "other": "Skulle gärna vilja följa mitt må – kan du hjälpa mig att komma igång?"
+      },
+      "explore": {
+        "anxiety": "Får se hur du fungerar. Jag är ofta orolig",
+        "panic": "Det här är mitt första samtal av det här slaget – ska vi börja med panikattacker?",
+        "burnout": "Låt oss testa: jag är ständigt slut på ork",
+        "partner": "Testar att börja med det viktigaste – svårigheterna i relationen",
+        "depression": "Intressant att höra vad du säger: inget känns roligt längre",
+        "family": "Vi får se vad det blir. Hemma är det ofta konflikter",
+        "sleep": "Börjar med något enkelt: jag sover dåligt",
+        "loneliness": "Spännande att se hur du hjälper till. Mitt ämne är ensamhet",
+        "selfesteem": "Ska kolla vad du kan hjälpa till med – börjar med hur jag ser på mig själv",
+        "grief": "Vet inte var jag ska börja. Jag har förlorat en närstående",
+        "anger": "Vad säger du? Jag blir ofta arg",
+        "procrastination": "Nyfiken på ditt råd: jag skjuter upp allt hela tiden",
+        "other": "Vill bara se hur ett samtal går till"
+      }
+    }
+  }
+}

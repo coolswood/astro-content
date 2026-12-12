@@ -1,0 +1,113 @@
+{
+  "welcome": {
+    "greeting": "Halo! 👋",
+    "greetingNamed": "Halo, **{name}**! 👋",
+    "intro": "Di sini Anda dapat merapikan pikiran dan perasaan, menemukan dukungan, memahami diri lebih baik, dan sedikit demi sedikit mengubah hal-hal yang menghalangi hidup Anda.",
+    "lead": "Saya sedikit lebih dari sekadar obrolan AI biasa:",
+    "tiles": {
+      "memory": {
+        "title": "Memori jangka panjang",
+        "text": "Saya mengingat konteks percakapan kita, jadi Anda tidak perlu menceritakan semuanya dari awal setiap kali."
+      },
+      "personal": {
+        "title": "Pendekatan personal",
+        "text": "Saya tidak sekadar mendukung: saya memandu Anda melalui rencana pribadi dan memahami Anda lebih baik di setiap percakapan."
+      },
+      "summary": {
+        "title": "Ringkasan setiap hari",
+        "text": "Di malam hari saya akan membuat ringkasan: di mana kekuatan Anda terlihat, apa yang berubah, dan apa yang perlu dilatih."
+      },
+      "model": {
+        "title": "Model yang unik",
+        "text": "Di dasar saya ada model unik yang dilatih khusus untuk mengadakan dialog psikologis, memahami emosi dengan peka, dan membantu Anda memahami diri sendiri."
+      }
+    },
+    "outro": "Anda tidak perlu mencari kata yang tepat atau menunggu momen khusus untuk bicara. Mulailah dari apa yang Anda rasakan sekarang.",
+    "question": "Ceritakan, bagaimana kabar Anda hari ini?"
+  },
+  "quickReplies": {
+    "fallback": {
+      "vent": "Perlu meluapkan isi hati saja",
+      "insight": "Ingin memahami diri sendiri lebih baik",
+      "techniques": "Sarankan teknik untuk membantu saya tenang",
+      "explore": "Ceritakan bagaimana Anda membantu"
+    },
+    "goals": {
+      "vent": {
+        "anxiety": "Saat ini saya sangat cemas dan ingin bercerita tentang yang ada di hati",
+        "panic": "Kadang kena serangan panik, saya perlu membicarakannya",
+        "burnout": "Tenaga benar-benar habis, berat menyimpan semuanya sendiri",
+        "partner": "Ada kesulitan dalam hubungan, ingin membicarakannya dengan Anda",
+        "depression": "Tidak ada yang terasa menyenangkan; dengarkan saya, ya",
+        "family": "Di rumah selalu ada ketegangan; ajak saya bicara tentang itu",
+        "sleep": "Tidur saya buruk, tak ada yang bisa diajak berbagi — akan saya ceritakan",
+        "loneliness": "Merasa kesepian; cukup temani saya dan dengarkan",
+        "selfesteem": "Terus-menerus mengkritik diri sendiri, ingin mengatakannya dengan lantang",
+        "grief": "Kehilangan orang yang dicintai: berat, ingin berbagi dengan Anda",
+        "anger": "Sering marah, akan saya ceritakan apa adanya",
+        "procrastination": "Semua terus ditunda, ingin menuangkan semuanya",
+        "other": "Ingin meluapkan isi hati saja"
+      },
+      "insight": {
+        "anxiety": "Sering cemas dan ingin memahami dari mana asalnya",
+        "panic": "Mengapa serangan panik terjadi? Ingin memahaminya",
+        "burnout": "Kelelahan terus-menerus — bantu saya memahami penyebabnya",
+        "partner": "Kita terus bertengkar. Apa yang ada di baliknya?",
+        "depression": "Tidak ada yang terasa menyenangkan — ingin menggali akar penyebabnya",
+        "family": "Konflik dalam keluarga — di mana akarnya?",
+        "sleep": "Sulit tidur dengan nyenyak; bantu saya memahami kenapa",
+        "loneliness": "Merasa kesepian, dan ingin memahami kenapa begitu",
+        "selfesteem": "Terus-menerus mengkritik diri sendiri — bantu saya memahami kenapa",
+        "grief": "Setelah kehilangan orang yang dicintai, ingin memahami bagaimana menjalaninya",
+        "anger": "Dari mana datangnya kemarahan saya? Ingin memahaminya",
+        "procrastination": "Selalu menunda pekerjaan — bantu saya memahaminya",
+        "other": "Ingin memahami diri sendiri — mulai dari mana?"
+      },
+      "techniques": {
+        "anxiety": "Sarankan apa yang harus dilakukan saat cemas melanda",
+        "panic": "Bagaimana seharusnya bersikap saat serangan panik?",
+        "burnout": "Apa yang membantu mengatasi kelelahan yang terus-menerus?",
+        "partner": "Adakah cara membahas hal sulit dengan pasangan tanpa bertengkar?",
+        "depression": "Beri tahu saya apa yang harus dilakukan saat tidak ada yang terasa menyenangkan",
+        "family": "Dari mana sebaiknya memulai agar konflik di rumah lebih tenang?",
+        "sleep": "Cara apa yang membantu agar lebih cepat tertidur?",
+        "loneliness": "Bisakah belajar sesuatu agar kesepian tidak seberat itu?",
+        "selfesteem": "Ingin berhenti mengkritik diri sendiri — teknik apa yang membantu?",
+        "grief": "Bantu dengan saran: bagaimana menjalani duka setelah kehilangan?",
+        "anger": "Ajari saya teknik yang membantu mengatasi kemarahan",
+        "procrastination": "Mungkinkah ada teknik melawan prokrastinasi?",
+        "other": "Tunjukkan teknik sederhana yang membantu menenangkan diri"
+      },
+      "track": {
+        "anxiety": "Mulai hari ini — ingin mencatat kecemasan saya",
+        "panic": "Mau mencatat kapan saja serangan panik terjadi",
+        "burnout": "Bantu saya menyadari saat tenaga benar-benar habis",
+        "partner": "Mari kita catat bagaimana hubungan dengan pasangan berjalan",
+        "depression": "Akan mencoba membuat jurnal: apa yang menyenangkan dan apa yang tidak",
+        "family": "Bagaimana sebaiknya mencatat apakah hari di rumah berjalan tenang?",
+        "sleep": "Ajari saya melacak bagaimana saya tidur",
+        "loneliness": "Penting bagi saya menyadari kapan merasa kesepian dan kapan tidak",
+        "selfesteem": "Perlu mencatat bagaimana saya memperlakukan diri sepanjang hari",
+        "grief": "Sejak hari ini ingin menyadari bagaimana keadaan saya setelah kehilangan",
+        "anger": "Bisakah melacak kapan saya marah dan apa pemicunya?",
+        "procrastination": "Adakah cara mencatat kapan saya menunda pekerjaan dan alasannya?",
+        "other": "Ingin melacak kondisi saya — bisa bantu saya memulai?"
+      },
+      "explore": {
+        "anxiety": "Mau lihat bagaimana Anda bekerja. Saya sering cemas",
+        "panic": "Ini percakapan pertama saya semacam ini — mulai dari serangan panik?",
+        "burnout": "Mari kita coba: tenaga saya terus habis",
+        "partner": "Akan mencoba mulai dari yang paling penting — kesulitan dalam hubungan",
+        "depression": "Penasaran apa yang Anda katakan: tidak ada yang terasa menyenangkan",
+        "family": "Kita lihat hasilnya nanti. Di rumah sering terjadi konflik",
+        "sleep": "Mulai dari yang sederhana: saya tidur buruk",
+        "loneliness": "Tertarik melihat bagaimana Anda membantu. Saya mengalami kesepian",
+        "selfesteem": "Mencoba melihat apa yang bisa Anda bantu — mulai dari cara saya memandang diri",
+        "grief": "Tidak tahu harus mulai dari mana. Saya baru kehilangan orang yang dicintai",
+        "anger": "Apa kata Anda? Saya sering marah",
+        "procrastination": "Ingin tahu saran Anda: saya selalu menunda-nunda",
+        "other": "Sekadar ingin melihat bagaimana percakapan berjalan"
+      }
+    }
+  }
+}

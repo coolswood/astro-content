@@ -13,8 +13,13 @@
   что у контента, + специфика мобильного интерфейса: лаконичность,
   плейсхолдеры {…}/ICU, роль строки по @-мете).
 - **Раннер**: `bun scripts/translate.ts` — конвейер main → editor → review →
-  fix на локальной модели vLLM.
+  fix на локальной модели vLLM. Семейство промптов выбирается по пути файла
+  (`scripts/lib/prompt-kind.ts`): контент `main_chat/` — интерфейсные строки,
+  переводится правилами `ui`; остальное — `text`.
   Подробности и команды — [scripts/AI_INSTRUCTIONS.md](scripts/AI_INSTRUCTIONS.md).
+- **Разговорник главного чата**: `src/i18n/<lang>/main_chat/welcome.json`
+  → `/api/mindhealth/<lang>/main_chat/welcome.json`; структура и качество
+  переводов защищены тестом `tests/main-chat-welcome.test.ts`.
 
 Требования к качеству текста — в [TRANSLATION_GUIDELINES.md](TRANSLATION_GUIDELINES.md)
 и языковых файлах `TRANSLATION_GUIDELINES_*.md`; терминология КПТ фиксируют

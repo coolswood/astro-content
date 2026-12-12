@@ -1,0 +1,113 @@
+{
+  "welcome": {
+    "greeting": "Ahoj! 👋",
+    "greetingNamed": "Ahoj, **{name}**! 👋",
+    "intro": "Tady můžeš uspořádat své myšlenky a pocity, najít oporu, lépe pochopit sám sebe a postupně měnit to, co ti brání žít.",
+    "lead": "Jsem o něco víc než obyčejný AI chat:",
+    "tiles": {
+      "memory": {
+        "title": "Dlouhodobá paměť",
+        "text": "Pamatuji si kontext našich rozhovorů, takže nemusíš pokaždé vyprávět všechno znovu."
+      },
+      "personal": {
+        "title": "Osobní přístup",
+        "text": "Nejen že tě podporuji: vedu tě osobním plánem a s každým rozhovorem ti lépe rozumím."
+      },
+      "summary": {
+        "title": "Shrnutí každého dne",
+        "text": "Večer udělám bilanci: kde se ukázala tvá síla, co se změnilo a na čem stojí za to pracovat."
+      },
+      "model": {
+        "title": "Jedinečný model",
+        "text": "Mým základem je jedinečný model, speciálně trénovaný na vedení psychologického rozhovoru, jemné porozumění emocím a pomoc při pochopení sebe sama."
+      }
+    },
+    "outro": "Nemusíš hledat správná slova ani čekat na zvláštní příležitost k rozhovoru. Začni tím, co cítíš právě teď.",
+    "question": "Pověz, jak se máš dnes?"
+  },
+  "quickReplies": {
+    "fallback": {
+      "vent": "Potřebuju se jen vypovídat",
+      "insight": "Chci si lépe porozumět",
+      "techniques": "Doporuč nějakou techniku na zklidnění",
+      "explore": "Pověz, jak vlastně pomáháš"
+    },
+    "goals": {
+      "vent": {
+        "anxiety": "Teď je mi moc úzko a chci vyprávět, co je mi na srdci",
+        "panic": "Mívám panické ataky, potřebuju o nich mluvit",
+        "burnout": "Vůbec nemám sílu a těžko to všechno držet v sobě",
+        "partner": "Potíže ve vztahu, chci to s tebou probrat",
+        "depression": "Nic mě netěší, poslouchej mě, prosím",
+        "family": "Doma je pořád napětí, promluv se mnou o tom",
+        "sleep": "Špatně spím a není s kým to sdílet — povím to tobě",
+        "loneliness": "Je mi osaměle, prostě mi buď nablízku a poslouchej",
+        "selfesteem": "Pořád se kritizuji, chci to říct nahlas",
+        "grief": "Ztráta blízkého: je to těžké, chci se o to s tebou rozdělit",
+        "anger": "Často se zlobím, povím ti, jak to doopravdy je",
+        "procrastination": "Všechno odkládám na později a potřebuju to ze sebe dostat",
+        "other": "Chci se jen vypovídat"
+      },
+      "insight": {
+        "anxiety": "Často mám úzkost a chci pochopit, odkud se bere",
+        "panic": "Proč vznikají panické ataky? Chci tomu porozumět",
+        "burnout": "Neustálá únava — pomoz mi pochopit, v čem je příčina",
+        "partner": "Pořád se hádáme. Co je za tím?",
+        "depression": "Nic mě netěší — chci přijít na příčiny",
+        "family": "Konflikty v rodině — kde je jejich kořen?",
+        "sleep": "Nemůžu pořádně spát, pomoz mi pochopit proč",
+        "loneliness": "Je mi osaměle a chci pochopit, proč je to tak",
+        "selfesteem": "Neustále se kritizuji, pomoz mi pochopit proč",
+        "grief": "Po ztrátě blízkého chci pochopit, jak s tím žít",
+        "anger": "Odkud se bere můj vztek? Chci to pochopit",
+        "procrastination": "Úkoly pořád odkládám, pomoz mi to rozebrat",
+        "other": "Chci si porozumět — čím začít?"
+      },
+      "techniques": {
+        "anxiety": "Doporuč, co dělat, když mě přepadne úzkost",
+        "panic": "Jak se chovat během panického ataku?",
+        "burnout": "Co pomáhá, když mě trápí neustálá únava?",
+        "partner": "Existuje nějaký způsob, jak s partnerem řešit těžké věci bez hádek?",
+        "depression": "Poraď, co dělat, když mě nic netěší",
+        "family": "Čím začít, aby konflikty doma probíhaly klidněji?",
+        "sleep": "Jaké způsoby pomáhají rychleji usnout?",
+        "loneliness": "Dá se něco naučit, aby osamělost tolik netížila?",
+        "selfesteem": "Chci přestat se kritizovat — jaké techniky pomáhají?",
+        "grief": "Pomož radou: jak prožít bolest po ztrátě?",
+        "anger": "Nauč mě techniku, která pomáhá se vztekem",
+        "procrastination": "Není nějaká technika proti prokrastinaci?",
+        "other": "Ukaž jednoduchou techniku, která pomáhá ke klidu"
+      },
+      "track": {
+        "anxiety": "Začneme dnešním dnem — chci si všímat své úzkosti",
+        "panic": "Budu si zaznamenávat, kdy mám panické ataky",
+        "burnout": "Pomož mi všímat si, kdy mi úplně dojdou síly",
+        "partner": "Pojďme si zaznamenávat, jak se vyvíjí můj vztah",
+        "depression": "Zkusím si vést deník: co mě těší a co ne",
+        "family": "Jak nejlépe zaznamenávat, jestli den doma probíhá v klidu?",
+        "sleep": "Nauč mě sledovat, jak spím",
+        "loneliness": "Je pro mě důležité všímat si, kdy je mi osaměle a kdy ne",
+        "selfesteem": "Potřebuju zaznamenávat, jak k sobě celý den přistupuji",
+        "grief": "Od dnešního dne chci sledovat, jak se mi po ztrátě žije",
+        "anger": "Dá se sledovat, kdy se zlobím a kvůli čemu?",
+        "procrastination": "Existuje způsob, jak si zaznamenávat, kdy odkládám a proč?",
+        "other": "Chci sledovat, jak na tom jsem — pomůžeš mi začít?"
+      },
+      "explore": {
+        "anxiety": "Podívám se, jak pracuješ. Často je mi úzko",
+        "panic": "Je to můj první takový rozhovor — začneme panickými ataky?",
+        "burnout": "Zkusíme to — pořád mi docházejí síly",
+        "partner": "Chci začít tím hlavním — potíže ve vztahu",
+        "depression": "Zajímá mě, co řekneš: nic mě netěší",
+        "family": "Uvidíme, co z toho bude. Doma jsou časté konflikty",
+        "sleep": "Začnu něčím jednoduchým: špatně spím",
+        "loneliness": "Mám zájem pochopit, jak pomáháš. U mě je to osamělost",
+        "selfesteem": "Ověřím si, čím můžeš pomoct — začnu vztahem k sobě",
+        "grief": "Nevím, čím začít. Mám za sebou ztrátu blízkého",
+        "anger": "Co na to řekneš? Často se zlobím",
+        "procrastination": "Zvědavě čekám na tvou radu: všechno odkládám na později",
+        "other": "Stačí mi vidět, jak rozhovor probíhá"
+      }
+    }
+  }
+}

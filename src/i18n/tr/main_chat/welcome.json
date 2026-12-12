@@ -1,0 +1,113 @@
+{
+  "welcome": {
+    "greeting": "Merhaba! 👋",
+    "greetingNamed": "Merhaba, **{name}**! 👋",
+    "intro": "Burada düşüncelerinizi ve duygularınızı düzenleyebilir, destek bulabilir, kendinizi daha iyi tanıyabilir ve hayatınızı zorlaştıran şeyleri adım adım değiştirebilirsiniz.",
+    "lead": "Ben sıradan bir yapay zekâ sohbetinden biraz daha fazlasım:",
+    "tiles": {
+      "memory": {
+        "title": "Uzun süreli bellek",
+        "text": "Konuşmalarımızın bağlamını hatırlıyorum; bu yüzden her seferinde her şeyi baştan anlatmanız gerekmez."
+      },
+      "personal": {
+        "title": "Kişiye özel yaklaşım",
+        "text": "Sadece destek vermiyorum: sizi kişisel bir plan üzerinden yönlendiriyor ve her konuşmada sizi daha iyi anlıyorum."
+      },
+      "summary": {
+        "title": "Her günün özeti",
+        "text": "Akşam günün özetini çıkaracağım: gücünüz nerede ortaya çıktı, ne değişti ve üzerinde çalışmaya değer ne var."
+      },
+      "model": {
+        "title": "Eşsiz bir model",
+        "text": "Temelimde, psikolojik diyalog kurmak, duyguları ince bir şekilde anlamak ve kendinizi anlamanıza yardımcı olmak için özel olarak eğitilmiş eşsiz bir model var."
+      }
+    },
+    "outro": "Doğru kelimeleri bulmanıza ya da konuşmak için özel bir sebep beklemenize gerek yok. Şu an hissettiğiniz şeyle başlayın.",
+    "question": "Anlatın, bugün nasılsınız?"
+  },
+  "quickReplies": {
+    "fallback": {
+      "vent": "Sadece konuşup rahatlamam gerekiyor",
+      "insight": "Kendimi daha iyi anlamak istiyorum",
+      "techniques": "Sakinleşmeme yardımcı olacak bir teknik önerin",
+      "explore": "Nasıl yardımcı olduğunuzu anlatın"
+    },
+    "goals": {
+      "vent": {
+        "anxiety": "Şu an çok kaygılıyım, içimden geçenleri anlatmak istiyorum",
+        "panic": "Bazen panik ataklarım oluyor, bunun hakkında konuşmam gerekiyor",
+        "burnout": "Hiç gücüm kalmadı, bunu içimde tutmak zor",
+        "partner": "İlişkimde zorluklar yaşıyorum, bunu sizinle konuşmak istiyorum",
+        "depression": "Hiçbir şey bana keyif vermiyor; lütfen beni dinleyin",
+        "family": "Evde sürekli bir gerginlik var; lütfen bununla ilgili benimle konuşun",
+        "sleep": "Kötü uyuyorum ve paylaşacak kimsem yok — size anlatacağım",
+        "loneliness": "Kendimi yalnız hissediyorum; sadece yanımda kalın ve beni dinleyin",
+        "selfesteem": "Sürekli kendimi eleştiriyorum, bunu yüksek sesle söylemek istiyorum",
+        "grief": "Sevdiğim birini kaybettim: çok zor, sizinle paylaşmak istiyorum",
+        "anger": "Sık sık öfkeleniyorum, olduğu gibi anlatacağım",
+        "procrastination": "Her şeyi sonraya bırakıyorum, içimdekileri dökmek istiyorum",
+        "other": "İçimi dökmek istiyorum"
+      },
+      "insight": {
+        "anxiety": "Sık kaygılanıyorum ve bunun nereden geldiğini anlamak istiyorum",
+        "panic": "Panik ataklar neden oluyor? Anlamak istiyorum",
+        "burnout": "Hiç geçmeyen yorgunluk — nedenini anlamama yardım edin",
+        "partner": "Durmadan tartışıyoruz. Bunun arkasında ne var?",
+        "depression": "Hiçbir şey bana keyif vermiyor — nedenlerine inmek istiyorum",
+        "family": "Aile içinde çatışmalar — kökleri nerede?",
+        "sleep": "Düzgün uyuyamıyorum; nedenini anlamama yardım edin",
+        "loneliness": "Kendimi yalnız hissediyorum ve bunun neden olduğunu anlamak istiyorum",
+        "selfesteem": "Sürekli kendimi eleştiriyorum — nedenini anlamama yardım edin",
+        "grief": "Sevdiğim birini kaybettikten sonra bununla nasıl yaşayacağımı anlamak istiyorum",
+        "anger": "Öfkem nereden geliyor? Bunu anlamak istiyorum",
+        "procrastination": "İşleri hep sonraya bırakıyorum — bunu anlamama yardım edin",
+        "other": "Öncelikle kendimi anlamak istiyorum — nereden başlamalıyım?"
+      },
+      "techniques": {
+        "anxiety": "Kaygı bastırdığında ne yapabileceğimi önerin",
+        "panic": "Panik atak sırasında nasıl davranmalıyım?",
+        "burnout": "Sürekli yorgunlukla baş etmeye ne yardımcı oluyor?",
+        "partner": "Partnerimle zor konuları kavga etmeden konuşmanın bir yolu var mı?",
+        "depression": "Hiçbir şey keyif vermediğinde ne yapacağımı söyleyin",
+        "family": "Evdeki çatışmalar daha sakin geçsin diye nereden başlamalıyım?",
+        "sleep": "Daha çabuk uyumayı sağlayan yollar neler?",
+        "loneliness": "Yalnızlığı daha az zorlayacak bir şey öğrenilebilir mi?",
+        "selfesteem": "Kendimi eleştirmeyi bırakmak istiyorum — hangi teknikler yardımcı oluyor?",
+        "grief": "Bir öneriyle yardım edin: kaybın acısını nasıl atlatırım?",
+        "anger": "Öfkeye karşı yardımcı olan bir teknik öğretin",
+        "procrastination": "Belki ertelemeye karşı bir teknik vardır?",
+        "other": "Sakinleşmeye yarayan basit bir teknik gösterin"
+      },
+      "track": {
+        "anxiety": "Bugünden başlayalım — kaygımı not etmek istiyorum",
+        "panic": "Hangi zamanlarda panik atak yaşadığımı not edeceğim",
+        "burnout": "Gücümün tükendiği anları fark etmeme yardım edin",
+        "partner": "Partnerimle ilişkimizin nasıl gittiğini birlikte not edelim",
+        "depression": "Günlük tutmayı deneyeceğim: ne keyif veriyor, ne vermiyor",
+        "family": "Evdeki günün sakin geçip geçmediğini en iyi nasıl not ederim?",
+        "sleep": "Uykumu nasıl takip edeceğimi bana öğretin",
+        "loneliness": "Yalnız olduğu ve olmadığı anları fark etmek benim için önemli",
+        "selfesteem": "Gün boyunca kendime nasıl davrandığımı not etmem gerekiyor",
+        "grief": "Kayıptan sonra nasıl yaşadığımı bugünden itibaren fark etmek istiyorum",
+        "anger": "Öfkelendiğim anları ve sebebini takip edebilir miyim?",
+        "procrastination": "İşleri ertelediğim anları ve sebebini not etmenin bir yolu var mı?",
+        "other": "Durumumu takip etmek istiyorum — başlamama yardım eder misiniz?"
+      },
+      "explore": {
+        "anxiety": "Nasıl çalıştığınızı göreceğim. Ben sık sık kaygılanıyorum",
+        "panic": "Benim böyle ilk sohbetim — panik ataklarla başlayalım mı?",
+        "burnout": "Hadi deneyelim: ben sürekli yorgunum",
+        "partner": "Esas meseleden başlamayı deneyeceğim — ilişkideki zorluklar",
+        "depression": "Ne diyeceğinizi merak ediyorum: hiçbir şey bana keyif vermiyor",
+        "family": "Bakalım ne çıkacak. Evde sık çatışma oluyor",
+        "sleep": "Basit bir şeyle başlıyorum: kötü uyuyorum",
+        "loneliness": "İlginç, nasıl yardım ettiğinizi görmek. Bende yalnızlık var",
+        "selfesteem": "Hangi konularda yardımcı olabileceğinizi sınayacağım — kendime ilişkimden başlayarak",
+        "grief": "Nereden başlayacağımı bilmiyorum. Sevdiğim birini kaybettim",
+        "anger": "Sizce? Ben sık sık öfkeleniyorum",
+        "procrastination": "Tavsiyenizi merak ediyorum: her şeyi sonraya bırakıyorum",
+        "other": "Bir sohbetin nasıl geçtiğini sadece görmek istiyorum"
+      }
+    }
+  }
+}

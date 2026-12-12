@@ -66,13 +66,14 @@ import {
   type StageModelMap,
 } from './lib/pipeline.js';
 import { MAX_REPAIR_GROUPS, repairDuplicateGroups } from './lib/duplicate-repair.js';
+import { repairOpenings } from './lib/opening-repair.js';
 import {
   emotionCatalogFromPsyDir,
   enforceEmotionInvariant,
   type EmotionInvariantReport,
   type EmotionRejectedEdit,
 } from './lib/emotion-invariant.js';
-import { TranslationState, type ScopeState } from './lib/state.js';
+import { TranslationState, saveAfterUnmark, type ScopeState } from './lib/state.js';
 import { analyzeTree, keysToTranslate, type Analysis } from './lib/analyze.js';
 import {
   validateTranslation,
@@ -81,6 +82,8 @@ import {
   type ValidationIssue,
 } from './lib/validation.js';
 import { judgeFile } from './lib/judge.js';
+import { promptKindFor } from './lib/prompt-kind.js';
+import { contentNotesFor } from './lib/content-notes.js';
 import {
   restoreMediaPaths,
   sourceLeavesForLang,
@@ -793,7 +796,9 @@ async function runContent(ctx: RunCtx): Promise<number> {
       tDead = 0,
       tTodo = 0;
     for (const item of items) {
-      console.log(`\n📋 ${item.relPath} (листьев ru: ${Object.keys(item.ruLeaves).length})`);
+      console.log(
+        `\n📋 ${item.relPath} (листьев ru: ${Object.keys(item.ruLeaves).length}, промпт: ${promptKindFor(item.relPath)})`,
+      );
       for (const lang of ctx.langs) {
         const a = item.perLang[lang];
         const todo = keysToTranslate(a, args.full, Object.keys(item.ruLeaves));
@@ -862,6 +867,17 @@ async function runContent(ctx: RunCtx): Promise<number> {
   let cursor = 0;
   /** Переведённые листья по файлам и локалям — для коллегии после перевода. */
   const judgeTargets: Record<string, Record<string, string[]>> = {};
+  /**
+   * Leaves whose translation failed a check (file → leaves). The state is
+   * shared by all languages of a file: a successful sibling language marks the
+   * same keys, so the mark is dropped only after ALL marking is done (below).
+   */
+  const failedLeaves = new Map<ContentItem, Set<string>>();
+  const noteFailedLeaves = (item: ContentItem, leaves: string[]) => {
+    const set = failedLeaves.get(item) ?? new Set<string>();
+    for (const p of leaves) set.add(p);
+    failedLeaves.set(item, set);
+  };
   const worker = async (): Promise<void> => {
     while (cursor < tasks.length) {
       const { item, lang, todo } = tasks[cursor++]!;
@@ -878,7 +894,8 @@ async function runContent(ctx: RunCtx): Promise<number> {
       const targetPath = path.join(ROOT, 'src', 'i18n', lang.toLowerCase(), item.relPath);
       const currentTarget = await readJsonOr<any>(targetPath, {});
       const translated = await translateWithRetries(
-        ctx, lang, 'text', payload, sentLeaves, undefined, undefined, flattenLeaves(currentTarget ?? {}),
+        ctx, lang, promptKindFor(item.relPath), payload, sentLeaves, undefined,
+        contentNotesFor(item.relPath, item.ruLeaves, lang), flattenLeaves(currentTarget ?? {}),
       );
       if (!translated) {
         failures++;
@@ -888,37 +905,148 @@ async function runContent(ctx: RunCtx): Promise<number> {
       // Запись: только после полного успеха; target читаем свежим (не залипшим).
       const target = await readJsonOr<any>(targetPath, {});
       applyLeaves(target, translated);
+      // Разные начала реплик (main_chat/welcome.json): стадии после MAIN мета
+      // не видят и унифицируют начала («I'm …» ×10 в цели) — точечный ремонт
+      // только нарушивших реплик, тем же правилом, что проверяет guard-тест.
+      const openings = await repairOpenings({
+        client: ctx.client,
+        lang,
+        kind: promptKindFor(item.relPath),
+        relPath: item.relPath,
+        ruLeaves: item.ruLeaves,
+        result: target,
+        sourceLocale: ctx.cfg.sourceLocale,
+      }).catch((err: unknown) => {
+        // The repair crashed (model unavailable): this locale is not written and
+        // marks nothing, but a sibling language marks the same shared keys — note
+        // the sent leaves, or the next incremental run skips this locale as up to date.
+        noteFailedLeaves(item, Object.keys(sentLeaves));
+        throw err;
+      });
+      if (openings.before > 0) {
+        console.log(
+          `   🔀 начала реплик: совпадало ${openings.before} → ${openings.after}` +
+            (openings.failed.length > 0 ? ` (не исправлено: ${openings.failed.join(', ')})` : ''),
+        );
+      }
+      // Violations left (no candidate passed in all attempts): the file is NOT
+      // written — a failed check like any other. Saved, the violation would
+      // live in the file for good: the next incremental run skips keys already
+      // marked as translated.
+      if (openings.after > 0) {
+        failures++;
+        noteFailedLeaves(item, Object.keys(sentLeaves));
+        console.error(
+          `   🛑 ${lang} ${item.relPath}: разные начала не восстановлены (${openings.failed.join(', ')}) — файл не записан`,
+        );
+        continue;
+      }
       await writeJsonAtomic(targetPath, target);
       ctx.state.markTranslated(item.scope, sentLeaves);
       await ctx.state.save();
       console.log(`   💾 Записано ${Object.keys(translated).length} ключей → ${path.relative(ROOT, targetPath)}`);
-      (judgeTargets[item.relPath] ??= {})[lang] = todo;
+      // The repair may have rewritten a chip outside `todo` (a later chip of the
+      // group that stayed on disk): the judge must see it too. `repaired` holds
+      // bare leaf paths, `todo` — paths with a leading slash.
+      (judgeTargets[item.relPath] ??= {})[lang] = [
+        ...new Set([...todo, ...openings.repaired.map((p) => `/${p}`)]),
+      ];
     }
   };
-  await Promise.all(Array.from({ length: Math.min(ctx.concurrency, tasks.length) }, worker));
+  // The error in flight when the run crashed; a failed state save in `finally`
+  // must not replace it.
+  let runError: unknown;
+  try {
+    // Wait for EVERY worker, even when one has crashed: the unmark in `finally`
+    // must come after ALL marking is done — a survivor still marking the keys
+    // shared by all languages of the file would otherwise bring the marks back.
+    const settled = await Promise.allSettled(
+      Array.from({ length: Math.min(ctx.concurrency, tasks.length) }, worker),
+    );
+    for (const r of settled) if (r.status === 'rejected') throw r.reason;
 
-  // Коллегия: судим только что переведённые листья, правки вписываются циклом
-  // до раунда без правок («критикуй отдельно, правь отдельно» поверх конвейера).
-  if (ctx.args.judge) {
-    for (const [relPath, perLang] of Object.entries(judgeTargets)) {
-      const ruJson = items.find((i) => i.relPath === relPath)?.ruJson;
-      if (!ruJson) continue;
-      const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
-      const results = await judgeFile({
-        client: ctx.client,
-        relFile: relPath,
-        ruJson,
-        perLang,
-        apply: true,
-        maxRounds: ctx.args.judgeRounds,
-        reportDir: path.join('scripts', 'qa', 'reports', `${stamp}-judge-${relPath.replace(/[/.]/g, '-').replace(/^-|-$/g, '')}`),
-      });
-      const fixed = results.reduce((n, r) => n + r.totalApplied, 0);
-      const notConverged = results.filter((r) => !r.converged).map((r) => r.lang);
-      console.log(
-        `\n⚖️ Коллегия по ${relPath}: правок ${fixed}` +
-          (notConverged.length > 0 ? `; НЕ сошлись локали: ${notConverged.join(', ')}` : '; сошлось'),
-      );
+    // Коллегия: судим только что переведённые листья, правки вписываются циклом
+    // до раунда без правок («критикуй отдельно, правь отдельно» поверх конвейера).
+    if (ctx.args.judge) {
+      for (const [relPath, perLang] of Object.entries(judgeTargets)) {
+        const item = items.find((i) => i.relPath === relPath);
+        if (!item) continue;
+        const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
+        // Judge edits go to disk inside judgeFile and cannot be rolled back. When a
+        // later step crashes (judge report, post-judge repair, write of the repaired
+        // file), the judged leaves of this run have not all been checked after the
+        // judge: they lose the "translated" mark (see failedLeaves), so the next run
+        // takes them afresh instead of skipping them as up to date.
+        const noteUnchecked = (err: unknown): never => {
+          noteFailedLeaves(item, Object.values(perLang).flat());
+          throw err;
+        };
+        const results = await judgeFile({
+          client: ctx.client,
+          relFile: relPath,
+          kind: promptKindFor(relPath),
+          ruJson: item.ruJson,
+          // Notes depend on the target language (in de/fr/nl/sv one chip per group
+          // MAY start with «I») — the judge gets them per locale, like the main stage.
+          ruMeta: (lang) => contentNotesFor(relPath, flattenLeaves(item.ruJson), lang),
+          perLang,
+          apply: true,
+          maxRounds: ctx.args.judgeRounds,
+          reportDir: path.join('scripts', 'qa', 'reports', `${stamp}-judge-${relPath.replace(/[/.]/g, '-').replace(/^-|-$/g, '')}`),
+        }).catch(noteUnchecked);
+        const fixed = results.reduce((n, r) => n + r.totalApplied, 0);
+        const notConverged = results.filter((r) => !r.converged).map((r) => r.lang);
+        console.log(
+          `\n⚖️ Коллегия по ${relPath}: правок ${fixed}` +
+            (notConverged.length > 0 ? `; НЕ сошлись локали: ${notConverged.join(', ')}` : '; сошлось'),
+        );
+        // Судья переписывает листья и может вернуть одинаковые начала реплик —
+        // точечный ремонт тем же правилом; запись файла — только при правках.
+        for (const lang of Object.keys(perLang)) {
+          const targetPath = path.join(ROOT, 'src', 'i18n', lang.toLowerCase(), relPath);
+          const target = await readJsonOr<any>(targetPath, null);
+          if (target == null) continue;
+          const openings = await repairOpenings({
+            client: ctx.client,
+            lang,
+            kind: promptKindFor(relPath),
+            relPath,
+            ruLeaves: item.ruLeaves,
+            result: target,
+            sourceLocale: ctx.cfg.sourceLocale,
+          }).catch(noteUnchecked);
+          if (openings.fixed > 0) {
+            await writeJsonAtomic(targetPath, target).catch(noteUnchecked);
+          }
+          // Judge edits are already on disk and cannot be rolled back. The chips
+          // that stayed broken lose their "translated" mark (see failedLeaves), so
+          // the next run translates them afresh instead of skipping the file as up
+          // to date; the run is a failure. `failed` holds bare leaf paths, the
+          // state keys carry a leading slash.
+          if (openings.after > 0) {
+            failures++;
+            noteFailedLeaves(item, openings.failed.map((p) => `/${p}`));
+            console.error(
+              `   🛑 ${lang} ${relPath}: после коллегии остались одинаковые начала реплик (${openings.failed.join(', ')}) — повторный запуск переведёт их заново`,
+            );
+          }
+        }
+      }
+    }
+  } catch (err) {
+    runError = err;
+    throw err;
+  } finally {
+    // A failed check must not stay marked as translated — not even when a later
+    // stage crashed (judge, file write): the successful language has already saved
+    // the shared marks. The mark is dropped here, once all workers have finished and
+    // all languages have marked theirs — the next incremental run takes these leaves
+    // afresh instead of skipping them as up to date.
+    if (failedLeaves.size > 0) {
+      for (const [item, leaves] of failedLeaves) {
+        ctx.state.unmarkTranslated(item.scope, [...leaves]);
+      }
+      await saveAfterUnmark(ctx.state, runError);
     }
   }
   return failures;

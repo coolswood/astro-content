@@ -85,6 +85,16 @@ export class TranslationState {
     this.dirty = true;
   }
 
+  /**
+   * Drops the "translated" mark of the given leaves: their translation failed a
+   * post-check but is already on disk, so the next incremental run must take
+   * them afresh instead of skipping the file as up to date.
+   */
+  unmarkTranslated(scope: ScopeState, leaves: string[]): void {
+    for (const p of leaves) delete scope[p];
+    this.dirty = true;
+  }
+
   /** Выкидывает из scope пути, которых больше нет в ru (мёртвые). Возвращает число удалённых. */
   pruneScope(scope: ScopeState, validPaths: Set<string>): number {
     let removed = 0;
@@ -108,5 +118,24 @@ export class TranslationState {
     });
     this.saveChain = run.catch(() => {}); // цепочка не рвётся на ошибке одной записи
     return run;
+  }
+}
+
+/**
+ * `save()` for the `finally` of a run that has unmarked leaves. A failed write
+ * must not replace the error that brought the run there (`cause`): it is
+ * logged, and the original keeps flying. Without an original the write error
+ * is the failure of the run and is thrown as is.
+ */
+export async function saveAfterUnmark(state: { save(): Promise<void> }, cause: unknown): Promise<void> {
+  try {
+    await state.save();
+  } catch (saveErr) {
+    if (cause === undefined) throw saveErr;
+    console.error(
+      `⚠️ State перевода не перезаписан после снятия отметок «переведено» ` +
+        `(${saveErr instanceof Error ? saveErr.message : String(saveErr)}): ` +
+        `следующий запуск может счесть эти ключи переведёнными и пропустить их.`,
+    );
   }
 }

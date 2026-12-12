@@ -2,7 +2,7 @@ import { describe, test, expect } from 'bun:test';
 import { mkdtemp } from 'fs/promises';
 import { join } from 'path';
 import { tmpdir } from 'os';
-import { TranslationState, hashLeaf } from '../scripts/lib/state.js';
+import { TranslationState, hashLeaf, saveAfterUnmark } from '../scripts/lib/state.js';
 import { analyzeTree, keysToTranslate } from '../scripts/lib/analyze.js';
 
 const ru = {
@@ -71,6 +71,24 @@ describe('TranslationState', () => {
     expect(scope['/title']).toBe(hashLeaf('Заголовок'));
   });
 
+  test('unmarkTranslated: ключ снова считается изменённым и так хранится на диске', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'tstate-'));
+    const file = join(dir, 'state.json');
+    const s1 = await TranslationState.load(file);
+    const scope = s1.ensureScope('x', ruLeaves);
+    await s1.save();
+
+    // A chip's translation failed a post-check after the file had been written:
+    // the next incremental run must take this chip afresh, not skip the file.
+    s1.unmarkTranslated(scope, ['/body']);
+    await s1.save();
+
+    const s2 = await TranslationState.load(file);
+    const scope2 = s2.ensureScope('x', ruLeaves);
+    expect(Object.keys(scope2)).toHaveLength(3);
+    expect(analyzeTree(ruLeaves, ruLeaves, scope2).changed).toEqual(['/body']);
+  });
+
   test('save пишет атомарный валидный JSON', async () => {
     const dir = await mkdtemp(join(tmpdir(), 'tstate-'));
     const file = join(dir, 'nested', 'state.json');
@@ -79,6 +97,35 @@ describe('TranslationState', () => {
     await s.save();
     const s2 = await TranslationState.load(file);
     expect(Object.keys(s2.ensureScope('ui', ruLeaves))).toHaveLength(4);
+  });
+});
+
+describe('saveAfterUnmark', () => {
+  const failing = { save: async () => { throw new Error('ENOSPC'); } };
+
+  test('сбой записи state не подменяет исходное исключение запуска', async () => {
+    // The shape of runContent: the save runs in `finally` while the run's own
+    // error is in flight — that error, not the save error, must reach the caller.
+    const original = new Error('judge crashed');
+    let seen: unknown;
+    try {
+      try {
+        throw original;
+      } finally {
+        await saveAfterUnmark(failing, original);
+      }
+    } catch (err) {
+      seen = err;
+    }
+    expect(seen).toBe(original);
+  });
+
+  test('без исходного исключения сбой записи пробрасывается', async () => {
+    await expect(saveAfterUnmark(failing, undefined)).rejects.toThrow('ENOSPC');
+  });
+
+  test('успешная запись проходит молча', async () => {
+    await expect(saveAfterUnmark({ save: async () => {} }, undefined)).resolves.toBeUndefined();
   });
 });
 

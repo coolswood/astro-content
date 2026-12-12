@@ -1,0 +1,113 @@
+{
+  "welcome": {
+    "greeting": "Olá! 👋",
+    "greetingNamed": "Olá, **{name}**! 👋",
+    "intro": "Aqui você pode organizar seus pensamentos e emoções, encontrar apoio, se conhecer melhor e mudar, aos poucos, aquilo que está te impedindo de viver.",
+    "lead": "Sou um pouco mais do que um chat de IA comum:",
+    "tiles": {
+      "memory": {
+        "title": "Memória de longo prazo",
+        "text": "Eu lembro do contexto das nossas conversas, então você não precisa contar tudo de novo toda vez."
+      },
+      "personal": {
+        "title": "Abordagem personalizada",
+        "text": "Eu não ofereço só apoio: te levo por um plano pessoal e, a cada conversa, entendo você melhor."
+      },
+      "summary": {
+        "title": "O resumo de cada dia",
+        "text": "À noite, eu faço um balanço: onde sua força apareceu, o que mudou e no que vale a pena trabalhar."
+      },
+      "model": {
+        "title": "Um modelo único",
+        "text": "Na minha base está um modelo único, treinado especialmente para conduzir diálogos psicológicos, entender emoções com sensibilidade e ajudar você a se compreender."
+      }
+    },
+    "outro": "Não precisa encontrar as palavras certas nem esperar uma ocasião especial para conversar. Comece pelo que você está sentindo agora.",
+    "question": "Me conta, como você está hoje?"
+  },
+  "quickReplies": {
+    "fallback": {
+      "vent": "Só preciso desabafar",
+      "insight": "Quero me entender melhor",
+      "techniques": "Sugere uma técnica para eu me acalmar",
+      "explore": "Me conta como você ajuda"
+    },
+    "goals": {
+      "vent": {
+        "anxiety": "Agora estou com muita ansiedade e quero contar o que estou sentindo",
+        "panic": "Às vezes tenho ataques de pânico, preciso falar sobre isso",
+        "burnout": "Estou sem forças nenhuma, e é difícil guardar tudo para mim",
+        "partner": "Ando com dificuldades no relacionamento, quero conversar sobre isso com você",
+        "depression": "Nada me dá alegria; me escuta, por favor",
+        "family": "Em casa é sempre tenso; conversa comigo sobre isso",
+        "sleep": "Dormo mal e não tenho com quem dividir — vou te contar",
+        "loneliness": "A solidão está pesando; fica aqui comigo e me escuta",
+        "selfesteem": "Vivo me criticando, quero dizer isso em voz alta",
+        "grief": "Perdi alguém querido: está difícil, quero dividir com você",
+        "anger": "Fico com raiva com frequência, e vou contar como é",
+        "procrastination": "Deixo tudo para depois, preciso colocar tudo para fora",
+        "other": "Quero só desabafar"
+      },
+      "insight": {
+        "anxiety": "Sinto ansiedade com frequência e quero entender de onde vem",
+        "panic": "Por que os ataques de pânico acontecem? Quero entender",
+        "burnout": "Cansaço constante: me ajuda a entender qual é a causa",
+        "partner": "A gente briga o tempo todo. O que tem por trás disso?",
+        "depression": "Nada me dá alegria: quero chegar ao fundo das causas",
+        "family": "Conflitos na família: onde está a raiz deles?",
+        "sleep": "Não consigo dormir direito; me ajuda a entender por quê",
+        "loneliness": "Uma sensação de solidão me acompanha, e quero entender por quê",
+        "selfesteem": "Vivo me criticando: me ajuda a entender por quê",
+        "grief": "Depois de perder alguém querido, quero entender como lidar com isso",
+        "anger": "De onde vem minha raiva? Quero entender isso",
+        "procrastination": "Fico adiando as coisas o tempo todo; me ajuda a dar um jeito nisso",
+        "other": "Quero me entender: por onde começo?"
+      },
+      "techniques": {
+        "anxiety": "Me aconselha sobre o que fazer quando a ansiedade toma conta",
+        "panic": "Como devo agir durante um ataque de pânico?",
+        "burnout": "O que ajuda a lidar com o cansaço constante?",
+        "partner": "Existe alguma maneira de falar de assuntos difíceis com o parceiro sem brigar?",
+        "depression": "Pode me dar uma dica do que fazer quando nada me dá alegria",
+        "family": "Por onde começar para os conflitos em casa serem mais tranquilos?",
+        "sleep": "Quais maneiras existem para dormir mais rápido?",
+        "loneliness": "Dá para aprender algo para a solidão pesar menos?",
+        "selfesteem": "Quero parar de me criticar: quais técnicas ajudam?",
+        "grief": "Preciso de um conselho: como atravessar a dor de uma perda?",
+        "anger": "Ensina uma técnica que ajude com a raiva",
+        "procrastination": "Será que existe uma técnica contra a procrastinação?",
+        "other": "Mostra uma técnica simples que ajude a acalmar"
+      },
+      "track": {
+        "anxiety": "Vamos começar por hoje: quero registrar minha ansiedade",
+        "panic": "Vou anotar quando tenho ataques de pânico",
+        "burnout": "Me ajuda a notar quando estou sem forças",
+        "partner": "Que tal registrar como está sendo meu relacionamento",
+        "depression": "Pretendo manter um diário: o que me dá alegria e o que não dá",
+        "family": "Qual é a melhor forma de registrar se o dia em casa foi tranquilo?",
+        "sleep": "Ensina como eu posso acompanhar meu sono",
+        "loneliness": "Para mim é importante notar quando estou sozinho e quando não",
+        "selfesteem": "Preciso registrar como me sinto em relação a mim ao longo do dia",
+        "grief": "A partir de hoje quero notar como estou lidando com a perda",
+        "anger": "Dá para registrar quando sinto raiva e o que a dispara?",
+        "procrastination": "Tem como registrar quando estou adiando as coisas e por quê?",
+        "other": "Quero acompanhar como estou: me ajuda a começar?"
+      },
+      "explore": {
+        "anxiety": "Vou testar como você funciona. Sinto ansiedade com frequência",
+        "panic": "Essa é minha primeira conversa desse tipo: começamos pelos ataques de pânico?",
+        "burnout": "Vamos tentar: estou sempre sem forças",
+        "partner": "A ideia é começar pelo mais importante: as dificuldades no relacionamento",
+        "depression": "Queria saber o que você dirá: nada me dá alegria",
+        "family": "Depois a gente vê o que sai disso. Em casa os conflitos são frequentes",
+        "sleep": "Começo pelo simples: durmo mal",
+        "loneliness": "Dá curiosidade saber como você ajuda. O meu assunto é a solidão",
+        "selfesteem": "Adoraria conferir em que você pode ajudar — começo pelo modo como me vejo",
+        "grief": "Não sei por onde começar. Perdi alguém querido",
+        "anger": "E você, o que acha? Sinto raiva com frequência",
+        "procrastination": "Gostaria de saber o que você sugere: deixo tudo para depois",
+        "other": "Quero só ver como é uma conversa"
+      }
+    }
+  }
+}

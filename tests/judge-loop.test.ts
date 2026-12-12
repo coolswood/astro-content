@@ -230,3 +230,46 @@ describe('коллегия — ранний стоп по вердикту publi
     expect(results[0].totalApplied).toBe(1);
   });
 });
+
+describe('коллегия — ruMeta по локали', () => {
+  test('ruMeta-функция получает язык локали: заметки судьи зависят от языка перевода', async () => {
+    tmp = await fs.mkdtemp(path.join(os.tmpdir(), 'judge-meta-'));
+    const relFile = 't.json';
+    for (const lang of ['de', 'en']) {
+      const targetPath = path.join(tmp, 'src', 'i18n', lang, relFile);
+      await fs.mkdir(path.dirname(targetPath), { recursive: true });
+      await fs.writeFile(targetPath, JSON.stringify({ title: 'Hello' }));
+    }
+
+    const base = fakeJudgeClient([
+      ISSUES_CLEAN, REVIEW_EMPTY, REC_NONE, // de
+      ISSUES_CLEAN, REVIEW_EMPTY, REC_NONE, // en
+    ]);
+    /** Items of the issues stage per locale (the stage that carries the meta). */
+    const itemsByLang: Record<string, any[]> = {};
+    const client: StageClient = {
+      name: 'fake',
+      async complete(req: StageRequest) {
+        const body = JSON.parse(req.user);
+        if (body.sourceLocale && body.items) itemsByLang[body.targetLocale] = body.items;
+        return base.complete(req);
+      },
+    };
+
+    await judgeFile({
+      client,
+      relFile,
+      ruJson: { title: 'Привет' },
+      perLang: { de: ['/title'], en: ['/title'] },
+      ruMeta: (lang) => ({ title: `note:${lang}` }),
+      apply: true,
+      maxRounds: 1,
+      rootOverride: tmp,
+    });
+
+    expect(Object.keys(itemsByLang).sort()).toEqual(['de', 'en']);
+    // The note of the leaf, stringified per item — and it is the note of THIS locale.
+    expect(JSON.parse(itemsByLang.de![0]!.meta)).toBe('note:de');
+    expect(JSON.parse(itemsByLang.en![0]!.meta)).toBe('note:en');
+  });
+});

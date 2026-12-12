@@ -1,0 +1,113 @@
+{
+  "welcome": {
+    "greeting": "Bonjour ! 👋",
+    "greetingNamed": "Bonjour, **{name}** ! 👋",
+    "intro": "Ici, vous pouvez voir plus clair dans vos pensées et vos émotions, trouver du soutien, mieux vous comprendre et changer peu à peu ce qui vous empêche de vivre.",
+    "lead": "Je suis un peu plus qu’un simple chat IA :",
+    "tiles": {
+      "memory": {
+        "title": "Mémoire de long terme",
+        "text": "Je me souviens du contexte de nos conversations : pas besoin de tout raconter à nouveau à chaque fois."
+      },
+      "personal": {
+        "title": "Approche personnalisée",
+        "text": "Je ne me contente pas de vous soutenir : je vous guide dans un plan personnel et je vous comprends mieux à chaque conversation."
+      },
+      "summary": {
+        "title": "Le bilan de chaque journée",
+        "text": "Le soir, je fais le bilan : où votre force s’est montrée, ce qui a changé et sur quoi il vaut la peine de travailler."
+      },
+      "model": {
+        "title": "Un modèle unique",
+        "text": "Je repose sur un modèle unique, spécialement entraîné pour mener un dialogue psychologique, percevoir finement les émotions et vous aider à mieux vous comprendre."
+      }
+    },
+    "outro": "Pas besoin de trouver les mots justes ni d’attendre une occasion spéciale pour parler. Commencez simplement par ce que vous ressentez là, maintenant.",
+    "question": "Racontez-moi : comment allez-vous aujourd’hui ?"
+  },
+  "quickReplies": {
+    "fallback": {
+      "vent": "Juste envie de vider mon sac",
+      "insight": "Envie de mieux me comprendre",
+      "techniques": "Proposez-moi une technique pour me calmer",
+      "explore": "Parlez-moi de la façon dont vous aidez"
+    },
+    "goals": {
+      "vent": {
+        "anxiety": "L’angoisse est très forte, et j’ai besoin de dire ce que j’ai sur le cœur",
+        "panic": "Il m’arrive d’avoir des attaques de panique, j’ai besoin d’en parler",
+        "burnout": "Plus aucune force, et c’est dur de garder tout ça pour moi",
+        "partner": "Des difficultés dans mon couple, j’ai envie d’en parler avec vous",
+        "depression": "Rien ne me fait plaisir ; écoutez-moi, s’il vous plaît",
+        "family": "À la maison, la tension est constante ; parlez-moi en",
+        "sleep": "Mauvaises nuits, et personne à qui en parler — je vous raconte",
+        "loneliness": "La solitude me pèse ; restez simplement auprès de moi et écoutez-moi",
+        "selfesteem": "Sans arrêt, je me critique ; j’ai envie de le dire à voix haute",
+        "grief": "Perte d’un proche : c’est dur, j’ai envie de vous en parler",
+        "anger": "Souvent en colère — je vous dis tout, tel que c’est",
+        "procrastination": "Tout est remis à plus tard, et j’ai besoin de tout sortir",
+        "other": "Envie de simplement me confier"
+      },
+      "insight": {
+        "anxiety": "L’angoisse revient souvent, et je veux comprendre d’où ça vient",
+        "panic": "Pourquoi des attaques de panique surviennent-elles ? J’ai envie d’y voir clair",
+        "burnout": "Fatigue persistante — aidez-moi à en comprendre la cause",
+        "partner": "Nous nous disputons sans arrêt. Qu’est-ce qu’il y a derrière ?",
+        "depression": "Rien ne me fait plaisir — j’ai envie de comprendre d’où ça vient",
+        "family": "Conflits dans la famille — où est leur racine ?",
+        "sleep": "Impossible de bien dormir ; aidez-moi à comprendre pourquoi",
+        "loneliness": "Un sentiment de solitude m’accompagne, et je veux comprendre pourquoi",
+        "selfesteem": "Sans arrêt, je me critique — aidez-moi à comprendre pourquoi",
+        "grief": "Depuis le deuil d’un proche, je veux comprendre comment vivre avec",
+        "anger": "D’où vient ma colère ? J’ai envie de le comprendre",
+        "procrastination": "Toujours à remettre les choses au lendemain — aidez-moi à y voir clair",
+        "other": "Envie de me comprendre — par où commencer ?"
+      },
+      "techniques": {
+        "anxiety": "Conseillez-moi sur ce qu’il faut faire quand l’angoisse submerge",
+        "panic": "Comment me comporter pendant une attaque de panique ?",
+        "burnout": "Qu’est-ce qui aide contre la fatigue persistante ?",
+        "partner": "Existe-t-il une méthode pour aborder le difficile avec son partenaire sans se disputer ?",
+        "depression": "Dites-moi quoi faire quand rien ne me fait plaisir",
+        "family": "Par où commencer pour que les conflits à la maison se passent plus calmement ?",
+        "sleep": "Quelles méthodes existent pour s’endormir plus vite ?",
+        "loneliness": "Y a-t-il quelque chose à apprendre pour que la solitude pèse moins ?",
+        "selfesteem": "Envie d’arrêter de me critiquer — quelles techniques aident ?",
+        "grief": "Aidez-moi d’un conseil : comment traverser la douleur du deuil ?",
+        "anger": "Enseignez-moi une technique qui aide avec la colère",
+        "procrastination": "Peut-être existe-t-il une technique contre la procrastination ?",
+        "other": "Montrez-moi une technique simple qui aide à se calmer"
+      },
+      "track": {
+        "anxiety": "À partir d’aujourd’hui, j’aimerais noter mon angoisse",
+        "panic": "Chaque attaque de panique, je vais la noter",
+        "burnout": "Aidez-moi à repérer les moments où je n’ai plus de force du tout",
+        "partner": "Notons ensemble comment ça se passe dans mon couple",
+        "depression": "Tentons un journal : ce qui me fait plaisir et ce qui ne m’en donne pas",
+        "family": "Comment noter au mieux si la journée à la maison s’est passée calmement ?",
+        "sleep": "Apprenez-moi à suivre comment je dors",
+        "loneliness": "Il importe pour moi de repérer quand la solitude est là, et quand elle ne l’est pas",
+        "selfesteem": "Pour moi, il faut noter comment je me perçois au fil de la journée",
+        "grief": "Dès aujourd’hui, je veux remarquer comment je vis après le deuil",
+        "anger": "Peut-on suivre quand la colère monte et ce qui la déclenche ?",
+        "procrastination": "Y a-t-il un moyen de noter quand je remets les choses au lendemain, et pourquoi ?",
+        "other": "J’aimerais suivre mon état — vous pouvez m’aider à commencer ?"
+      },
+      "explore": {
+        "anxiety": "On va voir comment vous travaillez. L’angoisse me prend souvent",
+        "panic": "C’est mon premier entretien de ce genre — on commence par les attaques de panique ?",
+        "burnout": "Essayons : la fatigue persistante me colle à la peau",
+        "partner": "Pour commencer, l’essentiel — les difficultés dans mon couple",
+        "depression": "Ça m’intéresse de savoir ce que vous direz : rien ne me fait plaisir",
+        "family": "Reste à voir ce que ça donne. À la maison, les conflits sont fréquents",
+        "sleep": "Commençons par du simple : je dors mal",
+        "loneliness": "Intéressant de savoir comment vous aidez. Moi, c’est la solitude",
+        "selfesteem": "Vérifions ce que vous pouvez m’apporter — en commençant par le rapport à moi-même",
+        "grief": "Aucune idée de par où commencer. J’ai perdu un proche",
+        "anger": "Qu’en dites-vous ? La colère me prend souvent",
+        "procrastination": "Votre conseil m’intrigue : je remets tout à plus tard",
+        "other": "Juste envie de voir comment se passe une conversation"
+      }
+    }
+  }
+}

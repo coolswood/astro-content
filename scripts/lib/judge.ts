@@ -467,8 +467,9 @@ export interface JudgeFileOptions {
   rootOverride?: string;
   /** Семейство промптов коллегии: text (статьи) | ui (ключи ARB). */
   kind?: 'text' | 'ui';
-  /** @-мета ARB (ui): контекст ключей для судьи, по «сырым» ключам без слэша. */
-  ruMeta?: Record<string, any>;
+  /** @-мета ARB (ui): контекст ключей для судьи, по «сырым» ключам без слэша.
+   *  Либо функция от языка локали — когда заметки зависят от языка перевода. */
+  ruMeta?: Record<string, any> | ((lang: string) => Record<string, any> | undefined);
   /** Где лежит перевод локали (по умолчанию src/i18n/<lc>/<relFile>). */
   getFileForLang?: (lang: string) => string;
   /** Принятые переводы соседних ключей по локалям: судья проверяет уникальность и стиль. */
@@ -505,9 +506,10 @@ export async function judgeFile(opts: JudgeFileOptions): Promise<JudgeLangResult
       const target = await readJsonOr<any>(targetPath, {});
       const trLeaves = flattenLeaves(target ?? {});
       const items = buildAlignedItems(ruLeaves, trLeaves, opts.perLang[lang]);
-      if (opts.ruMeta) {
+      const ruMeta = typeof opts.ruMeta === 'function' ? opts.ruMeta(lang) : opts.ruMeta;
+      if (ruMeta) {
         for (const item of items) {
-          const meta = opts.ruMeta[item.path.replace(/^\//, '')];
+          const meta = ruMeta[item.path.replace(/^\//, '')];
           if (meta !== undefined) item.meta = JSON.stringify(meta);
         }
       }
