@@ -1,3 +1,26 @@
+// TODO(homebot-day-texts-removal): the goose message texts that were
+// hard-wired to visit days 1/2/3/5/7 (`days` in content.json) were removed
+// from the client (cognitive_psy, agent/home-bot-day-texts-removal) on
+// 2026-12-15 — the day-based logic showed low effectiveness. DELETE LATER —
+// this repo only keeps the files alive for app versions before 5.24.1, which
+// still download them; since 5.24.1 the app carries every `content/*` and
+// `stats/*` template in its own l10n and requests these files only as a
+// fallback for an unknown path. Remove when the minimum supported app version
+// is 5.24.1 or higher:
+//   - `days` in all src/i18n/*/homeBot/content.json (19 languages) — the
+//     day texts themselves;
+//   - the rest of content.json in the same files (appUpdated, neverUsed,
+//     premiumThanks, quote, readArticle, testExpired, header, affirmation):
+//     not day-based, but equally an app template since 5.24.1;
+//   - all src/i18n/*/homeBot/stats.json and the stats sibling endpoint
+//     (src/pages/api/mindhealth/[lang]/homeBot/stats/[type].json.ts);
+//   - this endpoint together with its `content/*` MAPPING;
+//   - the scopes `content:homeBot/content.json` and `content:homeBot/stats.json`
+//     in scripts/translation-state.json.
+// NOT part of the removal: quotes.json and affirmation.json — the current app
+// and the breathing completion screen still fetch them through
+// QUOTE.json.ts / AFFIRMATION.json.ts.
+
 import { getLangStaticPaths } from '@/lib/getLangStaticPaths';
 import type { APIRoute } from 'astro';
 
