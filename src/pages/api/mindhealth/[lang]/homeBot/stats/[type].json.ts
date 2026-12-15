@@ -1,3 +1,7 @@
+// TODO(homebot-day-texts-removal): legacy since app 5.24.1, delete together
+// with content.json — see the full list in
+// src/pages/api/mindhealth/[lang]/homeBot/content/[type].json.ts.
+
 import { getLangStaticPaths } from '@/lib/getLangStaticPaths';
 import type { APIRoute } from 'astro';
 
