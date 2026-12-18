@@ -10,9 +10,9 @@
     "context": "Поле дневника в UI (diary_field_thought «Pensée automatique») и корпус: 27 файлов / 78 вхождений; notifications_diary_body «vos pensées automatiques»."
   },
   {
-    "ru": "Дневник автоматических мыслей",
-    "lang": "Journal des pensées automatiques",
-    "context": "Заголовок инструмента в UI (diary_title). Именно «des pensées»."
+    "ru": "Дневник автоматических мыслей / Разбор мыслей",
+    "lang": "Journal des pensées automatiques / journal des pensées",
+    "context": "Одна практика (СМЭР, дневник мыслей по Беку) — одно имя на весь язык, решение 2026-12-18: первое — полное название (заголовок экрана diary_title, экспорт, настройки), второе — короткое (кнопка diariesAddButtonSmer «Разбор мыслей», статистика statsAnchorCategoryThoughtAnalysis, упоминания в тексте). Аббревиатуру СМЭР пользователю не показывать. Не вводить третьи варианты («анализ мыслей», «метод КПТ», «ABC»). Было на кнопке «Analyser ses pensées», в статистике «Analyse des pensées»."
   },
   {
     "ru": "Когнитивные искажения / Когнитивная ошибка",
@@ -52,7 +52,7 @@
   {
     "ru": "Запись (в дневнике)",
     "lang": "entrée",
-    "context": "Корпус — 8 файлов / 23; arb add_record «Ajouter une entrée», records «Entrées», subtab_diary_new «Nouvelle entrée», sitemap «Exportation des entrées du journal». Отдельные UI-строки утренних заметок: daybook_inner «Note», mood_start_daybook_title «Notes du matin» (ru «Утренние записи») — канон интерфейса, в нарративе не копировать."
+    "context": "Корпус — 8 файлов / 23; arb add_record «Ajouter une entrée», records «Entrées», subtab_diary_new «Nouvelle entrée», sitemap «Exportation des entrées du journal». Отдельные UI-строки утренних заметок: daybook_inner «Note», mood_start_daybook_title «Notes du matin» (ru «Утренние записи») — канон интерфейса, в нарративе не копировать. «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = завершить запись дневника. Решение 2026-12-18."
   },
   {
     "ru": "Ежедневник",
@@ -302,7 +302,7 @@
   {
     "ru": "Гусь",
     "lang": "oie",
-    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод"
+    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод Имя маскота переводится словом «гусь» языка, НЕ транслитерируется (не Gus/Guus/Гус/グース/구스/غوس/גוס) — ошибка statsAnchorNounGooseDialog во многих языках, решение 2026-12-18."
   },
   {
     "ru": "Терапия Самосострадания (CFT)",
@@ -343,5 +343,10 @@
     "ru": "Утрата близкого",
     "lang": "Perte d’un proche",
     "context": "Термин приложения с экрана выбора проблем в онбординге (intro_new_problem_grief; источник: cognitive_psy, lib/l10n). Встречается в быстрых ответах главного чата; переводить в согласии с этим термином. Термин приложения в приветствии и быстрых ответах главного чата; в статьях переводить по смыслу."
+  },
+  {
+    "ru": "Конструктивное убеждение",
+    "lang": "croyance fonctionnelle",
+    "context": "Пара к «Деструктивное убеждение» на двух сторонах копинг-карточки (ключ constructive). Решение 2026-12-18. Пара к croyance dysfonctionnelle (UI constructive)."
   }
 ]

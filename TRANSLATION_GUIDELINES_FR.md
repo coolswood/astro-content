@@ -9,7 +9,7 @@
 ### 📝 Style général
 
 - **Approche :** amicale, respectueuse, chaleureuse
-- **Forme d'adresse :** `vous` (minuscule) par défaut, y compris pour le bot Alfred (l'original russe dit « Вы ») ; `tu` uniquement dans les répliques des dialogues intérieurs et des scènes où l'original russe dit « tu »
+- **Forme d'adresse :** `tu` partout où l'on s'adresse à l'utilisateur, y compris le bot et l'Oie (décision du propriétaire 2026-12-18 : l'original russe est passé à « ты ») ; `vous` adressé à l'utilisateur est un héritage du corpus et se convertit en `tu` à chaque retouche ; `vous` reste pour un groupe et dans les scènes où les personnages se vouvoient
 - **Objectif :** inspirer confiance et accompagner l'utilisateur dans son parcours
 - **Tonalité :** de soutien, motivante, sans jugement
 - **Éviter :** un ton trop bureaucratique, froid ou excessivement familier ; ne pas copier la majuscule russe de « Вы/Ваш »
@@ -69,14 +69,14 @@
 - « Инсайт » → `prise de conscience` dans les narratifs (l'anglicisme `insight` reste seulement dans la chaîne UI existante)
 - « Реализовать » (осознать) → `prendre conscience de`, **non** `réaliser`
 
-**3. Écriture inclusive :** pas de points médians (`utilisateur·rice` interdit), pas de barres (`grato/a` interdit). Le français se résout avec des mots épicènes, `vous`, l'infinitif et les substantifs (« pour laquelle vous éprouvez de la gratitude » au lieu de « grateful »).
+**3. Écriture inclusive :** pas de points médians (`utilisateur·rice` interdit), pas de barres (`grato/a` interdit). Le français se résout avec des mots épicènes, l'infinitif et les substantifs (« pour laquelle tu éprouves de la gratitude » au lieu de « reconnaissant·e »).
 
-**4. Registre :** `vous` par défaut (minuscule à l'intérieur de la phrase) ; `tu` uniquement dans les dialogues-scènes où l'original russe dit « tu ». Ne pas mélanger les registres dans le même fichier. Le vouvoiement s'écrit en minuscules même dans les questions (« Comment vous sentez-vous ? »).
+**4. Registre :** `tu` par défaut (« Comment tu te sens ? », « Prends ton temps ») ; `vous` seulement pour un groupe ou entre personnages qui se vouvoient. Ne pas mélanger les registres dans le même fichier. Tutoiement chaleureux ≠ familiarité : pas d'argot, pas d'excès de points d'exclamation.
 
 #### ✅ Constructions recommandées
 
 - Le verbe avant le substantif : les chaînes de génitifs russes deviennent des constructions verbales
-- Le futur simple et le conditionnel de politesse naturels (`vous pourrez`, `vous pourriez`)
+- Le futur simple et le conditionnel naturels (`tu pourras`, `tu pourrais`)
 - Les pronoms `en` / `y` naturels (`nous y reviendrons`, `il en résulte`)
 - L'adjectif après le substantif ; les participes au lieu des relatives lourdes
 
@@ -96,7 +96,7 @@ Les noms des tests, sections et outils du site restent ceux du corpus français 
 
 1. Tous les termes TCC correspondent-ils au glossaire injecté ?
 2. Abréviations : TCC / IA / TDAH / TOC / TCA — françaises (jamais CBT, AI, ADHD) ?
-3. Registre cohérent (vous partout, tu seulement dans les dialogues-scènes ; jamais de majuscule russe) ?
+3. Registre cohérent (tu partout envers l'utilisateur ; jamais de majuscule russe) ?
 4. Guillemets « » avec espaces, apostrophes ’, ponctuation double avec espace, tirets — ?
 5. Aucune écriture inclusive à points médians, aucun calque du russe ?
 6. Le paragraphe se lit-il comme de la psychologie vulgarisée française, pas comme une traduction ?

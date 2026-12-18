@@ -10,9 +10,9 @@
     "context": "Поле дневника в UI (diary_field_thought) и 26 файлов корпуса / 71 вхождение (мн.ч. pensieri automatici); notifications_diary_body «lavora sui pensieri automatici»."
   },
   {
-    "ru": "Дневник автоматических мыслей",
-    "lang": "diario dei pensieri automatici",
-    "context": "Заголовок инструмента в UI (diary_title «Diario dei pensieri automatici»). Именно «dei pensieri»."
+    "ru": "Дневник автоматических мыслей / Разбор мыслей",
+    "lang": "diario dei pensieri automatici / diario dei pensieri",
+    "context": "Одна практика (СМЭР, дневник мыслей по Беку) — одно имя на весь язык, решение 2026-12-18: первое — полное название (заголовок экрана diary_title, экспорт, настройки), второе — короткое (кнопка diariesAddButtonSmer «Разбор мыслей», статистика statsAnchorCategoryThoughtAnalysis, упоминания в тексте). Аббревиатуру СМЭР пользователю не показывать. Не вводить третьи варианты («анализ мыслей», «метод КПТ», «ABC»). Было на кнопке и в статистике «Analisi dei pensieri»."
   },
   {
     "ru": "Когнитивные искажения / Когнитивная ошибка",
@@ -62,7 +62,7 @@
   {
     "ru": "Запись (в дневнике)",
     "lang": "voce",
-    "context": "UI: add_record «Aggiunga una voce», records «Voci», daybook_inner «Voce», subtab_diary_new «Nuova voce»; sitemap «Esportazione delle voci del diario»; корпус — 10 файлов / 16. НЕ «entrata»/«record» (nota — только «заметка утра» mood_start_daybook_title)."
+    "context": "UI: add_record «Aggiunga una voce», records «Voci», daybook_inner «Voce», subtab_diary_new «Nuova voce»; sitemap «Esportazione delle voci del diario»; корпус — 10 файлов / 16. НЕ «entrata»/«record» (nota — только «заметка утра» mood_start_daybook_title). «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = завершить запись дневника. Решение 2026-12-18."
   },
   {
     "ru": "Ежедневник",
@@ -277,7 +277,7 @@
   {
     "ru": "Гусь",
     "lang": "Oca",
-    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод"
+    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод Имя маскота переводится словом «гусь» языка, НЕ транслитерируется (не Gus/Guus/Гус/グース/구스/غوس/גוס) — ошибка statsAnchorNounGooseDialog во многих языках, решение 2026-12-18."
   },
   {
     "ru": "Терапия Самосострадания (CFT)",

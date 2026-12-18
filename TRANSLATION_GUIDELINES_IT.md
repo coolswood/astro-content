@@ -9,7 +9,7 @@
 ### 📝 Stile generale
 
 - **Approccio:** amichevole, rispettoso, caloroso
-- **Forma di indirizzo:** formale `Lei` per il contesto generale; `tu` solo per la personalità del bot (contenuto homeBot su «ты» nell'originale russo)
+- **Forma di indirizzo:** `tu` in tutto il contenuto rivolto all'utente, bot e Oca compresi (decisione del proprietario 2026-12-18: l'originale russo è passato a «ты»); il `Lei` rivolto all'utente è un'eredità e si converte in `tu` a ogni ritocco
 - **Obiettivo:** generare fiducia e accompagnare l'utente nel suo percorso
 - **Tono:** di sostegno, motivante, senza giudizi
 - **Evitare:** tono troppo burocratico, freddo o eccessivamente confidenziale; mai il `voi`
@@ -61,9 +61,9 @@
 - `eventualmente` = «se mai / caso mai», **non** «alla fine»
 - «Справиться с» → `affrontare` / `gestire` / `superare` secondo il contesto
 
-**3. Barre di genere vietate:** `utente/a`, `grato/a`, `stanco/a` sono difetti. L'italiano risolve con `utente` (epiceno), forme Lei, infiniti e sostantivi («per cui prova gratitudine» invece di «grato/a»).
+**3. Barre di genere vietate:** `utente/a`, `grato/a`, `stanco/a` sono difetti. L'italiano risolve con `utente` (epiceno), infiniti e sostantivi («per cui provi gratitudine» invece di «grato/a»).
 
-**4. Registro:** `Lei` di default (può, descriva, valuti); `tu` solo dove l'originale russo dà del tu (bot homeBot). Mai mescolare `Lei` e `tu` nello stesso file. Mai `voi`. Maiuscola di cortesia dentro la frase: `La`, `Le`, `Lei`, `Suo`, `Sua`.
+**4. Registro:** `tu` di default (puoi, descrivi, valuta), possessivi minuscoli (`tuo`, `tua`). Mai mescolare `Lei` e `tu` nello stesso file. Mai `voi` rivolto a una sola persona. Il tu caloroso ≠ familiarità: niente gergo, niente eccesso di punti esclamativi.
 
 #### ✅ Costruzioni raccomandate
 
@@ -88,7 +88,7 @@ I nomi di test, sezioni e strumenti del sito restano quelli del corpus italiano 
 
 1. Tutti i termini TCC corrispondono al glossario iniettato?
 2. Abbreviazioni: TCC / IA / DOC / ADHD — italiane (con l'eccezione ADHD)?
-3. Registro coerente (Lei ovunque tranne la personalità del bot su tu)?
+3. Registro coerente (tu ovunque verso l'utente)?
 4. Virgolette «», apostrofi ’, trattini —?
 5. Nessuna barra di genere, nessun calco dal russo?
 6. Il paragrafo si legge come psicologia divulgativa italiana, non come traduzione?
