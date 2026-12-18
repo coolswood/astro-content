@@ -32,7 +32,7 @@
   {
     "ru": "Деструктивное убеждение / Деструктивные убеждения",
     "lang": "creencias destructivas",
-    "context": "FIX 2026-09-24: в старом словаре стояло creencia dañina — в корпусе всего 2 файла / 3 вхождения (stories.json, story/distortions/perfectionism). Доминирует creencias destructivas — 4 файла / 7 (story/coping «sustituir creencias destructivas», texts/daybook). UI использует creencia disfuncional (destructive, coping_banner_title, coping_believe_title, coping_finish_text, stepper_record_coping_continue) и pensamientos disfuncionales (stepper_record_continue) — допустимо в интерфейсных строках; единый термин для текстов сайта — creencias destructivas."
+    "context": "FIX 2026-09-24: в старом словаре стояло creencia dañina — в корпусе всего 2 файла / 3 вхождения (stories.json, story/distortions/perfectionism). Доминирует creencias destructivas — 4 файла / 7 (story/coping «sustituir creencias destructivas», texts/daybook). Решение 2026-12-18: UI приложения тоже на creencia(s) destructiva(s) / pensamientos destructivos (coping_*, believe_final_title, stepper_record_*). creencias disfuncionales — только в названии теста на дисфункциональные убеждения (DAS)."
   },
   {
     "ru": "Конструктивное убеждение",
@@ -72,12 +72,12 @@
   {
     "ru": "Ежедневник",
     "lang": "agenda diaria",
-    "context": "Испанский корпус различает diario (дневник) и agenda (ежедневник): sitemap — «Agenda diaria», «IA en la agenda diaria», «Imágenes en la agenda diaria» (3 заголовка). Расхождение с UI: daybook_title «Diario inteligente» (см. следующую запись). В текстах сайта — agenda diaria."
+    "context": "Испанский корпус различает diario (дневник) и agenda (ежедневник): sitemap — «Agenda diaria», «IA en la agenda diaria», «Imágenes en la agenda diaria» (3 заголовка). UI приложения: diariesAddButtonStandard, statsAnchorCategoryDiaryEntry, diariesEmptyHeroLabel — «Agenda diaria»; daybook_title — «Agenda inteligente» (2026-12-18). В текстах сайта — agenda diaria."
   },
   {
     "ru": "Умный ежедневник",
     "lang": "agenda inteligente",
-    "context": "Sitemap («Añadir el formato de entrada «gratitud» en la agenda inteligente»). UI daybook_title — «Diario inteligente»: раскол задокументирован, интерфейсные строки — по arb, тексты сайта — agenda inteligente. При перегоне в пределах одного текста не смешивать diario/agenda."
+    "context": "Sitemap («Añadir el formato de entrada «gratitud» en la agenda inteligente»). Решение 2026-12-18: UI daybook_title тоже «Agenda inteligente» (было «Diario inteligente» — путалось с дневником мыслей); раскол сайта и приложения закрыт. «Ежедневник» = agenda diaria, «дневник» = diario."
   },
   {
     "ru": "Индекс личностной гармонии",
