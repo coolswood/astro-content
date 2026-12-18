@@ -22,22 +22,22 @@
   {
     "ru": "Глубинное убеждение / Глубинные убеждения",
     "lang": "credenza profonda",
-    "context": "Корпус: credenze profonde — 4 файла / 28 вхождений против convinzioni profonde — 4 / 4 (дрейф). В текстах сайта — credenze profonde. Интерфейс arb (gpt_deep_title, daybook_dream_subtitle) — «convinzioni profonde»: допустимо в UI-строках до перегона UI, в нарративах не копировать."
+    "context": "Корпус: credenze profonde — 4 файла / 28 вхождений против convinzioni profonde — 4 / 4 (дрейф). Сайт и приложение (gpt_deep_title «Credenze profonde», daybook_dream_subtitle) — credenze profonde; «convinzioni profonde» не использовать. Ревью app_it.arb 2026-12-18."
   },
   {
     "ru": "Промежуточное убеждение / Промежуточные убеждения",
     "lang": "credenza intermedia",
-    "context": "Корпус: credenze intermedie — 6 файлов / 25 против convincioni intermedie — 4 / 5. Sitemap «Convinzioni intermedie» и arb (gpt_middle_title) — convincioni в UI; в текстах сайта — credenze intermedie."
+    "context": "Корпус: credenze intermedie — 6 файлов / 25 против convincioni intermedie — 4 / 5. Сайт и приложение (gpt_middle_title «Credenze intermedie») — credenze intermedie. Sitemap «Convinzioni intermedie» — дрейф, при перегоне привести."
   },
   {
     "ru": "Деструктивное убеждение / Деструктивные убеждения",
     "lang": "convinzione disfunzionale",
-    "context": "Корпус: convincioni disfunzionali — 6 файлов / 12 (в прозе сайта disfunzionale, НЕ distruttiva); convincioni distruttive — 3 / 3 (дрейф). UI arb (coping_banner_title, stepper_record_coping_continue) — «convinzioni distruttive»: канон интерфейсных строк, в текстах сайта — disfunzionali."
+    "context": "Корпус: convinzioni disfunzionali — 6 файлов / 12 (в прозе сайта disfunzionale, НЕ distruttiva); convinzioni distruttive — 3 / 3 (дрейф). Приложение после ревью 2026-12-18 тоже везде disfunzionale (coping_banner_title, coping_believe_title, stepper_record_coping_continue); «деструктивные мысли» → pensieri disfunzionali. «distruttivo» не использовать."
   },
   {
     "ru": "Конструктивное убеждение",
     "lang": "convinzione costruttiva",
-    "context": "arb coping_description: «Sostituisca le convinzioni distruttive con quelle costruttive» (взаимозаменяемо con «razionali» — coping_info_text_1). Пара к деструктивному в UI — convincioni costruttive."
+    "context": "arb coping_description: «Sostituisci le convinzioni disfunzionali con quelle costruttive» (взаимозаменяемо con «razionali» — coping_info_text_1). Пара к деструктивному — convinzioni costruttive."
   },
   {
     "ru": "Адаптивный ответ",
@@ -52,7 +52,7 @@
   {
     "ru": "Уровень веры / Убеждённость (в мысль)",
     "lang": "livello di convinzione",
-    "context": "arb comparison_level «Livello di convinzione nell'argomento», coping_believe_title; sitemap «Valutazione del livello di convinzione dopo il lavoro sul pensiero»; корпус — 2 файла / 3. Глагольная форма в UI: belief_rate_title «Valuta quanto ci credi»."
+    "context": "arb believe_title «Livello di convinzione», comparison_level «Livello di convinzione nell’argomento»; sitemap «Valutazione del livello di convinzione dopo il lavoro sul pensiero». В предложениях — глаголом: belief_rate_title «Valuta quanto ci credi», coping_believe_title «Quanto credi alla convinzione disfunzionale» (не «livello di convinzione nella convinzione»)."
   },
   {
     "ru": "Дневник",
@@ -62,7 +62,7 @@
   {
     "ru": "Запись (в дневнике)",
     "lang": "voce",
-    "context": "UI: add_record «Aggiunga una voce», records «Voci», daybook_inner «Voce», subtab_diary_new «Nuova voce»; sitemap «Esportazione delle voci del diario»; корпус — 10 файлов / 16. НЕ «entrata»/«record» (nota — только «заметка утра» mood_start_daybook_title). «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = завершить запись дневника. Решение 2026-12-18."
+    "context": "UI: add_record «Aggiungi una voce», records «Voci», daybook_inner «Voce»; sitemap «Esportazione delle voci del diario»; корпус — 10 файлов / 16. НЕ «entrata»/«record»/«registrazione». «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = «Completa la voce». Решение 2026-12-18."
   },
   {
     "ru": "Ежедневник",
@@ -92,7 +92,7 @@
   {
     "ru": "Практика благодарности / Благодарность",
     "lang": "pratica della gratitudine / gratitudine",
-    "context": "arb daybook_gratitude_title «Pratica della gratitudine», subtitle «Scriva 3 cose per cui prova gratitudine»; sitemap «Diario della gratitudine»; gratitudine в корпусе — 6 файлов / 12."
+    "context": "arb daybook_gratitude_title «Pratica della gratitudine», subtitle «Scrivi 3 cose per cui provi gratitudine»; sitemap «Diario della gratitudine»; gratitudine в корпусе — 6 файлов / 12. Счётная форма в статистике — «nota/note di gratitudine» (не «gratitudini»)."
   },
   {
     "ru": "Дыхательные практики",
@@ -107,17 +107,17 @@
   {
     "ru": "Эмоции",
     "lang": "emozioni",
-    "context": "arb diary_field_emotions, mood_emotions_title «Quali emozioni prova?»."
+    "context": "arb diary_field_emotions, mood_emotions_title «Quali emozioni provi?»."
   },
   {
     "ru": "Настроение",
     "lang": "umore",
-    "context": "Ключевой термин трекинга: корпус — 27 файлов / 78; arb mood_* («Il suo umore è migliorato»). «stato d'animo» — 2 вхождения, дрейф."
+    "context": "Ключевой термин трекинга: корпус — 27 файлов / 78; arb mood_* («Il tuo umore è migliorato»). «stato d'animo» — 2 вхождения, дрейф."
   },
   {
     "ru": "Состояние (в контексте трекинга)",
     "lang": "stato",
-    "context": "arb mood_trend_* «Lo stato è migliorato...», notifications_mood_* «valuti il suo stato»; sitemap «Valutazione quotidiana dello stato»."
+    "context": "arb mood_trend_* «Lo stato è migliorato...», notifications_mood_* «valuta il tuo stato»; sitemap «Valutazione quotidiana dello stato»."
   },
   {
     "ru": "Тревога / Тревожность",
@@ -182,7 +182,7 @@
   {
     "ru": "Психолог",
     "lang": "psicologo",
-    "context": "Корпус — 43 файла / 141; arb partner_test_title «Il suo psicologo online»; sitemap «Psicologo virtuale». «terapeuta» — 5 файлов / 6 (arb benefit_psychologist «Terapeuta» — UI-дрейф, в текстах сайта psicologo)."
+    "context": "Корпус — 43 файла / 141; arb partner_test_title «Il tuo psicologo online»; sitemap «Psicologo virtuale». «terapeuta» — 5 файлов / 6 (дрейф), в UI и текстах сайта — psicologo."
   },
   {
     "ru": "AI-помощник / ИИ / Искусственный интеллект",
