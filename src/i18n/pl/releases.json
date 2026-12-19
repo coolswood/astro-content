@@ -1,13 +1,24 @@
 [
   {
+    "version": "6.1.1",
+    "builds": [
+      "2713"
+    ],
+    "notes": [
+      "Gęś zamieszkał również na widgetach ekranu głównego: Twój maskot wita Cię teraz bezpośrednio na pulpicie.",
+      "Nazwy emocji stały się dokładniejsze we wszystkich 18 językach, a komunikacja przeszła na „Ty” – jest teraz cieplejsza i prostsza.",
+      "Poprawiliśmy stronę zakupu: karty planów mają teraz tę samą wysokość, a przyciski cen są zgodne z projektem."
+    ]
+  },
+  {
     "version": "6.1.0",
     "builds": [
       "2666"
     ],
     "notes": [
-      "Czat z asystentem AI jest teraz otwarty dla wszystkich: 10 darmowych wiadomości dziennie, dla subskrybentów bez limitu. O upływającym limicie przypomni z wyprzedzeniem, a strona zakupu dodatkowych wiadomości jest teraz wygodniejsza.",
-      "Rozmowę można teraz ocenić jednym dotknięciem: pod odpowiedzią pojawia się karta «Dobrze / Źle».",
-      "Nowych gości wita krótkie wprowadzenie: imię, płeć, wiek i to, co niepokoi — asystent weźmie to pod uwagę w rozmowie."
+      "Czat z Gęsiem jest teraz dostępny dla wszystkich: 10 darmowych wiadomości dziennie, a dla subskrybentów – bez limitu. Gęś z wyprzedzeniem podpowie Ci, kiedy limit będzie bliski wyczerpania, a strona zakupu limitów stała się wygodniejsza.",
+      "Rozmowę z Gęsiem możesz ocenić jednym kliknięciem: pod odpowiedzią pojawiła się karta „Dobre / Złe”.",
+      "Nowych gości wita krótkie powitanie: imię, płeć, wiek i to, co Cię niepokoi – Gęś uwzględni to w rozmowie."
     ]
   },
   {
@@ -16,12 +27,12 @@
       "2585"
     ],
     "notes": [
-      "Na ekranie głównym pojawił się czat z Asystentem AI: wysłucha Cię, podsumuje dzień i zapewni wsparcie. Rozmowę można rozpocząć za pomocą baneru na stronie głównej (funkcja dostępna dla subskrybentów).",
-      "Wprowadzanie tekstu głosowego w dzienniku nie wymaga już subskrypcji. Funkcja ta pozostaje dostępna dla subskrybentów w językach: czeskim, hebrajskim, indonezyjskim, japońskim, koreańskim, niderlandzkim, szwedzkim oraz ukraińskim.",
-      "Przed zakupem lub odnowieniem subskrypcji wymagane jest teraz zawsze zalogowanie się na konto: płatność i subskrypcja są przypisane do konta użytkownika.",
-      "Zredukowaliśmy liczbę zbędnych elementów na ekranach: usunięto „Mapę rozwoju”, przekonania pośredniczące przy wpisach w dzienniku oraz tymczasową podpowiedź dotyczącą technik relaksacyjnych. Wszystkie zapiski zostały zachowane.",
-      "Dolna karta „Spokój” zmieniła nazwę na „Równowaga”.",
-      "Naprawiono błąd powodujący zamykanie aplikacji na ekranie dźwięków relaksacyjnych na iPhone oraz problem z białym ekranem po zakończeniu testu DAS."
+      "Na ekranie głównym pojawił się czat z Asystentem AI: wysłucha Cię, podsumuje dzień i zapewni wsparcie. Wejście do rozmowy odbywa się przez baner na ekranie głównym, widoczny dla subskrybentów.",
+      "Dyktowanie tekstu w dzienniku nie wymaga już subskrypcji. W językach: czeskim, hebrajskim, indonezyjskim, japońskim, koreańskim, niderlandzkim, szwedzkim i ukraińskim funkcja ta pozostaje dostępna dla subskrybentów.",
+      "Przed zakupem lub odzyskaniem subskrypcji wymagane jest teraz zawsze zalogowanie się na konto: płatności i subskrypcja są przypisane do konta.",
+      "Na ekranach jest mniej zbędnych elementów: usunięto „Mapę rozwoju”, przekonania pośredniczące przy wpisach w dzienniku oraz tymczasową podpowiedź dotyczącą technik relaksacyjnych. Wszystkie wpisy zostały zachowane.",
+      "Dolna zakładka „Spokój” nazywa się teraz „Balans”.",
+      "Naprawiono błąd powodujący wyłączanie się aplikacji na ekranie dźwięków relaksacyjnych na iPhone oraz problem z białym ekranem po wyjściu z testu DAS."
     ]
   },
   {
@@ -30,9 +41,9 @@
       "2373"
     ],
     "notes": [
-      "Pojawiło się Ciepło – licznik dbania o siebie: za wpisy w dzienniku, nastrój, praktyki oddechowe i inne pomocne działania otrzymujesz ciepło, które nie przepada i pozwala odblokować nowe stroje dla Gęsi.",
-      "Karty testów psychologicznych otrzymały nowy design.",
-      "Czat wsparcia pamięta całą historię rozmów: podczas przewijania w górę ładują się wcześniejsze wiadomości. Naprawiono problem z nieprawidłowym wyświetlaniem obrazów i dźwięków u użytkowników z Ukrainy."
+      "Pojawiło się Ciepło – licznik dbania o siebie: za wpisy w dzienniku, nastrój, oddech i inne pomocne działania otrzymujesz ciepło, które nie przepada i pozwala odblokować nowe stroje Gęsi.",
+      "Karty testów psychologicznych otrzymały nowy wygląd.",
+      "Czat wsparcia pamięta całą historię rozmowy: podczas przewijania w górę ładują się wcześniejsze wiadomości. Naprawiono problem z znikającymi obrazami i dźwiękami u użytkowników z Ukrainy."
     ]
   },
   {
@@ -41,9 +52,9 @@
       "2243"
     ],
     "notes": [
-      "Przycisk zakupu w samouczku dziennika ponownie działa, a nieudana płatność w rublach nie skraca już okresu próbnego.",
-      "Strony aplikacji ponownie są zgodne z motywem przewodnim, a kalendarz dziennika otwiera się w standardowym widoku tygodniowym.",
-      "Przywracanie zakupów odbywa się teraz automatycznie po zalogowaniu na konto."
+      "Przycisk zakupu w samouczku dziennika ponownie działa, a nieudana płatność w rublach nie przerywa już okresu próbnego.",
+      "Strony aplikacji ponownie są zgodne z motywem przewodnim, a kalendarz dziennika otwiera się w znajomym widoku tygodniowym.",
+      "Odzyskiwanie zakupów odbywa się automatycznie po zalogowaniu się na konto."
     ]
   },
   {
@@ -52,7 +63,7 @@
       "2194"
     ],
     "notes": [
-      "Naprawiono uruchamianie na systemach iOS 17 i nowszych: w wersjach 5.22.0–5.24.3 aplikacja wyłączała się natychmiast po otwarciu."
+      "Naprawiono uruchamianie na iOS 17 i nowszych: w wersjach 5.22.0–5.24.3 aplikacja wyłączała się natychmiast po otwarciu."
     ]
   },
   {
@@ -61,9 +72,9 @@
       "2128"
     ],
     "notes": [
-      "Zaktualizowaliśmy dzienniki: kalendarz tygodniowy, karty wpisów i ustawienia znajdują się teraz na jednej stronie, a wpisy można usuwać gestem przesunięcia (swipe).",
-      "Na ekranie „Spokój” pojawiła się nowa kafelka „Aktywności”.",
-      "Naprawiliśmy błąd powodujący zamykanie się aplikacji na iOS podczas zaznaczania tekstu oraz poprawiliśmy znaki wodne i nagłówki w sekcjach wellness."
+      "Zaktualizowaliśmy dzienniki: kalendarz tygodnia, karty wpisów i ustawienia znajdują się teraz na jednej stronie, a wpisy można usuwać przesunięciem (swipe).",
+      "Na ekranie „Spokój” pojawiła się kafelka „Aktywności”.",
+      "Naprawiono błąd wyłączania się aplikacji na iOS podczas zaznaczania tekstu oraz poprawiono znaki wodne i nagłówki w sekcjach wellness."
     ]
   },
   {
@@ -72,8 +83,8 @@
       "2043"
     ],
     "notes": [
-      "Zaktualizowaliśmy statystyki dzienników: nowy ekran „Twój postęp” pokazuje rozkład wpisów w czterech dziennikach, najczęściej używany dziennik, poziom lęku oraz dynamikę wpisów w skali tygodnia.",
-      "Naprawiliśmy płatności przez SBP: jeśli bank nie otworzy się po kliknięciu przycisku „Zapłać”, płatność nie zostanie już utracona – możesz wrócić do listy banków i dokończyć transakcję.",
+      "Zaktualizowaliśmy statystyki dzienników: nowy ekran „Twój postęp” – zobaczysz rozkład wpisów na 4 dzienniki, ulubiony dziennik, poziom lęku oraz dynamikę wpisów w skali tygodnia.",
+      "Naprawiliśmy płatności przez system szybkich przelewów: jeśli bank nie otworzy się po kliknięciu „Zapłać”, płatność nie zostanie już utracona – możesz wrócić do listy banków i dokończyć transakcję.",
       "Płatności w rublach wymagają teraz zalogowania się na konto."
     ]
   },
@@ -84,9 +95,9 @@
       "1942"
     ],
     "notes": [
-      "Subskrypcja Premium jest teraz dostępna w zaledwie kilku kliknięciach – nawet bez rejestracji.",
-      "Dialogi AI działają bez logowania, jeśli masz już wykupione Premium, a po zalogowaniu wszystkie dane zostaną przypisane do Twojego konta.",
-      "Wszystkie testy psychologiczne są teraz dostępne bezpłatnie."
+      "Premium można teraz wykupić w kilka kliknięć – nawet bez rejestracji.",
+      "Dialogi z Asystentem AI działają bez logowania, jeśli subskrypcja została już wykupiona, a po zalogowaniu wszystko zostaje przypisane do Twojego konta.",
+      "Wszystkie testy psychologiczne stały się bezpłatne."
     ]
   },
   {
@@ -95,9 +106,9 @@
       "1785"
     ],
     "notes": [
-      "Jasny motyw został wzbogacony o ciepłą paletę barw w nowym designie.",
-      "Widżety domowe z serii dni zostały całkowicie przebudowane: wprowadziliśmy przejrzysty układ i rzetelne liczenie serii dni (streak).",
-      "Naprawiliśmy dziennik: szybka edycja i dodawanie zdjęć nie powodują już błędów."
+      "Jasny motyw jest teraz dostępny w ciepłej palecie nowego designu.",
+      "Widżety domowe z serią dni zostały w pełni przebudowane: przejrzysty układ i rzetelne liczenie serii dni (streak).",
+      "Naprawiliśmy dziennik: szybkie edycje i dodawanie zdjęć nie powodują już błędów."
     ]
   },
   {
@@ -106,8 +117,8 @@
       "1621"
     ],
     "notes": [
-      "Naprawiliśmy błąd powodujący zamykanie się aplikacji na systemach iOS 15–17.",
-      "Przywróciliśmy logowanie przez Apple oraz powiadomienia push."
+      "Naprawiono błąd powodujący wyłączanie się aplikacji przy otwieraniu na iOS 15–17.",
+      "Przywrócono logowanie przez Apple oraz powiadomienia push."
     ]
   },
   {
@@ -116,9 +127,9 @@
       "1611"
     ],
     "notes": [
-      "Skalę oceny powrotu do równowagi podzieliliśmy na trzy poziomy: „Dobrze”, „Świetnie” i „Idealnie”, dodając do nich nowe ilustracje.",
+      "Skalę oceny regeneracji podzieliliśmy na trzy poziomy – „Dobrze”, „Świetnie” i „Idealnie” – oraz dodaliśmy do nich nowe ilustracje.",
       "Zaktualizowaliśmy ekrany logowania i onboardingu: ciepłe tło, nowy przycisk logowania przez Apple oraz świeże ikony sekcji.",
-      "Naprawiliśmy potwierdzanie subskrypcji: potwierdzenie zakupu nie ginie już przy niestabilnym połączeniu i aktywuje się automatycznie."
+      "Naprawiono potwierdzanie subskrypcji: potwierdzenie zakupu nie ginie już przy niestabilnym połączeniu i aktywuje się automatycznie."
     ]
   },
   {
@@ -127,9 +138,9 @@
       "1590"
     ],
     "notes": [
-      "Skalę oceny regeneracji podzieliliśmy na trzy poziomy: „Dobrze”, „Świetnie” i „Idealnie”, dodając do nich nowe ilustracje.",
-      "Zaktualizowaliśmy ekrany logowania i onboardingu: wprowadziliśmy ciepłe tło, nowy przycisk logowania przez Apple oraz świeże ikony sekcji.",
-      "Naprawiliśmy potwierdzanie subskrypcji: potwierdzenie zakupu nie ginie już przy niestabilnym połączeniu i aktywuje się automatycznie."
+      "Skalę oceny regeneracji podzieliliśmy na trzy poziomy – „Dobrze”, „Świetnie” i „Idealnie” – oraz dodaliśmy do nich nowe ilustracje.",
+      "Zaktualizowaliśmy ekrany logowania i onboardingu: ciepłe tło, nowy przycisk logowania przez Apple oraz świeże ikony sekcji.",
+      "Naprawiono potwierdzanie subskrypcji: potwierdzenie zakupu nie ginie już przy niestabilnym połączeniu i aktywuje się automatycznie."
     ]
   },
   {
@@ -138,8 +149,8 @@
       "1482"
     ],
     "notes": [
-      "Naprawiliśmy historie edukacyjne: slajdy bez wideo ponownie wyświetlają makietę smartfona ze zrzutem ekranu, a na mniejszych ekranach treść nie jest już ucinana.",
-      "Ekran radzenia sobie jest już dostępny we wszystkich językach aplikacji."
+      "Naprawiliśmy historie edukacyjne: slajdy bez wideo ponownie wyświetlają makietę smartfona ze zrzutem ekranu, a na mniejszych ekranach nic nie zostaje ucięte.",
+      "Ekran radzenia sobie jest teraz dostępny we wszystkich językach aplikacji."
     ]
   },
   {
@@ -148,9 +159,9 @@
       "1449"
     ],
     "notes": [
-      "Zwrot za subskrypcję można uzyskać bezpośrednio na czacie wsparcia – bez konieczności pisania wiadomości; w okresie próbnym anulowanie odbywa się w kilku prostych krokach.",
-      "Zaktualizowaliśmy strony kursów oraz listę wszystkich kursów; nagłówki wewnętrznych ekranów zostały ujednolicone zgodnie z nowym projektem.",
-      "Ekrany „Rozważań” mają teraz ciepłe tło; treść ładuje się stabilniej nawet przy słabym połączeniu sieciowym."
+      "Zwrot za subskrypcję można zgłosić bezpośrednio w czacie wsparcia – bez konieczności pisania maila; w okresie próbnym anulowanie odbywa się w kilku krokach.",
+      "Zaktualizowaliśmy strony kursów oraz listę wszystkich kursów; nagłówki wewnętrznych ekranów zostały ujednolicone zgodnie z projektem.",
+      "Ekrany „Rozważań” mają teraz ciepłe tło; treść ładuje się stabilniej przy słabym połączeniu sieciowym."
     ]
   },
   {
@@ -159,9 +170,9 @@
       "1305"
     ],
     "notes": [
-      "Dodawanie emocji, karty z rekomendacjami oraz kod PIN są teraz dostępne za darmo dla wszystkich – subskrypcja nie jest już do nich wymagana.",
-      "Odświeżyliśmy wygląd aplikacji: nowy przycisk „wstecz” na wszystkich ekranach, nowe nagłówki sekcji oraz ekranu dźwięków do snu, a także nowa kolorystyka historii i odtwarzacza.",
-      "Naprawiliśmy białe błyski podczas przełączania na tryb ciemny; anulowanie automatycznego odnowienia nie powoduje już utraty dostępu przed końcem opłaconego okresu."
+      "Dodawanie emocji, kart z rekomendacjami oraz kodu PIN jest teraz bezpłatne dla wszystkich – subskrypcja nie jest już do tego potrzebna.",
+      "Odświeżyliśmy wygląd: nowy przycisk „wstecz” na wszystkich ekranach, nowe nagłówki sekcji oraz ekranu dźwięków do snu, a także nowe kolory historii i odtwarzacza.",
+      "Naprawiliśmy białe błyski podczas przełączania na tryb ciemny; anulowanie automatycznego odnowienia nie odbiera już dostępu do końca opłaconego okresu."
     ]
   },
   {
@@ -328,7 +339,7 @@
       "593"
     ],
     "notes": [
-      "Wypełnianie dziennika myśli automatycznych przypomina teraz sesję z psychologiem. W „Wspierającym dialogu” po prostu opowiedz własnymi słowami o tym, co się wydarzyło – asystent delikatnie Cię poprowadzi i sam uzupełni niezbędne kroki dziennika. Dzięki temu będziesz mógł skupić się na swoich wspomnieniach, myślach i emocjach z tamtego momentu, nie martwiąc się o strukturę wpisu."
+      "Wypełnianie dziennika myśli automatycznych przypomina teraz sesję z psychologiem. W „Delikatnym dialogu” po prostu opowiedz własnymi słowami o tym, co się wydarzyło – Asystent AI łagodnie Cię poprowadzi i sam uzupełni niezbędne kroki dziennika. Dzięki temu będziesz mógł skupić się na swoich wspomnieniach, myślach i emocjach z tamtego momentu, nie martwiąc się o strukturę wpisu."
     ]
   },
   {
@@ -367,7 +378,7 @@
       "587"
     ],
     "notes": [
-      "Ogromna aktualizacja asystenta AI! Teraz analiza to dopiero początek. Dodaliśmy pełnowymiarowy, interaktywny dialog: omawiaj zdobyte spostrzeżenia i wykonuj praktyki psychologiczne pod czujnym okiem sztucznej inteligencji. To dopiero pierwszy krok do zupełnie nowego poziomu wsparcia!"
+      "Ogromna aktualizacja Asystenta AI! Teraz analiza to dopiero początek. Dodaliśmy pełnowartościowy, interaktywny dialog: możesz omawiać uzyskane spostrzeżenia i wykonywać praktyki psychologiczne pod czujnym okiem sztucznej inteligencji. To dopiero pierwszy krok do zupełnie nowego poziomu wsparcia!"
     ]
   },
   {
@@ -448,7 +459,7 @@
       "574"
     ],
     "notes": [
-      "Poznaj nową sekcję w ćwiczeniach — Praktyki oddechowe! 🧘‍♂️ Pomogą Ci zredukować stres, poradzić sobie z paniką lub wręcz przeciwnie — pomogą Ci zebrać energię do działania! ⚡️"
+      "Poznaj nową sekcję ćwiczeń — Praktyki oddechowe! 🧘‍♂️ Pomogą Ci zredukować stres, poradzić sobie z atakami paniki lub wręcz przeciwnie — zmotywują Cię do działania! ⚡️"
     ]
   },
   {
@@ -475,7 +486,7 @@
       "570"
     ],
     "notes": [
-      "Świetne wieści: postanowiliśmy uczynić aplikację jeszcze bardziej dostępną! Od dziś będziemy udostępniać więcej opcji premium do bezpłatnego użytku. Zaczynamy od dźwięków relaksacyjnych: timer wyciszania jest teraz darmowy na zawsze!"
+      "Świetne wieści: postanowiliśmy sprawić, by aplikacja była jeszcze bardziej dostępna! Od dziś będziemy udostępniać więcej opcji premium do bezpłatnego użytku. Zaczynamy od dźwięków relaksacyjnych: timer wyciszania jest teraz darmowy na zawsze!"
     ]
   },
   {
