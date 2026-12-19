@@ -1,13 +1,24 @@
 [
   {
+    "version": "6.1.1",
+    "builds": [
+      "2713"
+    ],
+    "notes": [
+      "Oca è arrivata anche nei widget della schermata principale: ora il tuo compagno ti aspetta direttamente sulla home del telefono.",
+      "I nomi delle emozioni sono diventati più precisi in tutte le 18 lingue e il tono di voce è passato al «tu»: più caldo e naturale.",
+      "Abbiamo ottimizzato la pagina di acquisto: le schede dei piani hanno ora la stessa altezza e i pulsanti del prezzo seguono il nuovo design."
+    ]
+  },
+  {
     "version": "6.1.0",
     "builds": [
       "2666"
     ],
     "notes": [
-      "La chat con l’assistente AI è ora aperta a tutti: 10 messaggi gratuiti al giorno, senza limiti per gli abbonati. Ti avvisiamo in anticipo quando il limite sta per esaurirsi e la pagina di acquisto dei messaggi aggiuntivi è più comoda.",
-      "Ora puoi valutare la conversazione con un tocco: sotto la risposta compare una scheda «Bene / Male».",
-      "I nuovi ospiti iniziano con una breve presentazione: nome, sesso, età e cosa ti preoccupa — l’assistente ne terrà conto nella conversazione."
+      "La chat con Oca è ora aperta a tutti: 10 messaggi gratuiti al giorno, senza limiti per gli abbonati. Oca ti avviserà quando stai per esaurire i messaggi e la gestione dei limiti è stata resa più intuitiva.",
+      "Ora puoi valutare la conversazione con Oca con un semplice tocco: sotto la risposta è apparsa la scheda «Buono / Cattivo».",
+      "I nuovi utenti saranno accolti da una breve introduzione: nome, genere, età e ciò che li preoccupa. Oca terrà conto di queste informazioni durante la conversazione."
     ]
   },
   {
@@ -16,12 +27,12 @@
       "2585"
     ],
     "notes": [
-      "Nella schermata principale è apparso l’Assistente IA: sarà lì per ascoltarLa, riassumere la giornata e offrirLe supporto. È possibile accedere alla conversazione tramite il banner nella home, visibile agli abbonati.",
+      "Nella schermata principale è arrivata la chat con l’Assistente IA: ti ascolterà, riassumerà la tua giornata e ti offrirà supporto. Puoi accedere alla chat tramite il banner in home, disponibile per gli abbonati.",
       "La dettatura vocale nel diario non richiede più l’abbonamento. Per le lingue ceco, ebraico, indonesiano, giapponese, coreano, olandese, svedese e ucraino, la funzione rimane riservata agli abbonati.",
-      "Prima di acquistare o ripristinare l’abbonamento, è ora necessario effettuare sempre l’accesso al proprio account: il pagamento e l’abbonamento sono collegati all’account.",
-      "Le schermate sono state semplificate: sono state rimosse la «Roadmap», le credenze intermedie nelle voci del diario e il suggerimento temporaneo sulle tecniche di rilassamento. Tutte le voci sono state salvate.",
-      "La scheda inferiore «Calma» ora si chiama «Equilibrio».",
-      "Risolti i problemi relativi al crash nella schermata dei suoni di rilassamento su iPhone e alla schermata bianca dopo l’uscita dal test DAS."
+      "Per effettuare acquisti o ripristinare l’abbonamento è ora necessario effettuare l’accesso: pagamenti e abbonamenti sono legati al tuo account.",
+      "Abbiamo semplificato le schermate: rimosse la «Mappa dello sviluppo», le credenze intermedie nelle voci del diario e il suggerimento temporaneo sulle tecniche di rilassamento. Tutte le tue voci sono al sicuro.",
+      "La scheda inferiore «Serenità» ora si chiama «Equilibrio».",
+      "Risolti i problemi di chiusura improvvisa nella schermata dei suoni di rilassamento su iPhone e il problema della schermata bianca dopo il test DAS."
     ]
   },
   {
@@ -30,9 +41,9 @@
       "2373"
     ],
     "notes": [
-      "È arrivato il calore — il contatore della cura di sé: scrivendo sul diario, monitorando l’umore, praticando la respirazione e svolgendo altre attività utili, si accumula calore. Il calore non svanisce e permette di sbloccare nuovi aspetti per l’Oca.",
+      "È arrivato il Calore — un contatore per la cura di sé: registrare voci nel diario, monitorare l’umore, praticare la respirazione e altre attività utili ti farà guadagnare Calore. Il Calore non svanisce e ti permette di sbloccare nuovi aspetti di Oca.",
       "Le schede dei test psicologici hanno un nuovo design.",
-      "La chat di supporto ora ricorda l’intera cronologia: scorrendo verso l’alto verranno caricati i messaggi precedenti. Risolto il problema della scomparsa di immagini e suoni per gli utenti in Ucraina."
+      "La chat di supporto ora ricorda tutta la cronologia: scorrendo verso l’alto verranno caricati i messaggi precedenti. Risolto il problema della scomparsa di immagini e suoni per gli utenti in Ucraina."
     ]
   },
   {
@@ -41,8 +52,8 @@
       "2243"
     ],
     "notes": [
-      "Il pulsante di acquisto nel tutorial del diario è tornato a funzionare e i pagamenti falliti in rubli non consumano più il periodo di prova.",
-      "Le pagine dell’app seguono nuovamente il tema dell’applicazione e il calendario del diario si apre nella consueta visualizzazione settimanale.",
+      "Il pulsante di acquisto nel tutorial del diario è tornato a funzionare e i pagamenti falliti in rubli non consumeranno più il periodo di prova.",
+      "Le pagine dell’app seguono nuovamente il tema scelto e il calendario del diario si apre con la consueta visualizzazione settimanale.",
       "Il ripristino degli acquisti avviene ora automaticamente dopo l’accesso all’account."
     ]
   },
@@ -61,9 +72,9 @@
       "2128"
     ],
     "notes": [
-      "Abbiamo aggiornato i diari: il calendario settimanale, le schede delle voci e le impostazioni sono ora in un’unica pagina, e le voci possono essere eliminate con uno swipe.",
-      "Nella schermata «Calma» è stata aggiunta la sezione «Attività».",
-      "Risolto il problema del crash su iOS durante la selezione del testo; sistemate anche le filigrane e i titoli nelle sezioni wellness."
+      "Abbiamo aggiornato i diari: calendario settimanale, schede delle voci e impostazioni sono ora in un’unica pagina, e puoi eliminare le voci con uno swipe.",
+      "Nella schermata «Equilibrio» è apparsa la sezione «Attività».",
+      "Risolto il problema di chiusura improvvisa su iOS durante la selezione del testo e sistemati i watermark e i titoli nelle sezioni wellness."
     ]
   },
   {
@@ -72,9 +83,9 @@
       "2043"
     ],
     "notes": [
-      "Aggiornate le statistiche dei diari: nuova schermata «I Suoi progressi» con la distribuzione delle voci tra i 4 diari, il diario preferito, il livello di ansia e l’andamento delle voci nell’ultima settimana.",
-      "Risolto il problema con i pagamenti tramite SBP: se l’app della banca non si apre premendo il tasto «Paga», il pagamento non va più perso — è possibile tornare all’elenco delle banche e completare l’operazione.",
-      "Il pagamento in rubli richiede ora l’accesso all’account."
+      "Abbiamo aggiornato le statistiche del diario: nuova schermata «Il tuo progresso» con la distribuzione delle voci tra i 4 diari, il tuo diario preferito, il livello di ansia e la dinamica delle voci settimanali.",
+      "Risolto il problema dei pagamenti tramite SBP: se la banca non si apre cliccando su «Paga», il pagamento non va più perso — puoi tornare all’elenco delle banche e completare l’operazione.",
+      "Per i pagamenti in rubli è ora necessario effettuare l’accesso all’account."
     ]
   },
   {
@@ -85,7 +96,7 @@
     ],
     "notes": [
       "L’abbonamento Premium ora si attiva con pochi tocchi, anche senza registrazione.",
-      "I dialoghi con l’IA sono disponibili senza login se il Premium è già attivo; effettuando l’accesso, tutto verrà trasferito al Suo account.",
+      "Le conversazioni con l’Assistente IA funzionano senza accesso se l’abbonamento è già attivo; al momento dell’accesso, tutto verrà trasferito sul tuo account.",
       "Tutti i test psicologici sono ora gratuiti."
     ]
   },
@@ -95,9 +106,9 @@
       "1785"
     ],
     "notes": [
-      "La modalità chiara è stata inserita nella nuova palette di colori caldi del design.",
-      "I widget per la serie dei giorni sono stati completamente rinnovati: layout curato e conteggio preciso dello streak.",
-      "Risolto un problema nel diario: le modifiche rapide e l’aggiunta di foto non causano più errori."
+      "La modalità chiara segue ora la palette calda del nuovo design.",
+      "I widget della serie «Giorni» sono stati completamente rinnovati: layout curato e conteggio preciso dello streak.",
+      "Risolto il problema del diario: le modifiche rapide e l’aggiunta di foto non causano più errori."
     ]
   },
   {
@@ -106,7 +117,7 @@
       "1621"
     ],
     "notes": [
-      "Risolto il problema del crash all’apertura su iOS 15–17.",
+      "Risolto il problema della chiusura improvvisa all’apertura su iOS 15–17.",
       "Ripristinato l’accesso tramite Apple e le notifiche push."
     ]
   },
@@ -116,9 +127,9 @@
       "1611"
     ],
     "notes": [
-      "La scala di valutazione del recupero è stata suddivisa in tre livelli — «Bene», «Ottimo» e «Perfetto» — con l’aggiunta di nuove illustrazioni.",
+      "La scala di valutazione del recupero è stata divisa in tre livelli — «Buono», «Ottimo» e «Ideale» — e sono state aggiunte nuove illustrazioni.",
       "Aggiornate le schermate di accesso e di onboarding: sfondo caldo, nuovo pulsante di accesso tramite Apple e nuove icone per le sezioni.",
-      "Risolto il problema con la conferma dell’abbonamento: la ricevuta d’acquisto non va più persa in caso di rete instabile e l’attivazione avviene automaticamente."
+      "Risolto il problema della conferma dell’abbonamento: lo scontrino d’acquisto non va più perso in caso di rete instabile e l’attivazione avviene automaticamente."
     ]
   },
   {
@@ -127,9 +138,9 @@
       "1590"
     ],
     "notes": [
-      "La scala di valutazione del recupero è stata suddivisa in tre livelli — «Bene», «Ottimo» e «Perfetto» — e sono state aggiunte nuove illustrazioni.",
-      "Aggiornate le schermate di accesso e di onboarding: sfondo caldo, nuovo tasto di accesso tramite Apple e nuove icone per le sezioni.",
-      "Risolto il problema con la conferma dell’abbonamento: la ricevuta d’acquisto non va più persa in caso di rete instabile e l’attivazione avviene automaticamente."
+      "La scala di valutazione del recupero è stata divisa in tre livelli — «Buono», «Ottimo» e «Ideale» — e sono state aggiunte nuove illustrazioni.",
+      "Aggiornate le schermate di accesso e di onboarding: sfondo caldo, nuovo pulsante di accesso tramite Apple e nuove icone per le sezioni.",
+      "Risolto il problema della conferma dell’abbonamento: lo scontrino d’acquisto non va più perso in caso di rete instabile e l’attivazione avviene automaticamente."
     ]
   },
   {
@@ -138,8 +149,8 @@
       "1482"
     ],
     "notes": [
-      "Risolto il problema con le storie didattiche: le slide senza video mostrano nuovamente il mockup dello smartphone con lo screenshot, e il contenuto non viene più tagliato sugli schermi piccoli.",
-      "La scheda di coping è ora disponibile in tutte le lingue dell’app."
+      "Risolte le problematiche nelle storie didattiche: le slide senza video mostrano nuovamente il mockup dello smartphone con lo screenshot, e nulla viene tagliato sugli schermi più piccoli.",
+      "La schermata di coping è ora disponibile in tutte le lingue dell’app."
     ]
   },
   {
@@ -148,9 +159,9 @@
       "1449"
     ],
     "notes": [
-      "Il rimborso dell’abbonamento può essere richiesto direttamente in chat con l’assistenza, senza dover inviare un’e-mail; durante il periodo di prova, l’annullamento si effettua in pochi passaggi.",
-      "Aggiornate le pagine dei corsi e l’elenco completo; le intestazioni delle schermate interne sono ora uniformi secondo il nuovo layout.",
-      "Le schermate dei «Ragionamenti» hanno ora uno sfondo dai toni caldi; il caricamento dei contenuti è più stabile anche con una connessione debole."
+      "Il rimborso dell’abbonamento può essere richiesto direttamente in chat di supporto, senza dover inviare un’email; durante il periodo di prova, la cancellazione avviene in pochi passaggi.",
+      "Aggiornate le pagine dei corsi e l’elenco completo dei corsi; le intestazioni delle schermate interne seguono ora un layout uniforme.",
+      "Le schermate delle «Riflessioni» hanno ora uno sfondo caldo; il caricamento dei contenuti è più affidabile anche con una connessione debole."
     ]
   },
   {
@@ -159,9 +170,9 @@
       "1305"
     ],
     "notes": [
-      "L’aggiunta delle emozioni, le schede di coping consigliate e il codice PIN sono ora gratuiti per tutti — non è più necessario l’abbonamento per queste funzioni.",
-      "Aggiornato il design: nuova freccia «indietro» in tutte le schermate, nuove intestazioni per le sezioni e per la schermata dei suoni per il sonno, nuovi colori per le storie e per il player.",
-      "Risolto il problema dei lampi bianchi durante le transizioni in modalità scura; l’annullamento del rinnovo automatico non interrompe più l’accesso fino alla fine del periodo già pagato."
+      "L’aggiunta di emozioni, le schede di coping e il codice PIN sono ora gratuiti per tutti — non è più necessario un abbonamento per utilizzarli.",
+      "Abbiamo aggiornato il design: nuovo chevron «indietro» in tutte le schermate, nuove intestazioni per le sezioni e per la schermata dei suoni per il sonno, nuovi colori per le storie e per il player.",
+      "Risolti i flash bianchi durante le transizioni nella modalità scura; l’annullamento del rinnovo automatico non interrompe più l’accesso prima della fine del periodo già pagato."
     ]
   },
   {
@@ -328,7 +339,7 @@
       "593"
     ],
     "notes": [
-      "Ora la compilazione del diario dei pensieri automatici somiglia a una sessione con uno psicologo. Con il «Dialogo empatico», basta raccontare a parole tutto ciò che è accaduto: l’assistente La guiderà con delicatezza e compilerà automaticamente le voci necessarie del diario. Potrà così concentrarsi sui Suoi ricordi, pensieri ed emozioni del momento, senza doversi preoccupare della struttura del diario."
+      "Ora compilare il diario dei pensieri automatici è simile a una sessione con uno psicologo. Con il «Dialogo premuroso» ti basta raccontare a parole tutto ciò che è accaduto: l’assistente ti guiderà con dolcezza e compilerà automaticamente le voci necessarie del diario. Potrai concentrarti sui tuoi ricordi, i tuoi pensieri e le tue emozioni di quel momento, senza doverti preoccupare della struttura del diario."
     ]
   },
   {
@@ -362,18 +373,30 @@
     ]
   },
   {
+    "version": "5.17.6",
+    "builds": [
+      "587"
+    ],
+    "notes": [
+      "Grande aggiornamento dell’Assistente IA! Ora l’Analisi è solo l’inizio. Abbiamo aggiunto un vero dialogo interattivo: discuti gli insight ottenuti ed esegui pratiche psicologiche sotto la guida attenta dell’intelligenza artificiale. E questo è solo il primo passo verso un livello di supporto completamente nuovo!"
+    ]
+  },
+  {
     "version": "5.17.5",
     "builds": [
       "586"
-    ],
-    "notes": [
-      "Grande aggiornamento dell’assistente IA! Ora l’Analisi è solo l’inizio. Abbiamo aggiunto un vero dialogo interattivo: discuta gli insight ottenuti e svolga pratiche psicologiche sotto la guida attenta dell’intelligenza artificiale. E questo è solo il primo passo verso un livello di supporto completamente nuovo!"
     ]
   },
   {
     "version": "5.17.4",
     "builds": [
       "585"
+    ]
+  },
+  {
+    "version": "5.17.3",
+    "builds": [
+      "584"
     ]
   },
   {
@@ -434,15 +457,15 @@
     "version": "5.15.0",
     "builds": [
       "574"
+    ],
+    "notes": [
+      "Scopri la nuova sezione degli esercizi: pratiche di respirazione! 🧘‍♂️ Ti aiuteranno a scaricare lo stress, gestire il panico o, al contrario, a ritrovare tutta la tua energia! ⚡️"
     ]
   },
   {
     "version": "5.14.10",
     "builds": [
       "573"
-    ],
-    "notes": [
-      "Scopri la nuova sezione degli esercizi: pratiche di respirazione! 🧘‍♂️ Ti aiuteranno a scaricare lo stress, gestire il panico o, al contrario, a ritrovare tutta la tua energia! ⚡️"
     ]
   },
   {
@@ -461,15 +484,15 @@
     "version": "5.14.7",
     "builds": [
       "570"
+    ],
+    "notes": [
+      "Ottime notizie: abbiamo deciso di rendere l’app ancora più accessibile! Da oggi offriremo più opzioni premium gratuitamente. Iniziamo dai suoni per il rilassamento: il timer per l’interruzione è ora gratuito per sempre!"
     ]
   },
   {
     "version": "5.14.6",
     "builds": [
       "569"
-    ],
-    "notes": [
-      "Ottime notizie: abbiamo deciso di rendere l’app ancora più accessibile! Da oggi offriremo più opzioni premium gratuitamente. Iniziamo dai suoni rilassanti: il timer di arresto è ora gratuito per sempre!"
     ]
   },
   {

@@ -1,13 +1,24 @@
 [
   {
+    "version": "6.1.1",
+    "builds": [
+      "2713"
+    ],
+    "notes": [
+      "Hus se nyní objeví i na widgetech na hlavní obrazovce: náš maskot tě nyní vítá přímo na tvé pracovní ploše.",
+      "Názvy emocí jsou ve všech 18 jazycích přesnější a komunikace přešla na tykání — je tak teplejší a přirozenější.",
+      "Upravili jsme stránku pro nákup: karty tarifů mají nyní stejnou výšku a tlačítka s cenou odpovídají návrhu."
+    ]
+  },
+  {
     "version": "6.1.0",
     "builds": [
       "2666"
     ],
     "notes": [
-      "Chat s asistentem AI je nyní otevřený všem: 10 bezplatných zpráv denně, pro předplatitele bez limitu. Na chvíli před vyčerpáním limitu vás upozorní a stránka nákupu dalších zpráv je teď přehlednější.",
-      "Rozhovor teď můžete ohodnotit jedním klepnutím: pod odpovědí se objeví karta «Dobře / Špatně».",
-      "Nové hosty přivítá krátké představení: jméno, pohlaví, věk a to, co trápí — asistent to zohlední v rozhovoru."
+      "Chat s Husem je nyní dostupný pro všechny: každý den můžeš poslat 10 bezplatných zpráv, předplatitelé mají neomezený počet. Hus tě předem upozorní, když se limit vyčerpá, a stránka pro správu limitů je nyní přehlednější.",
+      "Rozhovor s Husem můžeš ohodnotit jedním klepnutím: pod odpovědí se nyní objevuje karta „Dobré / Špatné“.",
+      "Nové uživatele vítá krátké představení: jméno, pohlaví, věk a to, co tě trápí — Hus si tyto informace během rozhovoru zapamatuje."
     ]
   },
   {
@@ -16,12 +27,12 @@
       "2585"
     ],
     "notes": [
-      "Na hlavní obrazovce se objevil chat s Asistentem AI: vyslechne vás, shrne postřehy z každého dne a poskytne podporu. Do chatu se dostanete přes banner na hlavní obrazovce, který je viditelný pro předplatitele.",
-      "Hlasové zadávání textu v deníku již nevyžaduje předplatné. V češtině, hebrejštině, indonésštině, japonštině, korejštině, nizozemštině, švédštině a ukrajinštině zůstává tato funkce dostupná pouze pro předplatitele.",
-      "Před nákupem nebo obnovou předplatného je nyní vždy nutné se přihlásit ke svému účtu: platba a předplatné jsou totiž vázány přímo na váš účet.",
-      "Na obrazovkách je nyní méně zbytečných prvků: odstranili jsme „Plán rozvoje“, mezipřesvědčení u záznamů v deníku a dočasnou poznámku o dechová cvičení. Všechny vaše záznamy zůstaly zachovány.",
-      "Spodní karta „Klid“ se nyní jmenuje „Rovnováha“.",
-      "Opraven pád aplikace na obrazovce relaxačních zvuků na iPhonech a bílá obrazovka po ukončení testu DAS."
+      "Na hlavní obrazovce se objevil chat s Asistentem AI: vyslechne tě, shrne tvůj den a podpoří tě. Do chatu se dostaneš přes banner na hlavní obrazovce, který vidí předplatitelé.",
+      "Hlasové zadávání textu v deníku již nevyžaduje předplatné. V češtině, hebrejštině, indonésštině, japonštině, korejštině, nizozemštině, švédštině a ukrajinštině zůstává tato funkce pro předplatitele.",
+      "Před nákupem nebo obnovením předplatného je nyní vždy nutné se přihlásit ke svému účtu: platba a předplatné jsou totiž vázány přímo k účtu.",
+      "Na obrazovkách je méně zbytečných prvků: odstranili jsme „Mapu rozvoje“, mezipřesvědčení u záznamů v deníku a dočasnou poznámku o dechových cvičeních. Všechny tvé záznamy zůstaly zachovány.",
+      "Spodní karta „Klid“ se nyní jmenuje „Vyváženost“.",
+      "Opravili jsme pád aplikace na obrazovce dechových cvičení na iPhonech a bílou obrazovku po dokončení testu DAS."
     ]
   },
   {
@@ -30,9 +41,9 @@
       "2373"
     ],
     "notes": [
-      "Objevilo se Teplo — počítadlo péče o sebe: za zápisy do deníku, sledování nálady, dechová cvičení a další užitečné aktivity získáváte Teplo, které vám zůstane a umožní vám odemykat nové podoby Husa.",
-      "Kartičky psychologických testů mají nový design.",
-      "Chat podpory si nyní pamatuje celou historii komunikace: při posouvání nahoru se načítají starší zprávy. Opraveno mizení obrázků a zvuků u uživatelů z Ukrajiny."
+      "Přichází Teplo — tvůj počítadlo péče o sebe sama: za zápisy do deníku, sledování nálady, dechová cvičení a další užitečné aktivity získáváš Teplo, které se neztrácí a umožňuje ti odemykat nové podoby Husa.",
+      "Karty psychologických testů mají nyní nový design.",
+      "Chat podpory si nyní pamatuje celou historii komunikace: při posouvání nahoru se načítají starší zprávy. Opravili jsme také problém s mizícími obrázky a zvuky u uživatelů z Ukrajiny."
     ]
   },
   {
@@ -41,9 +52,9 @@
       "2243"
     ],
     "notes": [
-      "Tlačítko pro nákup v tutoriálu deníku opět funguje a neúspěšná platba v rublích již neubírá čas z vyzkoušovací lhůty.",
-      "Stránky aplikace jsou opět zpracovány v motivu aplikace a kalendář deníku se otevírá v obvyklém týdenním pohledu.",
-      "Obnovení nákupů probíhá automaticky po přihlášení k účtu."
+      "Tlačítko pro nákup v tutoriálu deníku opět funguje a neúspěšná platba v rublech již neodebírá čas z tvého zkušebního období.",
+      "Stránky aplikace se opět řídí tématem aplikace a kalendář deníku se nyní otevírá v tvém obvyklém týdenním zobrazení.",
+      "Obnova nákupů probíhá automaticky po přihlášení k účtu."
     ]
   },
   {
@@ -52,7 +63,7 @@
       "2194"
     ],
     "notes": [
-      "Opraveno spouštění na iOS 17 a novějších verzích: ve verzích 5.22.0–5.24.3 aplikace padala ihned po otevření."
+      "Opravili jsme spouštění na iOS 17 a novějších verzích: ve verzích 5.22.0–5.24.3 aplikace padala ihned po otevření."
     ]
   },
   {
@@ -61,9 +72,9 @@
       "2128"
     ],
     "notes": [
-      "Aktualizovali jsme deníky: kalendář týdne, karty záznamů a nastavení jsou nyní na jedné stránce a záznamy lze odstraňovat přejetím (swipe).",
-      "Na obrazovce „Klid“ se objevila dlaždice „Aktivity“.",
-      "Opravili jsme pád aplikace na iOS při označování textu a upravili vodoznaky a nadpisy v sekcích pro wellness."
+      "Aktualizovali jsme deníky: kalendář týdne, karty záznamů i nastavení jsou nyní na jedné stránce a záznamy můžeš mazat přejetím (swipe).",
+      "Na obrazovce „Vyváženost“ se objevila sekce „Aktivity“.",
+      "Opravili jsme pád na iOS při označování textu a upravili vodoznaky a nadpisy v sekcích pro wellness."
     ]
   },
   {
@@ -72,8 +83,8 @@
       "2043"
     ],
     "notes": [
-      "Aktualizovali jsme statistiky deníků: nová obrazovka „Váš pokrok“ zobrazuje rozdělení záznamů mezi 4 deníky, váš nejoblíbenější deník, úroveň úzkosti a dynamiku záznamů za týden.",
-      "Opravili jsme platby přes SBP: pokud se po kliknutí na tlačítko „Zaplatit“ bankovní aplikace neotevře, platba už neztratíte — můžete se vrátit k seznamu bank a platbu dokončit.",
+      "Aktualizovali jsme statistiky deníků: nová obrazovka „Tvůj pokrok“ — rozdělení záznamů mezi 4 deníky, tvůj oblíbený deník, úroveň úzkosti a dynamika záznamů za týden.",
+      "Opravili jsme platbu přes SBP: pokud se po kliknutí na tlačítko „Zaplatit“ neotevře bankovní aplikace, platba se již neztratí — můžeš se vrátit k seznamu bank a platbu dokončit.",
       "Platba v rublech nyní vyžaduje přihlášení k účtu."
     ]
   },
@@ -84,8 +95,8 @@
       "1942"
     ],
     "notes": [
-      "Premium nyní lze zakoupit během pár klepnutí — i bez registrace.",
-      "AI dialogy fungují i bez přihlášení, pokud již máte aktivní premium, a po přihlášení se vše přenese k vašemu účtu.",
+      "Premium nyní získáš jedním klepnutím — i bez registrace.",
+      "AI dialogy fungují i bez přihlášení, pokud máš již aktivované premium; po přihlášení se vše přenese k tvému účtu.",
       "Všechny psychologické testy jsou nyní zdarma."
     ]
   },
@@ -96,7 +107,7 @@
     ],
     "notes": [
       "Světlý režim je nyní součástí teplé palety nového designu.",
-      "Domovské widgety řady dnů byly zcela přepracovány: elegantní rozvržení a poctivé počítání série dnů (streak).",
+      "Domácí widgety řady dnů byly zcela přepracovány: přehledné rozvržení a přesné počítání série dnů (streak).",
       "Opravili jsme deník: rychlé úpravy a přidávání fotografií již nezpůsobují chyby."
     ]
   },
@@ -107,7 +118,7 @@
     ],
     "notes": [
       "Opravili jsme pád aplikace při otevírání na iOS 15–17.",
-      "Obnovili jsme přihlášení přes Apple a push notifikace."
+      "Vrátili jsme přihlášení přes Apple a push notifikace."
     ]
   },
   {
@@ -116,9 +127,9 @@
       "1611"
     ],
     "notes": [
-      "Škálu hodnocení zlepšení jsme rozdělili na tři úrovně — „Dobře“, „Skvěle“ a „Ideálně“ — a přidali k nim nové ilustrace.",
-      "Aktualizovali jsme obrazovky přihlášení a onboarding: nové teplé pozadí, tlačítko pro přihlášení přes Apple a ikony sekcí.",
-      "Opravili jsme potvrzování předplatného: potvrzení o nákupu se při nestabilním připojení již neztratí a předplatné se aktivuje automaticky."
+      "Škálu hodnocení zotavení jsme rozdělili na tři úrovně — „Dobře“, „Skvěle“ a „Ideálně“ — a přidali k nim nové ilustrace.",
+      "Aktualizovali jsme obrazovky přihlášení a onboardingu: teplé pozadí, nové tlačítko pro přihlášení přes Apple a nové ikony sekcí.",
+      "Opravili jsme potvrzování předplatného: potvrzení nákupu se při nestabilním připojení již neztratí a aktivuje se samo."
     ]
   },
   {
@@ -127,9 +138,9 @@
       "1590"
     ],
     "notes": [
-      "Škálu hodnocení regenerace jsme rozdělili do tří úrovní — „Dobře“, „Skvěle“ a „Ideálně“ — a přidali k nim nové ilustrace.",
+      "Škálu hodnocení zotavení jsme rozdělili na tři úrovně — „Dobře“, „Skvěle“ a „Ideálně“ — a přidali k nim nové ilustrace.",
       "Aktualizovali jsme obrazovky přihlášení a onboardingu: teplé pozadí, nové tlačítko pro přihlášení přes Apple a nové ikony sekcí.",
-      "Opravili jsme potvrzování předplatného: potvrzení o nákupu se při nestabilním připojení již neztrácí a aktivuje se automaticky."
+      "Opravili jsme potvrzování předplatného: potvrzení nákupu se při nestabilním připojení již neztratí a aktivuje se samo."
     ]
   },
   {
@@ -138,8 +149,8 @@
       "1482"
     ],
     "notes": [
-      "Opravili jsme vzdělávací příběhy: snímky bez videa opět zobrazují náhled chytrého telefonu se snímkem obrazovky a na menších obrazovkách se nic neokrajovává.",
-      "Obrazovka pro copingové kartičky je nyní dostupná ve všech jazycích aplikace."
+      "Opravili jsme výukové příběhy: snímky bez videa opět zobrazují náhled chytrého telefonu se snímkem obrazovky a na menších obrazovkách se nic neokrajovává.",
+      "Obrazovka s copingovými kartičkami je nyní dostupná ve všech jazycích aplikace."
     ]
   },
   {
@@ -148,9 +159,9 @@
       "1449"
     ],
     "notes": [
-      "Vrácení peněz za předplatné probíhá přímo v chatu podpory — nemusíte psát e-mail; během zkušební doby lze předplatné zrušit během pár kroků.",
-      "Aktualizovali jsme stránky kurzů a seznam všech kurzů; záhlaví vnitřních obrazovek je nyní jednotné podle nového návrhu.",
-      "Obrazovky „Reasoning“ mají nyní teplé pozadí; obsah se při slabém připojení načítá spolehlivěji."
+      "Žádost o vrácení peněz za předplatné lze vyřídit přímo v chatu podpory — bez nutnosti psát e-mail; v zkušebním období lze zrušení provést během pár kroků.",
+      "Aktualizovali jsme stránky kurzů a seznam všech kurzů; záhlaví vnitřních obrazovek má nyní jednotný design.",
+      "Obrazovky „Rozvahy“ mají nyní teplé pozadí; obsah se při slabém připojení načítá spolehlivěji."
     ]
   },
   {
@@ -159,9 +170,9 @@
       "1305"
     ],
     "notes": [
-      "Přidávání emocí, copingové kartičky a PIN kód jsou nyní pro všechny zdarma — předplatné pro tyto funkce již není potřeba.",
-      "Nové grafické zpracování: nový šipkový symbol „zpět“ na všech obrazovkách, nové záhlaví sekcí a obrazovky zvuků pro spánek, nové barvy pro příběhy a přehrávač.",
-      "Opravili jsme bílé záblesky při přechodech v tmavém režimu; zrušení automatického prodloužení již nezrušuje přístup do konce již zaplaceného období."
+      "Přidávání emocí, doporučené copingové kartičky a PIN kód jsou nyní pro všechny zdarma — k těmto funkcím už nepotřebuješ předplatné.",
+      "Aktualizovali jsme vzhled: nový šipkový symbol „zpět“ na všech obrazovkách, nové záhlaví sekcí a obrazovky zvuků pro spánek, nové barvy pro příběhy a přehrávač.",
+      "Opravili jsme bílé záblesky při přechodech v tmavém režimu; zrušení automatického prodloužení již nezrušuje přístup do konce zaplaceného období."
     ]
   },
   {
@@ -328,7 +339,7 @@
       "593"
     ],
     "notes": [
-      "Nyní vyplňování deníku automatických myšlenek připomíná sezení s psychologem. V „Šetrném dialogu“ stačí prostě vlastními slovy vyprávět vše, co se stalo — asistent vás jemně navede a sám vyplní potřebné kroky deníku. Budete se moci plně soustředit na své vzpomínky, myšlenky a pocity v daný okamžik, aniž byste museli řešit strukturu deníku."
+      "Nyní vedení deníku automatických myšlenek připomíná sezení s psychologem. V „Šetrném dialogu“ stačí prostě popsat slovy vše, co se stalo — asistent tě jemně navede a sám vyplní potřebné kroky deníku. Můžeš se tak plně soustředit na své vzpomínky, myšlenky a pocity v danou chvíli, aniž by tě vyrušovala struktura deníku."
     ]
   },
   {
@@ -367,7 +378,7 @@
       "587"
     ],
     "notes": [
-      "Velká aktualizace asistenta s umělou inteligencí! Analýza je nyní jen začátek. Přidali jsme plnohodnotný interaktivní dialog: můžete diskutovat o získaných vhledech a cvičit psychologické techniky pod odborným vedením umělé inteligence. A to je jen první krok k úplně nové úrovni podpory!"
+      "Velká aktualizace asistenta AI! Analýza je nyní jen začátek. Přidali jsme plnohodnotný interaktivní dialog: můžeš probrat získané vhledy a cvičit psychologické techniky pod citlivým vedením umělé inteligence. A to je jen první krok k úplně nové úrovni podpory!"
     ]
   },
   {
@@ -380,6 +391,12 @@
     "version": "5.17.4",
     "builds": [
       "585"
+    ]
+  },
+  {
+    "version": "5.17.3",
+    "builds": [
+      "584"
     ]
   },
   {
@@ -440,15 +457,15 @@
     "version": "5.15.0",
     "builds": [
       "574"
+    ],
+    "notes": [
+      "Pozdravujeme novou sekci v cvičení — dechová cvičení! 🧘‍♂️ Pomohou ti zbavit se stresu, zvládnout paniku nebo naopak mobilizovat veškerou energii! ⚡️"
     ]
   },
   {
     "version": "5.14.10",
     "builds": [
       "573"
-    ],
-    "notes": [
-      "Poznejte novou sekci v cvičení — dechová cvičení! 🧘‍♂️ Pomohou vám zvládnout stres, vypořádat se s panikou nebo naopak mobilizovat veškerou energii! ⚡️"
     ]
   },
   {
@@ -467,21 +484,33 @@
     "version": "5.14.7",
     "builds": [
       "570"
+    ],
+    "notes": [
+      "Skvělé zprávy: rozhodli jsme se, že aplikace bude ještě dostupnější! Od dneška budeme zpřístupňovat více prémiových funkcí pro bezplatné používání. Začneme relaxačními zvuky: časovač zastavení je nyní navždy zdarma!"
     ]
   },
   {
     "version": "5.14.6",
     "builds": [
       "569"
-    ],
-    "notes": [
-      "Skvělé zprávy: rozhodli jsme se, že aplikace bude ještě dostupnější! Od dneška budeme zpřístupňovat více prémiových funkcí pro bezplatné používání. Začínáme relaxačními zvuky: časovač pro zastavení je nyní navždy zdarma!"
     ]
   },
   {
     "version": "5.14.5",
     "builds": [
       "568"
+    ]
+  },
+  {
+    "version": "5.14.4",
+    "builds": [
+      "567"
+    ]
+  },
+  {
+    "version": "5.14.3",
+    "builds": [
+      "566"
     ]
   },
   {

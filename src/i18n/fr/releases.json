@@ -1,13 +1,24 @@
 [
   {
+    "version": "6.1.1",
+    "builds": [
+      "2713"
+    ],
+    "notes": [
+      "L’oie s’est aussi installée sur les widgets de l’écran d’accueil : ta mascotte t’accueille désormais directement sur ton bureau.",
+      "Les noms des émotions sont devenus plus précis dans les 18 langues, et nous sommes passés au « tu » pour une communication plus chaleureuse et simple.",
+      "La page d’achat a été optimisée : les cartes de tarifs ont désormais la même hauteur et les boutons de prix respectent la maquette."
+    ]
+  },
+  {
     "version": "6.1.0",
     "builds": [
       "2666"
     ],
     "notes": [
-      "Le chat avec l’oie est désormais ouvert à tous : 10 messages gratuits par jour, sans limite pour les abonnés. L’oie prévient à l’avance lorsque la limite touche à sa fin, et la page d’achat de messages supplémentaires a été simplifiée.",
-      "Vous pouvez maintenant évaluer la conversation d’un seul geste : une carte « Bien / Pas bien » apparaît sous la réponse.",
-      "Les nouveaux invités sont accueillis par une courte présentation : nom, sexe, âge et ce qui vous préoccupe — l’oie en tient compte dans la conversation."
+      "Le chat avec l’oie est désormais ouvert à tous : 10 messages gratuits par jour, et sans limite pour les abonnés. L’oie te préviendra quand tu approcheras de la limite, et la gestion des limites est devenue plus pratique.",
+      "Tu peux maintenant évaluer ta conversation avec l’oie en un clic : une carte « Bien / Pas bien » apparaît sous sa réponse.",
+      "Les nouveaux utilisateurs bénéficient d’une courte présentation : nom, genre, âge et préoccupations — l’oie en tiendra compte durant la discussion."
     ]
   },
   {
@@ -16,12 +27,12 @@
       "2585"
     ],
     "notes": [
-      "Un chat avec votre Soutien IA est désormais disponible sur l’écran d’accueil : il est là pour vous écouter, faire le bilan de votre journée et vous apporter son soutien. Vous pouvez accéder à la conversation via la bannière sur l’accueil, disponible pour les abonnés.",
-      "La saisie vocale dans le journal ne nécessite plus d’abonnement. Elle reste toutefois réservée aux abonnés pour le tchèque, l’hébreu, l’indonésien, le japonais, le coréen, le néerlandais, le suédois et l’ukrainien.",
-      "Avant tout achat ou renouvellement d’abonnement, il est désormais nécessaire de vous connecter à votre compte : le paiement et l’abonnement sont liés à votre compte.",
-      "L’interface a été épurée : la « Feuille de route », l’affichage des croyances intermédiaires dans les entrées du journal et l’infobulle temporaire sur les techniques de relaxation ont été supprimés. Toutes vos entrées sont conservées.",
-      "L’onglet inférieur « Sérénité » s’appelle désormais « Équilibre ».",
-      "Correction d’un plantage sur l’écran des sons de relaxation sur iPhone et d’un écran blanc après avoir terminé le test DAS."
+      "Un chat avec le Soutien IA est apparu sur l’écran d’accueil : il t’écoutera, fera le bilan de ta journée et te soutiendra. L’accès se fait via une bannière sur l’accueil, visible pour les abonnés.",
+      "La saisie vocale dans le journal ne nécessite plus d’abonnement. Elle reste disponible pour les abonnés en tchèque, hébreu, indonésien, japonais, coréen, néerlandais, suédois et ukrainien.",
+      "Pour tout achat ou rétablissement d’abonnement, la connexion à ton compte est désormais obligatoire : le paiement et l’abonnement sont liés à ton compte.",
+      "L’interface est plus épurée : nous avons supprimé la « Carte de progression », les croyances intermédiaires dans les entrées du journal et l’infobulle temporaire sur les techniques de respiration. Toutes tes entrées sont bien conservées.",
+      "L’onglet « Sérénité » s’appelle désormais « Équilibre ».",
+      "Correction d’un plantage sur l’écran des sons de relaxation sur iPhone et d’un écran blanc après la sortie du test de l’« Échelle des croyances dysfonctionnelles » (DAS)."
     ]
   },
   {
@@ -30,9 +41,9 @@
       "2373"
     ],
     "notes": [
-      "La chaleur est arrivée ! Découvrez votre compteur de chaleur : gagnez de la chaleur en remplissant votre journal, en suivant votre humeur, en pratiquant la respiration ou d’autres activités utiles. Cette chaleur est cumulable et vous permet de débloquer de nouveaux looks pour l’oie.",
-      "Le design des fiches de tests psychologiques a été renouvelé.",
-      "Le chat de soutien mémorise désormais tout l’historique : faites défiler vers le haut pour charger les messages précédents. Nous avons également résolu le problème de disparition des images et des sons pour les utilisateurs en Ukraine."
+      "La chaleur est arrivée — un compteur de bienveillance : tes entrées de journal, ton humeur, ta respiration et d’autres actions positives te permettent de gagner de la chaleur. Elle ne s’épuise jamais et permet de débloquer de nouveaux looks pour l’oie.",
+      "Les cartes des tests psychologiques bénéficient d’un nouveau design.",
+      "Le chat d’assistance mémorise désormais tout l’historique : en faisant défiler vers le haut, les anciens messages se chargent. Correction d’un problème de disparition d’images et de sons pour les utilisateurs en Ukraine."
     ]
   },
   {
@@ -41,9 +52,9 @@
       "2243"
     ],
     "notes": [
-      "Le bouton d’achat dans le tutoriel du journal est de nouveau fonctionnel, et un échec de paiement en roubles n’impacte plus la période d’essai.",
-      "L’interface de l’application respecte à nouveau son thème visuel, et le calendrier du journal s’ouvre désormais dans sa vue hebdomadaire habituelle.",
-      "La restauration des achats s’effectue désormais automatiquement après la connexion au compte."
+      "Le bouton d’achat dans le tutoriel du journal fonctionne à nouveau, et un échec de paiement en roubles n’impacte plus la période d’essai.",
+      "Les pages de l’application respectent à nouveau le thème visuel, et le calendrier du journal s’ouvre dans la vue hebdomadaire habituelle.",
+      "Le rétablissement des achats se fait désormais automatiquement après la connexion à ton compte."
     ]
   },
   {
@@ -52,7 +63,7 @@
       "2194"
     ],
     "notes": [
-      "Correction du lancement sur iOS 17 et versions ultérieures : l’application se fermait brusquement lors de l’ouverture sur les versions 5.22.0 à 5.24.3."
+      "Correction du lancement sur iOS 17 et versions ultérieures : l’application plantait immédiatement à l’ouverture sur les versions 5.22.0 à 5.24.3."
     ]
   },
   {
@@ -61,9 +72,9 @@
       "2128"
     ],
     "notes": [
-      "Mise à jour des journaux : le calendrier hebdomadaire, les entrées et les paramètres sont désormais regroupés sur une seule page. Vous pouvez aussi supprimer une entrée d’un simple balayage.",
-      "Un nouveau bloc « Activités » est apparu sur l’écran « Sérénité ».",
-      "Correction d’un crash sur iOS lors de la sélection de texte, et ajustements des filigranes et des titres dans les sections de bien-être."
+      "Mise à jour des journaux : le calendrier hebdomadaire, les cartes d’entrées et les réglages sont désormais sur une seule page, et les entrées se suppriment par balayage.",
+      "Une section « Activités » est apparue sur l’écran « Sérénité ».",
+      "Correction d’un plantage sur iOS lors de la sélection de texte, et ajustement des filigranes et des titres dans les sections bien-être."
     ]
   },
   {
@@ -72,9 +83,9 @@
       "2043"
     ],
     "notes": [
-      "Mise à jour des statistiques du journal : nouvel écran « Votre progression » présentant la répartition de vos entrées entre les 4 journaux, votre journal favori, votre niveau d’anxiété et la dynamique de vos saisies sur la semaine.",
-      "Correction du paiement via SBP : si l’application bancaire ne s’ouvre pas après avoir cliqué sur « Payer », le paiement n’est plus perdu — vous pouvez revenir à la liste des banques et finaliser l’opération.",
-      "Le paiement en roubles nécessite désormais une connexion au compte."
+      "Mise à jour des statistiques du journal : un nouvel écran « Ton progrès » affiche la répartition de tes entrées dans les 4 journaux, ton journal préféré, ton niveau d’anxiété et la dynamique de tes entrées sur la semaine.",
+      "Correction du paiement par SBP : si la banque ne s’ouvre pas après avoir cliqué sur « Payer », le paiement n’est plus perdu — tu peux revenir à la liste des banques et finaliser l’opération.",
+      "Le paiement en roubles nécessite désormais une connexion à ton compte."
     ]
   },
   {
@@ -84,9 +95,9 @@
       "1942"
     ],
     "notes": [
-      "L’abonnement Premium s’active désormais en quelques clics, même sans inscription.",
-      "Les dialogues avec l’IA sont accessibles sans connexion si le Premium est déjà actif, et tout est synchronisé avec votre compte lors de la connexion.",
-      "Tous les tests psychologiques sont désormais gratuits."
+      "L’abonnement Premium se souscrit désormais en quelques clics — même sans inscription.",
+      "Les dialogues avec l’IA fonctionnent sans connexion si le Premium est déjà actif, et tout est synchronisé avec ton compte lors de la connexion.",
+      "Tous les tests psychologiques sont devenus gratuits."
     ]
   },
   {
@@ -95,8 +106,8 @@
       "1785"
     ],
     "notes": [
-      "Le mode clair adopte désormais la palette chaleureuse de notre nouveau design.",
-      "Les widgets d’accueil de la série des jours ont été entièrement repensés : une mise en page soignée et un décompte précis de votre série (streak).",
+      "Le thème clair adopte désormais la palette chaleureuse du nouveau design.",
+      "Les widgets de la série des jours ont été entièrement repensés : une mise en page soignée et un suivi précis de ta série (streak).",
       "Correction du journal : les modifications rapides et l’ajout de photos ne provoquent plus de plantages."
     ]
   },
@@ -106,8 +117,8 @@
       "1621"
     ],
     "notes": [
-      "Correction d’un crash lors de l’ouverture sur iOS 15–17.",
-      "Rétablissement de la connexion via Apple et des notifications push."
+      "Correction d’un plantage à l’ouverture sur iOS 15–17.",
+      "Retour de la connexion via Apple et des notifications push."
     ]
   },
   {
@@ -116,9 +127,9 @@
       "1611"
     ],
     "notes": [
-      "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Très bien » et « Idéal » — avec de nouvelles illustrations.",
-      "Mise à jour des écrans de connexion et d’onboarding : fond chaleureux, nouveau bouton de connexion via Apple et nouvelles icônes pour les sections.",
-      "Correction de la confirmation d’abonnement : le reçu d’achat n’est plus perdu en cas de réseau instable et l’abonnement s’active automatiquement."
+      "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Excellent » et « Idéal » — avec de nouvelles illustrations.",
+      "Mise à jour des écrans de connexion et d’onboarding : un fond chaleureux, un nouveau bouton de connexion via Apple et des icônes de section rafraîchies.",
+      "Correction de la confirmation d’abonnement : le reçu d’achat n’est plus perdu en cas de réseau instable et s’active automatiquement."
     ]
   },
   {
@@ -128,7 +139,7 @@
     ],
     "notes": [
       "L’échelle d’évaluation de la récupération a été divisée en trois niveaux — « Bien », « Excellent » et « Idéal » — avec de nouvelles illustrations.",
-      "Mise à jour des écrans de connexion et d’onboarding : fond chaleureux, nouveau bouton de connexion via Apple et nouvelles icônes pour les sections.",
+      "Mise à jour des écrans de connexion et d’onboarding : un fond chaleureux, un nouveau bouton de connexion via Apple et des icônes de section rafraîchies.",
       "Correction de la confirmation d’abonnement : le reçu d’achat n’est plus perdu en cas de réseau instable et s’active automatiquement."
     ]
   },
@@ -138,7 +149,7 @@
       "1482"
     ],
     "notes": [
-      "Correction des histoires pédagogiques : les diapositives sans vidéo affichent à nouveau une maquette de smartphone avec une capture d’écran, et rien n’est coupé sur les écrans de petite taille.",
+      "Correction des histoires pédagogiques : les diapositives sans vidéo affichent à nouveau la maquette du smartphone avec une capture d’écran, et rien n’est coupé sur les écrans de petite taille.",
       "L’écran de coping est désormais disponible dans toutes les langues de l’application."
     ]
   },
@@ -148,9 +159,9 @@
       "1449"
     ],
     "notes": [
-      "Le remboursement de l’abonnement s’effectue directement dans le chat d’assistance, sans avoir à envoyer d’e-mail ; l’annulation durant la période d’essai se fait en quelques étapes.",
-      "Mise à jour des pages de cours et de la liste complète des cours ; les en-têtes des écrans internes sont désormais uniformisés selon la nouvelle maquette.",
-      "Les écrans de « Raisonnement » disposent désormais d’un fond chaleureux ; le contenu se charge plus efficacement en cas de connexion faible."
+      "Le remboursement de l’abonnement se fait directement via le chat d’assistance, sans avoir à envoyer d’e-mail ; l’annulation pendant la période d’essai se fait en quelques étapes.",
+      "Mise à jour des pages de cours et de la liste complète des cours ; les en-têtes des écrans internes sont désormais uniformisés selon la maquette.",
+      "Les écrans de « Raisonnement » disposent désormais d’un fond chaleureux ; le contenu se charge plus efficacement en cas de réseau faible."
     ]
   },
   {
@@ -160,7 +171,7 @@
     ],
     "notes": [
       "L’ajout d’émotions, les fiches de coping et le code PIN sont désormais gratuits pour tous — l’abonnement n’est plus nécessaire pour ces fonctionnalités.",
-      "Refonte du design : nouveau chevron « retour » sur tous les écrans, nouveaux en-têtes pour les sections et l’écran des sons pour le sommeil, ainsi que de nouvelles couleurs pour les histoires et le lecteur.",
+      "Nous avons mis à jour le design : un nouveau chevron « retour » sur tous les écrans, de nouveaux en-têtes pour les sections et l’écran des sons pour le sommeil, ainsi que de nouvelles couleurs pour les histoires et le lecteur.",
       "Correction des flashs blancs lors des transitions en mode sombre ; l’annulation du renouvellement automatique ne coupe plus l’accès avant la fin de la période payée."
     ]
   },
@@ -328,7 +339,7 @@
       "593"
     ],
     "notes": [
-      "Remplir le journal des pensées automatiques ressemble désormais à une séance avec un psychologue. Grâce au « Dialogue bienveillant », racontez simplement avec vos propres mots ce qui s’est passé — l’assistant vous guidera avec douceur et remplira lui-même les étapes nécessaires du journal. Vous pourrez ainsi vous concentrer sur vos souvenirs, vos pensées et vos ressentis du moment, sans être distrait par la structure du journal."
+      "Remplir le journal des pensées automatiques ressemble désormais à une séance avec un psychologue. Avec le « Dialogue bienveillant », raconte simplement avec tes propres mots ce qui s’est passé — l’assistant te guidera avec douceur et remplira lui-même les étapes nécessaires du journal. Tu pourras te concentrer sur tes souvenirs, tes pensées et tes émotions du moment, sans te soucier de la structure du journal."
     ]
   },
   {
@@ -367,7 +378,7 @@
       "587"
     ],
     "notes": [
-      "Mise à jour majeure de l’assistant IA ! Désormais, l’analyse n’est que le début. Nous avons ajouté un véritable dialogue interactif : discutez de vos prises de conscience et réalisez des pratiques psychologiques sous la direction attentive de l’intelligence artificielle. Et ce n’est que la première étape vers un tout nouveau niveau de soutien !"
+      "Mise à jour majeure de l’assistant IA ! Désormais, l’analyse n’est que le début. Nous avons ajouté un véritable dialogue interactif : discute de tes prises de conscience et réalise des pratiques psychologiques sous la guidance attentive de l’intelligence artificielle. Et ce n’est que la première étape vers un tout nouveau niveau de soutien !"
     ]
   },
   {
@@ -398,12 +409,6 @@
     "version": "5.17.1",
     "builds": [
       "582"
-    ]
-  },
-  {
-    "version": "5.17.0",
-    "builds": [
-      "581"
     ]
   },
   {
@@ -446,15 +451,15 @@
     "version": "5.15.0",
     "builds": [
       "574"
-    ],
-    "notes": [
-      "Découvrez la nouvelle section des exercices : les techniques de respiration ! 🧘‍♂️ Elles vous aideront à évacuer le stress, à gérer la panique ou, au contraire, à mobiliser toute votre énergie ! ⚡️"
     ]
   },
   {
     "version": "5.14.10",
     "builds": [
       "573"
+    ],
+    "notes": [
+      "Découvre la nouvelle section des exercices : les techniques de respiration ! 🧘‍♂️ Elles t’aideront à évacuer le stress, à gérer la panique ou, au contraire, à mobiliser toute ton énergie ! ⚡️"
     ]
   },
   {
@@ -473,15 +478,15 @@
     "version": "5.14.7",
     "builds": [
       "570"
-    ],
-    "notes": [
-      "Bonne nouvelle : nous avons décidé de rendre l’application encore plus accessible ! Dès aujourd’hui, nous allons ouvrir davantage d’options premium pour une utilisation gratuite. Commençons par les sons de relaxation : le minuteur de fin est désormais gratuit pour toujours !"
     ]
   },
   {
     "version": "5.14.6",
     "builds": [
       "569"
+    ],
+    "notes": [
+      "Excellente nouvelle : nous avons décidé de rendre l’application encore plus accessible ! Dès aujourd’hui, nous allons ouvrir davantage d’options premium pour une utilisation gratuite. Commençons par les sons de relaxation : le minuteur d’arrêt est désormais gratuit pour toujours !"
     ]
   },
   {

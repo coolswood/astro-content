@@ -1,13 +1,24 @@
 [
   {
+    "version": "6.1.1",
+    "builds": [
+      "2713"
+    ],
+    "notes": [
+      "O Ganso também chegou aos widgets do ecrã principal: o teu mascote agora acompanha-te diretamente no teu ambiente de trabalho.",
+      "Os nomes das emoções tornaram-se mais precisos em todos os 18 idiomas e passámos a tratar-te por «tu» — para uma relação mais próxima e simples.",
+      "A página de compras foi ajustada: os cartões dos planos têm agora a mesma altura e os botões de preço seguem o design original."
+    ]
+  },
+  {
     "version": "6.1.0",
     "builds": [
       "2666"
     ],
     "notes": [
-      "O chat com o Ganso está agora aberto a todos: 10 mensagens grátis por dia, sem limite para subscritores. O Ganso avisa com antecedência quando o limite está a acabar, e a página de compra de mais mensagens ficou mais prática.",
-      "Já pode avaliar a conversa com um único toque: aparece um cartão «Bom / Mau» sob a resposta.",
-      "Os novos convidados são recebidos com uma apresentação breve: nome, sexo, idade e o que os preocupa — o Ganso terá isso em conta na conversa."
+      "O chat com o Ganso está agora aberto a todos: 10 mensagens gratuitas por dia; para subscritores, é ilimitado. O Ganso avisar-te-á quando o limite estiver quase a terminar e a página de gestão de limites ficou mais prática.",
+      "Agora podes avaliar a conversa com o Ganso com apenas um toque: apareceu um cartão «Bom / Mau» por baixo da resposta.",
+      "Os novos utilizadores são recebidos com uma breve apresentação: nome, género, idade e o que te preocupa — o Ganso terá tudo isto em conta durante a conversa."
     ]
   },
   {
@@ -16,12 +27,12 @@
       "2585"
     ],
     "notes": [
-      "O chat com o Assistente de IA chegou à tela principal: ele vai te ouvir, fazer um resumo do seu dia e oferecer apoio. Para conversar, basta clicar no banner da tela principal (disponível para assinantes).",
-      "O ditado por voz no diário não requer mais assinatura. Para os idiomas tcheco, hebraico, indonésio, japonês, coreano, holandês, sueco e ucraniano, o recurso continua disponível apenas para assinantes.",
-      "Agora, antes de comprar ou restaurar a assinatura, será necessário sempre fazer login na sua conta, pois o pagamento e a assinatura estão vinculados ao seu perfil.",
-      "As telas ficaram mais limpas: removemos o «Plano de desenvolvimento», as crenças intermédias nas anotações do diário e a dica temporária sobre técnicas de relaxamento. Todas as suas anotações foram preservadas.",
-      "A aba inferior «Calma» agora se chama «Equilíbrio».",
-      "Corrigimos o erro que causava o fechamento repentino na tela de sons de relaxamento no iPhone e a tela branca após concluir o teste DAS."
+      "O chat com o Assistente de IA chegou ao ecrã principal: ele vai ouvir-te, apresentar as conclusões do dia e dar-te apoio. Podes aceder à conversa através do banner no ecrã principal, visível para subscritores.",
+      "A introdução de texto por voz no diário já não requer subscrição. Nos idiomas checo, hebraico, indonésio, japonês, coreano, neerlandês, sueco e ucraniano, continua disponível apenas para subscritores.",
+      "Antes de comprar ou recuperar a subscrição, será sempre necessário iniciar sessão: o pagamento e a subscrição estão agora associados à tua conta.",
+      "Reduzimos o excesso de informação nos ecrãs: removemos o «Mapa de desenvolvimento», as crenças intermédias nas anotações do diário e a sugestão temporária sobre técnicas de relaxamento. Todas as anotações foram preservadas.",
+      "O separador inferior «Calma» passou a chamar-se «Equilíbrio».",
+      "Corrigimos o erro que causava o encerramento inesperado no ecrã de sons de relaxamento em iPhone e o ecrã branco após sair do teste DAS."
     ]
   },
   {
@@ -30,9 +41,9 @@
       "2373"
     ],
     "notes": [
-      "O calor chegou — um contador de autocuidado: ao fazer anotações no diário, registar o humor, praticar respiração e outras atividades úteis, você ganha calor. O calor não expira e permite desbloquear novos visuais para o Ganso.",
-      "Os cartões de testes psicológicos agora têm um novo design.",
-      "O chat de suporte agora guarda todo o histórico: ao rolar para cima, as mensagens anteriores são carregadas. Corrigido o problema de desaparecimento de imagens e sons para utilizadores da Ucrânia."
+      "Chegou o calor — um contador de autocuidado: ao fazeres anotações no diário, registares o humor, praticares respiração e outras ações úteis, ganhas calor. O calor não se perde e permite desbloquear novos visuais para o Ganso.",
+      "Os cartões dos testes psicológicos têm agora um novo design.",
+      "O chat de suporte agora recorda todo o histórico: ao deslizares para cima, as mensagens anteriores são carregadas. Corrigimos também o problema de desaparecimento de imagens e sons para utilizadores na Ucrânia."
     ]
   },
   {
@@ -41,9 +52,9 @@
       "2243"
     ],
     "notes": [
-      "O botão de compra no tutorial do diário voltou a funcionar e falhas no pagamento em rublos já não consomem o período de teste.",
-      "As páginas do aplicativo voltaram a seguir o tema visual e o calendário do diário abre no formato semanal habitual.",
-      "A restauração de compras agora ocorre automaticamente após o login na conta."
+      "O botão de compra no tutorial do diário voltou a funcionar e os pagamentos falhados em rublos já não consomem o período de teste.",
+      "As páginas da aplicação voltaram a seguir o tema visual e o calendário do diário abre agora na visualização semanal habitual.",
+      "A recuperação de compras continua a ser feita automaticamente após iniciares sessão na tua conta."
     ]
   },
   {
@@ -52,7 +63,7 @@
       "2194"
     ],
     "notes": [
-      "Corrigido o erro de inicialização no iOS 17 ou superior: nas versões 5.22.0 a 5.24.3, o aplicativo fechava imediatamente ao abrir."
+      "Corrigimos o arranque no iOS 17 e versões superiores: nas versões 5.22.0–5.24.3, a aplicação fechava-se imediatamente ao abrir."
     ]
   },
   {
@@ -61,9 +72,9 @@
       "2128"
     ],
     "notes": [
-      "Atualizámos os diários: o calendário semanal, os cartões de anotações e as definições agora estão na mesma página, e pode apagar as anotações deslizando o dedo.",
-      "Adicionámos o bloco \"Atividades\" ao ecrã \"Calma\".",
-      "Corrigimos o erro que causava o fecho inesperado no iOS ao selecionar texto e ajustámos as marcas de água e os títulos nas secções de bem-estar."
+      "Atualizámos os diários: o calendário semanal, os cartões de anotações e as definições estão agora na mesma página, e podes apagar anotações através de um gesto de deslize (swipe).",
+      "No ecrã «Equilíbrio», apareceu o bloco «Atividades».",
+      "Corrigimos o encerramento inesperado no iOS ao selecionar texto e ajustámos as marcas de água e os títulos nas secções de bem-estar."
     ]
   },
   {
@@ -72,8 +83,8 @@
       "2043"
     ],
     "notes": [
-      "Atualizámos as estatísticas dos diários: novo ecrã \"O seu progresso\" — distribuição das anotações pelos 4 diários, o seu diário favorito, nível de ansiedade e a dinâmica de anotações semanal.",
-      "Corrigimos o pagamento via SBP: se o banco não abrir ao clicar em \"Pagar\", o pagamento já não se perde — pode voltar à lista de bancos e concluir a operação.",
+      "Atualizámos as estatísticas dos diários: novo ecrã «O teu progresso» — distribuição das anotações pelos 4 diários, o teu diário favorito, o nível de ansiedade e a dinâmica de anotações durante a semana.",
+      "Corrigimos o pagamento via SBP: se o banco não abrir ao clicar em «Pagar», o pagamento já não se perde — podes voltar à lista de bancos e concluir a operação.",
       "O pagamento em rublos agora requer o início de sessão na conta."
     ]
   },
@@ -84,9 +95,9 @@
       "1942"
     ],
     "notes": [
-      "O Premium agora pode ser assinado com apenas alguns toques — mesmo sem registo",
-      "Os diálogos com a assistente de IA funcionam sem início de sessão se o Premium já estiver ativo; ao iniciar sessão, tudo é transferido para a sua conta",
-      "Todos os testes psicológicos passaram a ser gratuitos"
+      "O Premium agora pode ser subscrito com apenas dois toques — mesmo sem registo.",
+      "Os diálogos com a IA funcionam sem início de sessão se o Premium já estiver ativo; ao iniciar sessão, tudo é transferido para a conta.",
+      "Todos os testes psicológicos passaram a ser gratuitos."
     ]
   },
   {
@@ -95,9 +106,9 @@
       "1785"
     ],
     "notes": [
-      "O tema claro agora faz parte da paleta de cores quentes do novo design",
-      "Os widgets de série de dias foram totalmente redesenhados: layout mais cuidado e contagem de dias consecutivos (streak) mais precisa",
-      "Corrigimos o diário: edições rápidas e a adição de fotos já não causam falhas no sistema"
+      "O tema claro agora faz parte da paleta de cores quentes do novo design.",
+      "Os widgets de série de dias na página inicial foram totalmente redesenhados: layout cuidado e contagem de dias consecutivos (streak) fiel.",
+      "Corrigimos o diário: edições rápidas e a adição de fotos já não causam falhas."
     ]
   },
   {
@@ -106,8 +117,8 @@
       "1621"
     ],
     "notes": [
-      "Corrigimos o erro que causava o fecho inesperado ao abrir no iOS 15–17",
-      "Reintroduzimos o início de sessão com Apple e as notificações push"
+      "Corrigimos o encerramento inesperado ao abrir no iOS 15–17.",
+      "Restaurámos o início de sessão através da Apple e as notificações push."
     ]
   },
   {
@@ -116,9 +127,9 @@
       "1611"
     ],
     "notes": [
-      "A escala de avaliação da recuperação foi dividida em três níveis — \"Bom\", \"Excelente\" e \"Ideal\" — e adicionámos novas ilustrações para cada um.",
+      "A escala de avaliação da recuperação foi dividida em três níveis — «Bom», «Excelente» e «Ideal» — e adicionámos novas ilustrações para cada um.",
       "Atualizámos os ecrãs de início de sessão e de onboarding: fundo quente, novo botão de início de sessão com a Apple e novos ícones para as secções.",
-      "Corrigimos a confirmação da subscrição: o comprovativo de compra já não se perde em redes instáveis e é ativado automaticamente."
+      "Corrigimos a confirmação da subscrição: o comprovativo de compra já não se perde com redes instáveis e é ativado automaticamente."
     ]
   },
   {
@@ -127,9 +138,9 @@
       "1590"
     ],
     "notes": [
-      "Dividimos a escala de avaliação da recuperação em três níveis — \"Bom\", \"Excelente\" e \"Ideal\" — e adicionámos novas ilustrações para cada um.",
-      "Atualizámos os ecrãs de início de sessão e de onboarding: fundo acolhedor, novo botão de início de sessão com Apple e novos ícones para as secções.",
-      "Corrigimos a confirmação da subscrição: o comprovativo de compra já não se perde em redes instáveis e a subscrição é ativada automaticamente."
+      "A escala de avaliação da recuperação foi dividida em três níveis — «Bom», «Excelente» e «Ideal» — e adicionámos novas ilustrações para cada um.",
+      "Atualizámos os ecrãs de início de sessão e de onboarding: fundo quente, novo botão de início de sessão com a Apple e novos ícones para as secções.",
+      "Corrigimos a confirmação da subscrição: o comprovativo de compra já não se perde com redes instáveis e é ativado automaticamente."
     ]
   },
   {
@@ -138,8 +149,8 @@
       "1482"
     ],
     "notes": [
-      "Corrigimos as histórias educativas: os diapositivos sem vídeo voltam a mostrar o modelo do smartphone com o screenshot, e o conteúdo já não é cortado em ecrãs pequenos.",
-      "O ecrã de enfrentamento agora está disponível em todos os idiomas da aplicação."
+      "Corrigimos as histórias de aprendizagem: os diapositivos sem vídeo voltam a mostrar o modelo de smartphone com uma captura de ecrã, e nada é cortado em ecrãs pequenos.",
+      "O ecrã de cartões de enfrentamento está agora disponível em todos os idiomas da aplicação."
     ]
   },
   {
@@ -148,9 +159,9 @@
       "1449"
     ],
     "notes": [
-      "O reembolso da subscrição é processado diretamente no chat de suporte — sem necessidade de enviar um e-mail; durante o período de teste, o cancelamento é feito em apenas alguns passos.",
-      "Atualizámos as páginas dos cursos e a lista completa de cursos; os cabeçalhos dos ecrãs internos foram padronizados de acordo com o novo design.",
-      "Os ecrãs de \"Raciocínio\" agora têm um fundo de tons quentes; o carregamento de conteúdo está mais estável em redes lentas."
+      "O reembolso da subscrição pode ser solicitado diretamente no chat de suporte — sem necessidade de enviar e-mail; no período de teste, o cancelamento faz-se em poucos passos.",
+      "Atualizámos as páginas dos cursos e a lista de todos os cursos; os cabeçalhos dos ecrãs internos foram uniformizados de acordo com o design.",
+      "Os ecrãs de «Raciocínio» têm agora um fundo quente; o conteúdo carrega de forma mais fiável em redes lentas."
     ]
   },
   {
@@ -159,9 +170,9 @@
       "1305"
     ],
     "notes": [
-      "A adição de emoções, os cartões de recomendação e o código PIN agora são gratuitos para todos — já não é necessária uma subscrição para estas funções.",
-      "Atualizámos o design: novo ícone de \"voltar\" em todos os ecrãs, novos cabeçalhos para as secções e para o ecrã de sons para dormir, e novas cores para as histórias e para o leitor.",
-      "Corrigimos os flashes brancos durante a transição para o tema escuro; o cancelamento da renovação automática já não interrompe o acesso antes do fim do período pago."
+      "A adição de emoções, cartões de enfrentamento e o código PIN é agora gratuita para todos — já não é necessária uma subscrição para os utilizares.",
+      "Atualizámos o design: novo chevron de «voltar» em todos os ecrãs, novos cabeçalhos para as secções e para o ecrã de sons para dormir, e novas cores para as histórias e para o leitor.",
+      "Corrigimos os flashes brancos durante as transições no tema escuro; o cancelamento da renovação automática já não retira o acesso até ao final do período pago."
     ]
   },
   {
@@ -328,7 +339,7 @@
       "593"
     ],
     "notes": [
-      "Agora, o preenchimento do diário de pensamentos automáticos assemelha-se a uma sessão com um psicólogo. No \"Diálogo Acolhedor\", basta contar com as suas próprias palavras o que aconteceu — a assistente irá guiá-lo suavemente e preencherá os passos necessários do diário por si. Poderá concentrar-se nas suas memórias, pensamentos e emoções daquele momento, sem se preocupar com a estrutura do diário."
+      "Agora, preencher o diário de pensamentos automáticos assemelha-se a uma sessão com um psicólogo. No «Diálogo Atencioso», basta contares com as tuas próprias palavras tudo o que aconteceu — o assistente irá guiar-te suavemente e preencherá os passos necessários do diário por ti. Assim, podes concentrar-te nas tuas memórias, pensamentos e sentimentos daquele momento, sem te distraíres com a estrutura do diário."
     ]
   },
   {
@@ -367,7 +378,7 @@
       "587"
     ],
     "notes": [
-      "Grande atualização da assistente de IA! Agora, a Análise é apenas o começo. Adicionámos um diálogo interativo completo: discuta os insights obtidos e realize práticas psicológicas sob a orientação atenciosa da inteligência artificial. E este é apenas o primeiro passo para um nível de apoio totalmente novo!"
+      "Grande atualização do assistente de IA! Agora, a análise é apenas o começo. Adicionámos um diálogo interativo completo: discute os insights obtidos e realiza práticas psicológicas sob a orientação cuidadosa da inteligência artificial. E este é apenas o primeiro passo para um nível de apoio totalmente novo!"
     ]
   },
   {
@@ -380,6 +391,12 @@
     "version": "5.17.4",
     "builds": [
       "585"
+    ]
+  },
+  {
+    "version": "5.17.3",
+    "builds": [
+      "584"
     ]
   },
   {
@@ -440,15 +457,15 @@
     "version": "5.15.0",
     "builds": [
       "574"
+    ],
+    "notes": [
+      "Conhece a nova secção de exercícios — Práticas de respiração! 🧘‍♂️ Ajudam-te a aliviar o stress, lidar com o pânico ou, pelo contrário, a mobilizar toda a tua energia! ⚡️"
     ]
   },
   {
     "version": "5.14.10",
     "builds": [
       "573"
-    ],
-    "notes": [
-      "Conheça a nova secção de exercícios — Práticas de Respiração! 🧘‍♂️ Elas ajudam a aliviar o stress, lidar com o pânico ou, pelo contrário, mobilizar toda a sua energia! ⚡️"
     ]
   },
   {
@@ -467,15 +484,15 @@
     "version": "5.14.7",
     "builds": [
       "570"
+    ],
+    "notes": [
+      "Boas notícias: decidimos tornar a aplicação ainda mais acessível! A partir de hoje, vamos disponibilizar mais opções premium para utilização gratuita. Começamos com os sons de relaxamento: o temporizador de paragem passou a ser gratuito para sempre!"
     ]
   },
   {
     "version": "5.14.6",
     "builds": [
       "569"
-    ],
-    "notes": [
-      "Boas notícias: decidimos tornar a aplicação ainda mais acessível! A partir de hoje, vamos disponibilizar mais opções premium para uso gratuito. Começamos com os sons de relaxamento: o temporizador de paragem agora é gratuito para sempre!"
     ]
   },
   {
