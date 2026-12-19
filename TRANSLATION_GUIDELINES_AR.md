@@ -9,7 +9,7 @@
 ### 📝 General Style
 
 - **Approach:** Friendly, respectful, warm
-- **Address:** Formal respectful form (أنتم/حضراتكم) in general context, possibly informal (أنت/انت) in therapy context
+- **Address:** second person singular, masculine as the gender-neutral MSA default (أنت، تشعر، اكتب) everywhere — owner decision 2026-12-18 (the Russian source switched to «ты»). No plural of respect (أنتم/حضراتكم). Where a masculine adjective about the user stands out, rephrase gender-neutrally (masdar, verb, impersonal construction).
 - **Goal:** Build trust and help users in their mental health journey
 - **Tone:** Supportive, motivating, non-judgmental
 - **Avoid:** Overly formal, cold, or overly familiar tone

@@ -10,9 +10,9 @@
     "context": "Поле дневника в UI (arb diary_field_thought «Pikiran otomatis») и 26 файлов / 78 вхождений корпуса; notifications_diary_body «Anda belum memproses pikiran otomatis hari ini»."
   },
   {
-    "ru": "Дневник автоматических мыслей",
-    "lang": "jurnal pikiran otomatis",
-    "context": "Заголовок инструмента в UI (arb diary_title «Jurnal pikiran otomatis») и 9 файлов / 12 вхождений корпуса (story/diary.json ×4, sitemap, texts/premium...)."
+    "ru": "Дневник автоматических мыслей / Разбор мыслей",
+    "lang": "jurnal pikiran otomatis / jurnal pikiran",
+    "context": "Одна практика (СМЭР, дневник мыслей по Беку) — одно имя на весь язык, решение 2026-12-18: первое — полное название (заголовок экрана diary_title, экспорт, настройки), второе — короткое (кнопка diariesAddButtonSmer «Разбор мыслей», статистика statsAnchorCategoryThoughtAnalysis, упоминания в тексте). Аббревиатуру СМЭР пользователю не показывать. Не вводить третьи варианты («анализ мыслей», «метод КПТ», «ABC»). Было на кнопке «Analisis CBT», в статистике «Analisis pikiran»."
   },
   {
     "ru": "Когнитивные искажения / Когнитивная ошибка",
@@ -22,7 +22,7 @@
   {
     "ru": "Глубинное убеждение / Глубинные убеждения",
     "lang": "keyakinan inti",
-    "context": "Корпус — 8 файлов / 37 вхождений (depths ×14, start ×7, useful ×6, depression_story ×4...). Arb gpt_deep_title «Keyakinan mendalam» (×3 с daybook_dream_subtitle) — дрейф UI: в корпусе «keyakinan mendalam» 0; в статьях сайта — keyakinan inti."
+    "context": "Корпус — 8 файлов / 37 вхождений (depths ×14, start ×7, useful ×6, depression_story ×4...). Arb gpt_deep_title «Keyakinan mendalam» (×3 с daybook_dream_subtitle) — был дрейф UI, приведено к keyakinan inti 2026-12-18 (gpt_deep_title, daybook_dream_subtitle, notification_every_day_3_head)."
   },
   {
     "ru": "Промежуточное убеждение / Промежуточные убеждения",
@@ -72,7 +72,7 @@
   {
     "ru": "Запись (в дневнике)",
     "lang": "catatan",
-    "context": "FIX: прежде «entri». Канон arb ×24: daybook_inner «Catatan», records «Catatan», add_record «Tambahkan catatan», subtab_diary_new «Catatan baru», mood_start_daybook_title «Catatan pagi». Корпус — 18 файлов / 45 (story/diary ×5...). Дрейф: entri ×10 / 3 файла (sitemap ×6 «frekuensi entri», «Ekspor entri jurnal», «dalam satu entri»; homeBot, omnipotence) — унифицировать перегоном: «в одной записи» → dalam satu catatan."
+    "context": "FIX: прежде «entri». Канон arb ×24: daybook_inner «Catatan», records «Catatan», add_record «Tambahkan catatan», subtab_diary_new «Catatan baru», mood_start_daybook_title «Catatan pagi». Корпус — 18 файлов / 45 (story/diary ×5...). Дрейф: entri ×10 / 3 файла (sitemap ×6 «frekuensi entri», «Ekspor entri jurnal», «dalam satu entri»; homeBot, omnipotence) — унифицировать перегоном: «в одной записи» → dalam satu catatan. «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = завершить запись дневника. Решение 2026-12-18."
   },
   {
     "ru": "Ежедневник",
@@ -207,7 +207,7 @@
   {
     "ru": "«Можно было бы» (контрфактическое мышление)",
     "lang": "“seandainya”",
-    "context": "Первая фраза distortions.json «Distorsi “seandainya” muncul ketika...» + 5 файлов / 8 (trap_unemployment ×3...). Arb errors_maybe_title «Andaikan saja» — заголовок UI; в текстах — seandainya (в диалогах — сослагательное «andai»/«seandainya...»)."
+    "context": "Первая фраза distortions.json «Distorsi “seandainya” muncul ketika...» + 5 файлов / 8 (trap_unemployment ×3...). Arb errors_maybe_title “Seandainya saja” (было «Andaikan saja» — звучало как «допустим», гипотеза о будущем; исправлено 2026-12-18) — заголовок UI; в текстах — seandainya (в диалогах — сослагательное «andai»/«seandainya...»)."
   },
   {
     "ru": "Туннельное мышление",
@@ -322,7 +322,7 @@
   {
     "ru": "Гусь",
     "lang": "Angsa",
-    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод"
+    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод Имя маскота переводится словом «гусь» языка, НЕ транслитерируется (не Gus/Guus/Гус/グース/구스/غوس/גוס) — ошибка statsAnchorNounGooseDialog во многих языках, решение 2026-12-18."
   },
   {
     "ru": "Терапия Самосострадания (CFT)",

@@ -9,7 +9,7 @@
 ### 📝 Estilo general
 
 - **Enfoque:** Amistoso, respetuoso, cálido
-- **Forma de dirigirse:** Formal `usted` para contexto general, posible `tú` en contexto terapéutico
+- **Forma de dirigirse:** `tú` en todo el contenido dirigido al usuario (decisión del propietario 2026-12-18: el original ruso pasó a «ты»); `usted` es herencia anterior y se convierte a `tú` al editar. Sin voseo ni vosotros.
 - **Objetivo:** Generar confianza y ayudar a los usuarios en su camino mental
 - **Tono:** De apoyo, motivador, sin juicios
 - **Evitar:** Tono demasiado formal, frío o excesivamente familiar

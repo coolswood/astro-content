@@ -55,9 +55,9 @@
     "context": "FIX 2026-09-22: в старом словаре стояло míra přesvědčení — 0 вхождений в корпусе. Единственный якорь — UI (coping_believe_title «Míra víry ve škodlivé přesvědčení»). В текстах пишем míra víry v (destruktivní) přesvědčení."
   },
   {
-    "ru": "Дневник автоматических мыслей",
-    "lang": "deník automatických myšlenek",
-    "context": "Заголовок инструмента в UI (diary_title «Deník automatických myšlenek») и 5 вхождений корпуса. Не сливать с общим разделом «Дневник» — также deník."
+    "ru": "Дневник автоматических мыслей / Разбор мыслей",
+    "lang": "deník automatických myšlenek / deník myšlenek",
+    "context": "Одна практика (СМЭР, дневник мыслей по Беку) — одно имя на весь язык, решение 2026-12-18: первое — полное название (заголовок экрана diary_title, экспорт, настройки), второе — короткое (кнопка diariesAddButtonSmer «Разбор мыслей», статистика statsAnchorCategoryThoughtAnalysis, упоминания в тексте). Аббревиатуру СМЭР пользователю не показывать. Не вводить третьи варианты («анализ мыслей», «метод КПТ», «ABC»). Было на кнопке «KBT deník», в статистике «Analýza myšlenek»."
   },
   {
     "ru": "Дневник",
@@ -67,7 +67,7 @@
   {
     "ru": "Запись (в дневнике)",
     "lang": "zápis / záznam",
-    "context": "Оба живут: sitemap — «Export zápisů z deníku», «formát zápisu „vděčnost“»; UI — daybook_inner «Zápis», subtab_diary_new «Nový záznam», notifications_diary_title «Zapište si do deníku novou událost». В корпусе zápis — 9 файлов / 22, záznam — 8 / 19; единообразие внутри одного текста важнее выбора одного слова."
+    "context": "Оба живут: sitemap — «Export zápisů z deníku», «formát zápisu „vděčnost“»; UI — daybook_inner «Zápis», subtab_diary_new «Nový záznam», notifications_diary_title «Zapište si do deníku novou událost». В корпусе zápis — 9 файлов / 22, záznam — 8 / 19; единообразие внутри одного текста важнее выбора одного слова. «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = завершить запись дневника. Решение 2026-12-18."
   },
   {
     "ru": "Ежедневник",
@@ -251,8 +251,8 @@
   },
   {
     "ru": "«Можно было бы»",
-    "lang": "„Co by bylo, kdyby“ / „co kdyby“",
-    "context": "Название в списке UI (errors_maybe_title) — „Co by bylo, kdyby“; в связном тексте distortions.json (MAYBE) — «Zkreslení „co kdyby“». Оба якоря валидны; кавычки чешские „“."
+    "lang": "„Kdybych tehdy…“ / myšlení „kdyby tak“",
+    "context": "Название искажения errors_maybe_title — „Kdybych tehdy…“ (FIX 2026-12-18: было „Co by bylo, kdyby“ / „co kdyby“ — по-чешски это гипотеза «а что было бы, если», читается как тревога о будущем/“what if”). Смысл — сожаление о ПРОШЛОМ, мысленная переигровка («если бы я тогда…», англ. “if only” thinking). В связном тексте: myšlení „kdyby tak“, „kdybych tehdy…“. Старые статьи сайта (distortions.json, MAYBE: «Zkreslení „co kdyby“») привести при следующем проходе. Кавычки чешские „“."
   },
   {
     "ru": "Туннельное мышление",
@@ -277,7 +277,7 @@
   {
     "ru": "Гусь",
     "lang": "Hus",
-    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод"
+    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод Имя маскота переводится словом «гусь» языка, НЕ транслитерируется (не Gus/Guus/Гус/グース/구스/غوس/גוס) — ошибка statsAnchorNounGooseDialog во многих языках, решение 2026-12-18."
   },
   {
     "ru": "Терапия Самосострадания (CFT)",

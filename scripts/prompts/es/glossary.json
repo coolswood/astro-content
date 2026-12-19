@@ -10,9 +10,9 @@
     "context": "Поле дневника в UI (diary_field_thought) и 23 файла корпуса (мн.ч. pensamientos automáticos — 54 вхождения, ед.ч. — 21)."
   },
   {
-    "ru": "Дневник автоматических мыслей",
-    "lang": "diario de pensamientos automáticos",
-    "context": "Заголовок инструмента в UI (diary_title «Diario de pensamientos automáticos») и 8 файлов корпуса / 11 вхождений (story/diary — 4, texts/premium, texts/psychologist, releases, три depression-истории)."
+    "ru": "Дневник автоматических мыслей / Разбор мыслей",
+    "lang": "diario de pensamientos automáticos / diario de pensamientos",
+    "context": "Одна практика (СМЭР, дневник мыслей по Беку) — одно имя на весь язык, решение 2026-12-18: первое — полное название (заголовок экрана diary_title, экспорт, настройки), второе — короткое (кнопка diariesAddButtonSmer «Разбор мыслей», статистика statsAnchorCategoryThoughtAnalysis, упоминания в тексте). Аббревиатуру СМЭР пользователю не показывать. Не вводить третьи варианты («анализ мыслей», «метод КПТ», «ABC»). Было на кнопке «Análisis ABC» (модель ABC Эллиса — другое понятие)."
   },
   {
     "ru": "Когнитивные искажения / Когнитивная ошибка",
@@ -32,7 +32,7 @@
   {
     "ru": "Деструктивное убеждение / Деструктивные убеждения",
     "lang": "creencias destructivas",
-    "context": "FIX 2026-09-24: в старом словаре стояло creencia dañina — в корпусе всего 2 файла / 3 вхождения (stories.json, story/distortions/perfectionism). Доминирует creencias destructivas — 4 файла / 7 (story/coping «sustituir creencias destructivas», texts/daybook). UI использует creencia disfuncional (destructive, coping_banner_title, coping_believe_title, coping_finish_text, stepper_record_coping_continue) и pensamientos disfuncionales (stepper_record_continue) — допустимо в интерфейсных строках; единый термин для текстов сайта — creencias destructivas."
+    "context": "FIX 2026-09-24: в старом словаре стояло creencia dañina — в корпусе всего 2 файла / 3 вхождения (stories.json, story/distortions/perfectionism). Доминирует creencias destructivas — 4 файла / 7 (story/coping «sustituir creencias destructivas», texts/daybook). Решение 2026-12-18: UI приложения тоже на creencia(s) destructiva(s) / pensamientos destructivos (coping_*, believe_final_title, stepper_record_*). creencias disfuncionales — только в названии теста на дисфункциональные убеждения (DAS)."
   },
   {
     "ru": "Конструктивное убеждение",
@@ -57,7 +57,7 @@
   {
     "ru": "Уровень веры / Убеждённость",
     "lang": "nivel de creencia",
-    "context": "FIX 2026-09-24: в старом словаре стояло grado de creencia — так написан только старый sitemap (2 вхождения: «valorar el grado de creencia», «Evaluación del grado de creencia»); nivel — 0 в корпусе. Якорь — UI (coping_believe_title «Nivel de creencia en la creencia disfuncional»). Единый термин — nivel de creencia en la creencia (disfuncional); sitemap при перегоне выровнять."
+    "context": "FIX 2026-09-24: в старом словаре стояло grado de creencia — так написан только старый sitemap (2 вхождения: «valorar el grado de creencia», «Evaluación del grado de creencia»); nivel — 0 в корпусе. Якорь — UI (coping_believe_title «Nivel de creencia en la creencia destructiva»). Единый термин — nivel de creencia en la creencia (destructiva); sitemap при перегоне выровнять."
   },
   {
     "ru": "Дневник",
@@ -67,17 +67,17 @@
   {
     "ru": "Запись (в дневнике)",
     "lang": "entrada / registro",
-    "context": "Оба живут: entrada — якорь дневника (UI daybook_inner «Entrada», subtab_diary_new «Nueva entrada», notifications_diary_title «Haga una nueva entrada en el diario»; корпус entradas — 8 файлов / 21, «entradas del diario» — 3); registro — более общее (gptCbt «analizar tus registros», UI coping_info_text_1 «Revise sus registros»; корпус 12 файлов / 19). Для «записи дневника» дефолт — entrada; единообразие внутри одного текста важнее выбора одного слова."
+    "context": "Оба живут: entrada — якорь дневника (UI daybook_inner «Entrada», subtab_diary_new «Nueva entrada», notifications_diary_title «Haga una nueva entrada en el diario»; корпус entradas — 8 файлов / 21, «entradas del diario» — 3); registro — более общее (gptCbt «analizar tus registros», UI coping_info_text_1 «Revise sus registros»; корпус 12 файлов / 19). Для «записи дневника» дефолт — entrada; единообразие внутри одного текста важнее выбора одного слова. «Запись» в дневнике — это запись-текст (entry), НЕ аудио/видеозапись: «Закончить запись» в чате СМЭР (smerAiChatFinishRecord) = завершить запись дневника. Решение 2026-12-18."
   },
   {
     "ru": "Ежедневник",
     "lang": "agenda diaria",
-    "context": "Испанский корпус различает diario (дневник) и agenda (ежедневник): sitemap — «Agenda diaria», «IA en la agenda diaria», «Imágenes en la agenda diaria» (3 заголовка). Расхождение с UI: daybook_title «Diario inteligente» (см. следующую запись). В текстах сайта — agenda diaria."
+    "context": "Испанский корпус различает diario (дневник) и agenda (ежедневник): sitemap — «Agenda diaria», «IA en la agenda diaria», «Imágenes en la agenda diaria» (3 заголовка). UI приложения: diariesAddButtonStandard, statsAnchorCategoryDiaryEntry, diariesEmptyHeroLabel — «Agenda diaria»; daybook_title — «Agenda inteligente» (2026-12-18). В текстах сайта — agenda diaria."
   },
   {
     "ru": "Умный ежедневник",
     "lang": "agenda inteligente",
-    "context": "Sitemap («Añadir el formato de entrada «gratitud» en la agenda inteligente»). UI daybook_title — «Diario inteligente»: раскол задокументирован, интерфейсные строки — по arb, тексты сайта — agenda inteligente. При перегоне в пределах одного текста не смешивать diario/agenda."
+    "context": "Sitemap («Añadir el formato de entrada «gratitud» en la agenda inteligente»). Решение 2026-12-18: UI daybook_title тоже «Agenda inteligente» (было «Diario inteligente» — путалось с дневником мыслей); раскол сайта и приложения закрыт. «Ежедневник» = agenda diaria, «дневник» = diario."
   },
   {
     "ru": "Индекс личностной гармонии",
@@ -282,7 +282,7 @@
   {
     "ru": "Гусь",
     "lang": "ganso",
-    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод"
+    "context": "персонаж-компаньон приложения, герой экрана «Обитель Тепла» (наряды «Гусь-художник», «Просто Гусь»); о птице — обычный перевод Имя маскота переводится словом «гусь» языка, НЕ транслитерируется (не Gus/Guus/Гус/グース/구스/غوس/גוס) — ошибка statsAnchorNounGooseDialog во многих языках, решение 2026-12-18."
   },
   {
     "ru": "Терапия Самосострадания (CFT)",
