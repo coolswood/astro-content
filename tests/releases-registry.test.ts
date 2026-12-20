@@ -56,12 +56,19 @@ describe('releases registry (src/i18n/<lang>/releases.json)', () => {
       // ru is the reference itself: compared with itself, the check passes
       // even with a release missing — so it is not run for ru.
       if (lang !== 'ru') {
-        test('тот же набор версий, builds и порядок, что в ru', () => {
+        // ...and the same versions must carry notes — or «what's new» is shown
+        // for the wrong release (5 locales: notes of 5.15.0 and 5.14.7 sat on
+        // the neighbouring versions).
+        test('тот же набор версий, builds и заметок, что в ru', () => {
           const ru = JSON.parse(
             readFileSync(join(i18nDir, 'ru', 'releases.json'), 'utf8'),
           ) as Array<Record<string, unknown>>;
           const shape = (list: Array<Record<string, unknown>>) =>
-            list.map((entry) => [entry['version'], entry['builds']]);
+            list.map((entry) => [
+              entry['version'],
+              entry['builds'],
+              Array.isArray(entry['notes']) ? entry['notes'].length : 0,
+            ]);
           expect(shape(entries)).toEqual(shape(ru));
         });
       }
