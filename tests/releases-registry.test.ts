@@ -63,7 +63,13 @@ describe('releases registry (src/i18n/<lang>/releases.json)', () => {
         // string, and the registry has no note ids shared across locales, so
         // notes cannot be matched to ru by content. Swapping the notes of two
         // versions with an equal count is not detected.
-        test('тот же набор версий, builds и число заметок, что в ru', () => {
+        // The order is compared on purpose — the lists are not sorted before
+        // comparing. The translation pipeline and the structure checks pair a
+        // locale with ru by array index (flattenLeaves numbers array items as
+        // /<i>), so a locale file reordered against ru would pair the notes
+        // of different releases. The server sorts the registry itself; the
+        // order is needed by this repo's tooling, not at runtime.
+        test('тот же набор версий, builds, число заметок и порядок, что в ru', () => {
           const ru = JSON.parse(
             readFileSync(join(i18nDir, 'ru', 'releases.json'), 'utf8'),
           ) as Array<Record<string, unknown>>;
