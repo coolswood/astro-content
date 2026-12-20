@@ -1,71 +1,71 @@
 {
   "daybookRecommends": {
     "texts": [
-      "Vårt team har utvecklat en unik algoritm för analys av dagboksanteckningar, som avsevärt hjälper användare att analysera sina tankar. Vår modell är tränad på öppna data och utbildningsmaterial inom kognitiv beteendeterapi (KBT).",
+      "Vårt team har utvecklat en unik algoritm för analys av dagboksanteckningar, som hjälper dig att förstå dina tankar och känslor bättre. Vår modell är tränad på öppna data och material inom kognitiv beteendeterapi (KBT).",
       "Här är några rekommendationer för att förbättra kvaliteten på analysen av dina anteckningar:",
       "Beskriv inte bara händelser, utan fördjupa dig även i dina känslor och tankar. Kom ihåg att kvaliteten på analysen är direkt beroende av kvaliteten på din anteckning.",
-      "Försök att beskriva en specifik situation eller tanke. Om flera händelser har inträffat under dagen, skapa hellre en andra anteckning och analysera den separat.",
-      "Även om algoritmen är inriktad på att hitta irrationella och destruktiva tankemönster i dina anteckningar, kan du också nämna positiva aspekter."
+      "Försök att fokusera på en specifik situation eller tanke. Om flera händelser har inträffat under dagen, skapa hellre en separat anteckning för var och en av dem.",
+      "Algoritmen hjälper dig att hitta irrationella och destruktiva mönster, men tveka inte att också notera positiva stunder – det är viktigt för balans och utveckling."
     ]
   },
   "daybookStart": {
     "texts": [
-      "Vårt team har utvecklat en unik algoritm för analys av dagboksanteckningar, som avsevärt hjälper användare att analysera sina tankar. Vår modell är tränad på öppna data och utbildningsmaterial inom kognitiv beteendeterapi.",
-      "Du kan beskriva en situation som oroar dig eller dela med dig av dina upplevelser i fri form. Vår algoritm kommer att analysera din text och ge dig resultat som hjälper dig att bättre förstå dig själv och dina tankar.",
-      "Bekanta dig med en demonstrationsversion av analysen genom att klicka på knappen nedan.",
+      "Vårt team har utvecklat en unik algoritm för analys av dagboksanteckningar, som hjälper dig att förstå dina tankar och reaktioner bättre. Vår modell är tränad på öppna data och material inom kognitiv beteendeterapi.",
+      "Du kan beskriva en situation som oroar dig eller bara dela med dig av dina tankar i fri form. Algoritmen bearbetar din text och ger dig insikter som hjälper dig att bättre förstå dig själv och vad som händer inom dig.",
+      "Du kan se ett exempel på analysen genom att klicka på knappen nedan.",
       "Text för analys:",
-      "<i>Jag har en känsla av att människor omkring mig ser mig som en misslyckad person. Till exempel gjorde jag ett misstag på jobbet idag. Min chef bad mig att rätta till det. Men hans ton var sådan att jag inte kunde undgå att känna: han anser verkligen att jag är en misslyckad person.</i>"
+      "<i>Jag har en känsla av att människor omkring mig ser mig som en misslyckad person. Idag gjorde jag ett misstag på jobbet och chefen bad mig att rätta till det. Hans ton kändes kall och dömande, som om han verkligen anser att jag är en misslyckad person.</i>"
     ]
   },
   "gptCbt": {
     "texts": [
       "Vårt team har utvecklat en unik algoritm för analys av anteckningar. AI kommer att studera din situation, hjälpa dig att se den från ett annat perspektiv och ge användbara rekommendationer inom ramen för KBT.",
       "Beskriv inte bara händelser, utan fördjupa dig även i dina känslor och tankar. Kom ihåg att kvaliteten på analysen är direkt beroende av kvaliteten på din anteckning.",
-      "Försök att beskriva en specifik situation eller tanke. Om flera händelser har inträffat under dagen, skapa hellre en andra anteckning och analysera den separat."
+      "Försök att beskriva en specifik situation eller tanke. Om flera händelser har inträffat under dagen, skapa hellre separata anteckningar för dem och analysera var och en för sig."
     ]
   },
   "gptCbtDream": {
     "texts": [
-      "Ibland kan klassiska KBT-verktyg vara otillräckliga, och i dessa stunder kan det vara bra att vända sig till bästa praxis från andra inriktningar.",
-      "En djupgående psykoanalys av drömmar kommer att låta dig upptäcka mellannivå- och djupa övertygelser som är svåråtkomliga för medvetandet.",
-      "Vår AI-modell kommer att genomföra en klassisk psykoanalys av din dröm, vilket ger dig möjlighet att bättre förstå ditt undermedvetna, vilket underlättar arbetet även med kognitiv psykologiska tekniker."
+      "Ibland kan standardverktygen inom KBT vara otillräckliga, och i dessa stunder kan det vara bra att använda idéer från andra psykologiska inriktningar.",
+      "Drömanalys kan hjälpa dig att försiktigt närma dig djupa upplevelser och övertygelser som inte alltid är så lätta att bli medveten om i vardagen.",
+      "Vår AI-modell analyserar din dröm utifrån klassiska tolkningsprinciper och föreslår hypoteser som kan hjälpa dig att bättre förstå dina inre processer och stötta ditt arbete med tekniker från kognitiv psykologi."
     ]
   },
   "mockGpt": {
-    "consolation": "Ibland tenderar vi att tillskriva andras ord och handlingar större betydelse än de faktiskt har. Misstag på jobbet är vanliga och de definierar inte ditt värde som specialist eller människa. Kom ihåg dina prestationer och styrkor som gör dig unik.",
+    "consolation": "Ibland tillskriver vi andras ord och reaktioner större betydelse än de förtjänar. Misstag på jobbet händer alla och säger inget om ditt värde, varken som specialist eller som människa. Du har prestationer, styrkor och erfarenheter som visar din professionella och personliga kompetens.",
     "solutions": [
-      "Försök att separera konstruktiv kritik från personliga bedömningar. Din chef påpekade förmodligen bara ett fel, vilket är en normal del av arbetsprocessen.",
-      "Tänk på tidigare framgångar och prestationer på jobbet. Detta hjälper dig att inse att ett misstag inte gör dig till en misslyckad person.",
-      "Arbeta med att stärka din självkänsla. Ju högre självkänsla du har, desto mindre benägen kommer du vara att uppfatta andras ord som kritik mot din person."
+      "Försök att skilja mellan en konstruktiv kommentar om arbetet och bedömning av din person. Kanske lade chefen bara märke till själva uppgiften, och det är en naturlig del av arbetsprocessen.",
+      "Tänk på dina tidigare framgångar och på stunder då du löste uppgifter bra. Det hjälper dig att se situationen i ett vidare perspektiv och inte dra slutsatser utifrån en enda händelse.",
+      "Arbeta med att stärka din självkänsla. Ju tryggare du känner dig, desto lättare är det att ta emot anmärkningar om arbetet utan känslan av personlig kritik."
     ],
-    "distortion": "Vald på grund av generalisering av en enstaka incident (misstag på jobbet) till en allmän bedömning av personligheten («alla anser mig vara en misslyckad person»)",
+    "distortion": "Vald på grund av att en enstaka händelse (misstag på jobbet) generaliserats till allmän självkänsla och självuppfattning (”alla anser att jag är en misslyckad person”)",
     "negativeThought": "Jag känner att alla omkring mig anser att jag är en misslyckad person",
-    "adaptiveResponse": "Ett misstag på jobbet definierar mig inte som specialist eller människa. Det är viktigt att lära sig av misstagen och komma ihåg sina framgångar och kvaliteter."
+    "adaptiveResponse": "Ett misstag definierar mig inte, varken som professionell eller som människa. Jag kan lära mig av sådana situationer och lita på mina färdigheter och tidigare framgångar."
   },
   "mockGptDream": {
-    "common": "Drömmen symboliserar en inre resa genom rädslor och dolda begär. Slottets atmosfär, det stormiga havet och förstörelsen kan spegla en känsla av instabilitet och djupa känslomässiga upplevelser. Psykoanalysen tolkar sådana drömmar som uttryck för inre konflikter och en strävan efter självkännedom.",
+    "common": "Drömmen kan spegla en inre resa genom rädslor, starka känslor och dolda begär. Slottets atmosfär, det stormiga havet och förstörelsen kan symbolisera en känsla av instabilitet och djupa känslomässiga processer. Ett sådant tema hänger ofta samman med psykets försök att förstå inre konflikter och en rörelse mot självutforskning.",
     "symbols": [
-      "🏰 Slott: Symbol för trygghet, makt och isolering. Kan indikera ditt inre tillstånd och gränser.",
-      "🌊 Stormigt hav: Symbol för starka känslor, undermedvetna rädslor och förändringar.",
-      "🔮 Massiv spegel: Symbol för självkännedom, reflektion av det inre «jaget» och dess uppfattning."
+      "🏰 Slott: Symbol för trygghet, autonomi och gränser. Kan spegla ditt behov av skydd och ett inre utrymme.",
+      "🌊 Stormigt hav: Bild av starka känslor, inre oro och förändringar.",
+      "🔮 Massiv spegel: Symbol för självkännedom, kontakt med det äkta ”jaget” och inre spegling."
     ],
     "transfer": [
-      "🧑‍💼 Din spegelbild med förändringar kan återspegla din strävan efter att förstå och acceptera ditt sanna väsen.",
-      "🏰 Slottet kan representera ditt skydd och isolering från omvärlden, och dess förstörelse – rädslan för att förlora detta skydd.",
-      "🌊 Havet som blir alltmer stormigt kan symbolisera dina växande känslomässiga upplevelser och rädsla för okontrollerbara krafter."
+      "🧑‍💼 En föränderlig spegelbild av dig själv kan tyda på ett sökande efter en äkta identitet och en strävan att bättre förstå dina inre kvaliteter.",
+      "🏰 Slottet kan symbolisera skydd och personliga gränser, och dess förstörelse – rädslan att förlora dem eller viktiga förändringar som skapar spänning.",
+      "🌊 Havet som blir alltmer stormigt kan spegla växande känslor och upplevelser, liksom rädslan att ställas inför det som är svårt att kontrollera."
     ],
-    "desires": "En dold önskan att finna förståelse och kontroll över dina djupa känslor och rädslor, en strävan efter inre upplysning och självkännedom.",
-    "fears": "Rädsla för förändringar och instabilitet, för förlust av kontroll och förstörelse av den välbekanta världen.",
+    "desires": "En önskan att bättre förstå sina djupa känslor, finna inre klarhet och stabilitet.",
+    "fears": "Rädsla för förändringar och osäkerhet, oro över att förlora kontroll och stabilitet.",
     "middle": "Jag strävar efter stabilitet och trygghet i mitt liv.",
-    "deep": "Jag tror att inre krafter och känslor kan vara destruktiva, och jag måste vara beredd på alla förändringar och utmaningar.",
-    "conclusion": "Drömmen återspeglar inre konflikter och rädslor relaterade till förändringar och självkännedom. Din psyke försöker integrera nya insikter och hantera djupa känslomässiga upplevelser."
+    "deep": "Ibland är jag rädd att starka känslor ska komma ur kontroll, därför vill jag vara redo för förändringar och stärka mitt inre stöd.",
+    "conclusion": "Den här drömmen kan spegla inre processer kopplade till sökandet efter stabilitet, självförståelse och anpassning till förändringar. Psyket försöker bearbeta upplevelserna och integrera nya inre insikter."
   },
   "daybookShare": {
     "h2": "Dela dina tankar med andra",
     "texts": [
-      "Dela dina idéer och få feedback från andra användare!",
-      "Inspirera andra med din historia, föreslå ett intressant ämne att reflektera över eller dela det som bekymrar dig. Din idé kan ge stöd i ett svårt ögonblick eller helt enkelt lyfta någons humör.",
-      "Allt detta är helt anonymt, och du kan alltid dölja dina anteckningar om du vill."
+      "Utby idéer och få varm stöttning från andra användare!",
+      "Berätta din historia, föreslå ett ämne att fundera över eller dela det som just nu rör ditt hjärta och dina tankar. Din erfarenhet kan stödja någon i en svår stund eller helt enkelt ge en känsla av samhörighet.",
+      "Alla anteckningar är anonyma. Om du vill kan du alltid dölja dem eller radera dem."
     ]
   }
 }

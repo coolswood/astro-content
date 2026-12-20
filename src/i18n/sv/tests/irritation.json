@@ -1,28 +1,28 @@
 {
   "steps": [
-    "Du har tagit hem en ny mikrovågsugn, men upptäckte att du blivit såld en trasig apparat",
+    "Du har tagit hem en ny mikrovågsugn och upptäcker att den inte fungerar",
     "Rörmokaren gav dig en högre räkning än du förväntade dig",
     "Du fick en tillsägelse medan andras handlingar förblev obemärkta",
-    "Din bil har fastnat i snö eller lera",
+    "Din bil har fastnat, och du kommer inte iväg",
     "Du tilltalar någon, men de svarar inte",
-    "Någon gör anspråk på mer än vad du tycker att de förtjänar",
-    "Du försöker försiktigt bära ditt kaffe, men någon knuffar dig",
+    "Någon gör anspråk på mer än vad de förtjänar",
+    "Medan du bär ditt kaffe knuffar någon till dig",
     "Du hängde upp kläder i garderoben, men någon tappade dem och försöker klumpigt plocka upp dem",
-    "Du förföljs av råd från en försäljare från det ögonblick du går in i butiken",
-    "Du har kommit överens om att göra något tillsammans med en person som i sista stund lämnar dig ensam",
+    "Redan när du går in i butiken börjar en försäljare enträget erbjuda dig hjälp",
+    "Du har kommit överens om att göra något tillsammans med en person som ställer in i sista stunden, och du hamnar ensam",
     "Du blir retad, hånad",
     "Din bil stannar vid ett trafikljus, och föraren i bilen bakom dig skriker och svär",
-    "Du gör en klumpig sväng på en parkeringsplats och när du tittar ut ur bilen hör du: «Var lärde du dig att köra?»",
+    "Du gör en klumpig sväng på parkeringsplatsen och hör: «Var lärde du dig att köra?»",
     "Någon gjorde ett misstag och skyllde det på dig",
     "Du försöker koncentrera dig medan personen som sitter bredvid ständigt skakar på benen",
     "Du lånade ut något viktigt till någon, men de lämnade inte tillbaka det",
-    "Allt har gått fel hela dagen, och någon säger att du inte gjorde det ni hade kommit överens om i förväg",
-    "Du försöker diskutera något viktigt med en vän, men de blir ständigt distraherade och skämtar",
-    "Du hamnade i en diskussion med en mycket inkompetent person",
+    "Allt har gått fel sedan tidig morgon, och du får höra att överenskommelsen ändå inte har uppfyllts",
+    "Du försöker diskutera något viktigt med en vän, men hen blir ständigt distraherad och skämtar",
+    "Du tvingas diskutera med en person som inte kan så mycket om ämnet",
     "Någon lägger sig ständigt i en diskussion som inte angår dem",
-    "Du har väldigt bråttom, men personen framför dig går långsamt och låter dig inte gå förbi",
+    "Personen framför dig går långsamt, och du kommer inte förbi",
     "Du klev på ett klibbigt tuggummi",
-    "Du blir ständigt diskuterad av de gamla tanterna vid entrén",
+    "Du blir ständigt diskuterad av de gamla damerna vid entrén",
     "När du har bråttom någonstans river du dina byxor på ett vasst föremål",
     "Bankomaten slukade ditt kort"
   ],
@@ -57,7 +57,7 @@
     },
     "8": {
       "text": "Psykologer kallar detta fenomen \"reaktivt motstånd\". Ju mer press vi utsätts för, desto starkare strävar vi efter att göra motstånd, även om förslaget kan vara till nytta.",
-      "fact": "Enligt en studie genomförd i USA lämnar ungefär 68% av kunderna butiken på grund av försäljarens påträngande beteende."
+      "fact": "Enligt en studie genomförd i USA lämnar ungefär 68% av kunderna butiken på grund av försäljarnas påträngande beteende."
     },
     "9": {
       "text": "I vissa kulturer, till exempel i Latinamerika, anses att avboka planer i sista minuten vara en mindre allvarlig överträdelse än i Nordeuropa eller Nordamerika, vilket återspeglar skillnader i uppfattningen om tid och åtaganden.",
@@ -65,7 +65,7 @@
     },
     "10": {
       "text": "Psykologer noterar att retningar kan uppfattas av hjärnan som en form av socialt hot, vilket aktiverar samma områden som vid fysisk fara.",
-      "fact": "Experter på konflikthantering rekommenderar användning av tekniken med \"avväpnande fraser\" - lugna svar som minskar spänningen och berövar retstickan den önskade reaktionen."
+      "fact": "Experter på konflikthantering rekommenderar användning av tekniken med \"avväpnande fraser\" - lugna svar som minskar spänningen och berövar den som retar den önskade reaktionen."
     },
     "11": {
       "text": "Psykologer kallar detta beteende \"road rage\". Forskning visar att cirka 80% av förarna upplever stark ilska bakom ratten minst en gång om året.",
@@ -132,30 +132,30 @@
   },
   "result": {
     "normal": {
-      "text": "Din irritationsnivå är extremt låg. Du tar livetssituationer med ro och förlorar inte självbehärskningen.",
+      "text": "Din irritationsnivå ligger inom det normala. Du brukar behålla lugnet och kan reagera balanserat på livssituationer.",
       "title": "Normalt tillstånd"
     },
     "light": {
-      "text": "Ibland upplever du lätt irritation, men det hindrar dig inte från att leva ett normalt liv. Du är lugnare än de flesta människor.",
+      "text": "Ibland upplever du lätt irritation, men det stör inte din vanliga livsrytm. I stort klarar du av att behålla lugnet och hantera stressiga situationer konstruktivt.",
       "title": "Lätt irritabilitet"
     },
     "severe": {
-      "text": "Ibland kan du tappa självbehärskningen, många saker irriterar dig. Din irritationsnivå är ungefär densamma som hos de flesta människor som bor i en storstad.",
+      "text": "Ibland kan du uppleva förhöjd irritabilitet, och vissa situationer kan väcka känslomässigt obehag. Det är dock ett ganska vanligt tillstånd, särskilt vid hög belastning eller en intensiv livsrytm. Små övningar i avslappning och återhämtning kan hjälpa dig att bibehålla känslomässig balans.",
       "title": "Måttlig irritabilitet"
     },
     "hard": {
-      "text": "Du befinner dig regelbundet i ett tillstånd av irritation. Alla småsaker kan göra dig upprörd. Du bör uppmärksamma ditt psykiska tillstånd.",
+      "text": "Du kan ofta känna irritation, och småsaker kan påverka ditt humör. Det kan vara ett tecken på ansamblad spänning eller trötthet. Det är värt att uppmärksamma ditt känsloläge och tänka på strategier för självomsorg och återhämtning.",
       "title": "Stark irritabilitet"
     },
     "extreme": {
-      "text": "Irritabilitet följer dig under hela dagen. Det leder förmodligen till nervös utmattning, matsmältningsproblem och huvudvärk. Du löper risk att utveckla ångeststörningar. Du bör uppsöka en psykoterapeut.",
+      "text": "Irritationen kan följa dig under stor delen av dagen och märkbart påverka ditt välbefinnande. Ett sådant tillstånd kan leda till känslomässig utmattning. Stöd från en specialist eller övningar i stresshantering kan hjälpa dig att må bättre och återfå känslan av kontroll och lugn.",
       "title": "Extrem irritabilitet"
     }
   },
   "description": {
     "text": [
-      "Har du någonsin funderat över hur ofta och lätt du blir irriterad? Hur påverkar det ditt liv, relationer och välbefinnande? Novaco Anger Scale-testet, anpassat med fokus på irritation, erbjuder en unik möjlighet att djupt fördjupa dig i förståelsen av ditt emotionella tillstånd.",
-      "Detta test, utvecklat på 1970-talet av Raymond Novaco, är nu ett verktyg som hjälper till att bedöma inte bara intensiteten i din irritation, utan också hur den manifesterar sig i ditt dagliga liv. Du kommer att lära dig vilka situationer som orsakar irritation hos dig, hur du reagerar på dem, och vilka fysiologiska och kognitiva reaktioner som åtföljer dessa känslor."
+      "Hur ofta stöter du på irritation, och hur påverkar det ditt liv? Detta test bygger på Novaco Anger Scale och är anpassat för att bedöma irritabilitet som en mildare form av emotionell spänning.",
+      "Verktyget hjälper dig att förstå hur ofta du upplever irritation, vad som utlöser den och hur du reagerar på sådana situationer. Det kan bli ett viktigt steg mot att bättre förstå dina känslor och stärka din emotionella motståndskraft."
     ]
   }
 }
