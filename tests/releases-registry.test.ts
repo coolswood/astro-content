@@ -59,7 +59,11 @@ describe('releases registry (src/i18n/<lang>/releases.json)', () => {
         // ...and the same versions must carry notes — or «what's new» is shown
         // for the wrong release (5 locales: notes of 5.15.0 and 5.14.7 sat on
         // the neighbouring versions).
-        test('тот же набор версий, builds и заметок, что в ru', () => {
+        // Notes are compared by count only: a note is a plain translated
+        // string, and the registry has no note ids shared across locales, so
+        // notes cannot be matched to ru by content. Swapping the notes of two
+        // versions with an equal count is not detected.
+        test('тот же набор версий, builds и число заметок, что в ru', () => {
           const ru = JSON.parse(
             readFileSync(join(i18nDir, 'ru', 'releases.json'), 'utf8'),
           ) as Array<Record<string, unknown>>;
