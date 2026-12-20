@@ -1,10 +1,10 @@
 {
   "info": {
-    "event": "Iniziamo identificando il trigger che ha scatenato le emozioni o i pensieri spiacevoli. Un trigger può essere un evento significativo, un piccolo dettaglio o persino un singolo pensiero che affiora.",
+    "event": "Iniziamo identificando ciò che ha scatenato le emozioni o i pensieri spiacevoli. L’elemento scatenante può essere un evento significativo, un piccolo episodio o persino un singolo pensiero che affiora.",
     "thought": "Il pensiero automatico nasce in risposta a un evento e scatena un’ondata di emozioni. Queste possono intensificarsi e generare nuovi pensieri negativi, creando un circolo vizioso. Per evitare che questo circolo prenda il sopravvento, prova a notare il pensiero automatico il prima possibile e annotalo.",
-    "body": "Ricorda il momento in cui si è verificato il trigger e presta attenzione alle sensazioni corporee. Quali reazioni spiacevoli hai avvertito esattamente?",
+    "body": "Ricorda il momento in cui si è verificato l’elemento scatenante e presta attenzione alle sensazioni corporee. Quali reazioni spiacevoli hai avvertito esattamente?",
     "behavior": "Come reagisci di solito dopo l’insorgere di queste emozioni? Cosa fai in questi momenti — o, al contrario, cosa non fai?",
-    "response": "Quando noti un pensiero automatico, è importante esaminarlo attentamente. Spesso questi pensieri contengono distorsioni cognitive ed errori logici. Il tuo obiettivo è trovare una risposta razionale, più realistica, e sviluppare un atteggiamento di supporto.",
+    "response": "Quando noti un pensiero automatico, è importante esaminarlo attentamente. Spesso questi pensieri contengono distorsioni cognitive ed errori logici. Il tuo obiettivo è trovare una risposta razionale, più realistica, e sviluppare un atteggiamento di sostegno.",
     "conclusion": "Descrivi le conclusioni tratte: il tuo stato emotivo è cambiato? Come vedi ora la situazione e cosa vorresti provare a fare la prossima volta in circostanze simili?",
     "comparison": "Annota gli argomenti che supportano il pensiero automatico e quelli che lo contraddicono. Questo ti aiuterà a valutarlo oggettivamente e a vedere la situazione da una prospettiva più ampia."
   },
@@ -18,11 +18,11 @@
   },
   "analysis": {
     "description": [
-      "Trasforma l’attività di tenere il diario da un semplice compito a un processo creativo e stimolante. Invece di limitarti a elencare gli eventi, prova a raccontare la tua giornata come se fosse una piccola storia.",
-      "L’intelligenza artificiale ti supporterà: analizzerà il racconto e ti proporrà il modo migliore per compilare il diario, selezionando le categorie e i campi più adatti.",
+      "Trasforma il diario da compito di routine in un processo creativo e stimolante. Invece di limitarti a elencare gli eventi, prova a raccontare la tua giornata come se fosse una piccola storia.",
+      "L’intelligenza artificiale ti sosterrà: analizzerà il racconto e ti proporrà il modo migliore per compilare il diario, selezionando le categorie e i campi più adatti.",
       "Potrai sempre modificare o integrare quanto suggerito dall’IA, affinché la voce rimanga il più personale e accurata possibile.",
       "Il tuo testo verrà salvato nel diario, quindi non andrà perduto dopo l’analisi e sarà sempre a tua disposizione.",
-      "L’IA rende il lavoro sui pensieri non solo utile, ma anche ispiratore, trasformando la compilazione del diario in uno spazio di espressione personale e cura di sé."
+      "L’IA rende il lavoro sui pensieri non solo utile, ma anche ispirante, trasformando la compilazione del diario in uno spazio di espressione personale e cura di sé."
     ],
     "hint": [
       "Descrivi l’evento, le tue emozioni e i tuoi pensieri. Nel tuo racconto prova a menzionare:",
@@ -35,26 +35,26 @@
   },
   "automaticAnalysis": [
     {
-      "title": "Registrazione delle emozioni invece dei pensieri",
+      "title": "Annotare le emozioni invece dei pensieri",
       "description": "Le emozioni, di per sé, non possono essere smentite o cambiate attraverso una risposta adattiva. Le annotiamo separatamente; qui è invece fondamentale registrare proprio il pensiero che ha scatenato l’emozione.",
       "wrong": "Provo ansia",
       "right": "Penso di non farcela"
     },
     {
       "title": "Formulazione troppo generica",
-      "description": "A volte il pensiero viene annotato in modo molto vago, rendendo difficile capire cosa scateni esattamente l’emozione. È meglio essere più specifici.",
+      "description": "A volte il pensiero viene annotato in modo molto vago, rendendo difficile capire che cosa scatena esattamente l’emozione. È meglio essere più specifici.",
       "wrong": "Va tutto male",
       "right": "Penso che i miei colleghi mi considerino incompetente"
     },
     {
-      "title": "Registrazione di un fatto invece di un’interpretazione",
+      "title": "Annotare un fatto invece di un’interpretazione",
       "description": "In questo passaggio è importante riportare la tua interpretazione di quanto accaduto, non il fatto in sé. L’evento è già stato registrato in precedenza.",
       "wrong": "Sono arrivata in ritardo al lavoro",
       "right": "Ora il capo potrebbe pensare che io sia irresponsabile"
     },
     {
       "title": "Formulazione complessa e confusa",
-      "description": "È meglio scrivere i pensieri con parole semplici e chiare. In questo modo sarà più facile formulare una risposta adattiva e di supporto.",
+      "description": "È meglio scrivere i pensieri con parole semplici e chiare. In questo modo sarà più facile formulare una risposta adattiva e di sostegno.",
       "wrong": "Ho una tendenza a ritenere che la mia opinione non abbia valore",
       "right": "La mia opinione non conta per nessuno"
     },
