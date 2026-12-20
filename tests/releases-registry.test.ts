@@ -49,6 +49,18 @@ describe('releases registry (src/i18n/<lang>/releases.json)', () => {
         );
         expect(dupes).toEqual([]);
       });
+
+      // The registry is language-independent: every locale must map the same
+      // builds to the same versions as ru, or «what's new» is not found for
+      // the missing builds (10 entries were lost in 7 locales before 2026-12-20).
+      test('тот же набор версий, builds и порядок, что в ru', () => {
+        const ru = JSON.parse(
+          readFileSync(join(i18nDir, 'ru', 'releases.json'), 'utf8'),
+        ) as Array<Record<string, unknown>>;
+        const shape = (list: Array<Record<string, unknown>>) =>
+          list.map((entry) => [entry['version'], entry['builds']]);
+        expect(shape(entries)).toEqual(shape(ru));
+      });
     });
   }
 });
