@@ -47,10 +47,18 @@ describe('releases registry (src/i18n/<lang>/releases.json)', () => {
       // notes, so a string next to a ru entry without notes would pass
       // unnoticed — and the server skips a wrong-typed `notes` silently, so
       // the release would show no «what's new» in that language.
-      test('у каждой записи notes — массив, если поле присутствует', () => {
+      // Every element must be a string: the server drops a non-string one
+      // silently (`if s, ok := n.(string)`), so the note is lost without an
+      // error, while the parity test counts it as a note — `[null]` next to a
+      // ru entry with one note passes both checks.
+      test('у каждой записи notes — массив строк, если поле присутствует', () => {
         for (const entry of entries) {
           if ('notes' in entry) {
-            expect(Array.isArray(entry['notes'])).toBe(true);
+            const notes = entry['notes'];
+            expect(Array.isArray(notes)).toBe(true);
+            for (const note of notes as unknown[]) {
+              expect(typeof note).toBe('string');
+            }
           }
         }
       });
