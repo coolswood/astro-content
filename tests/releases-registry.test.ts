@@ -42,6 +42,19 @@ describe('releases registry (src/i18n/<lang>/releases.json)', () => {
         }
       });
 
+      // `notes` is optional (most entries have no key), but when present it
+      // must be an array: the parity test below counts any non-array as 0
+      // notes, so a string next to a ru entry without notes would pass
+      // unnoticed — and the server skips a wrong-typed `notes` silently, so
+      // the release would show no «what's new» in that language.
+      test('у каждой записи notes — массив, если поле присутствует', () => {
+        for (const entry of entries) {
+          if ('notes' in entry) {
+            expect(Array.isArray(entry['notes'])).toBe(true);
+          }
+        }
+      });
+
       test('версии уникальны — дубль роняет парсер сервера', () => {
         const versions = entries.map((entry) => String(entry['version']));
         const dupes = versions.filter(
