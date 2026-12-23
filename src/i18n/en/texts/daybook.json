@@ -2,10 +2,10 @@
   "daybookRecommends": {
     "texts": [
       "Our team has created a unique algorithm to analyze your journal entries, helping you understand your thoughts and emotions more deeply. The model is trained on open data and cognitive behavioral therapy (CBT) materials.",
-      "Here are a few tips to help you get the most out of your analysis:",
-      "Describe not only the events but also your emotions and thoughts about what happened. Remember: the more detailed your entry, the more helpful the analysis will be.",
+      "Below you’ll find a few tips to help improve the quality of the analysis of your entries:",
+      "Describe not only the events but also your emotions and thoughts about what happened. Remember: the more accurate and detailed your entry, the more helpful the analysis will be.",
       "Try to focus on one specific situation or thought. If several significant events happen during the day, it’s easier to create separate entries for each of them.",
-      "The algorithm helps identify unhelpful beliefs, but don’t hesitate to also note positive moments — this is important for balance and growth."
+      "The algorithm helps identify irrational and unhelpful beliefs, but don’t hesitate to also note positive moments — this is important for balance and growth."
     ]
   },
   "daybookStart": {
@@ -20,7 +20,7 @@
   "gptCbt": {
     "texts": [
       "Our team has developed a unique algorithm for analyzing entries. The AI will examine your situation, help you see it from a different perspective, and provide helpful CBT-based recommendations.",
-      "Describe not only the events but also go into detail about your emotions and thoughts. Remember that the quality of the analysis depends on the detail in your entry.",
+      "Describe not only the events but also go into detail about your emotions and thoughts. Remember that the quality of the analysis directly depends on the quality of your entry.",
       "Try to describe one specific situation or thought. If several events occur during the day, it’s better to create separate entries for them and analyze each one individually."
     ]
   },
@@ -36,9 +36,9 @@
     "solutions": [
       "Try to distinguish constructive feedback about your work from a judgment of your personality. It’s possible your boss was simply focusing on the task, which is a natural part of the work process.",
       "Recall your past successes and moments when you handled tasks well. This will help you see the situation more broadly and avoid drawing conclusions based on a single episode.",
-      "Work on building your self-esteem. The more confident you feel, the easier it will be to take feedback without feeling like it is a personal criticism."
+      "Work on building your self-esteem. The more confident you feel, the easier it will be to take feedback on your work without feeling like it is a personal criticism."
     ],
-    "distortion": "Selected due to overgeneralization: applying a single instance (a mistake at work) to your overall self-perception (“everyone thinks I’m a failure”).",
+    "distortion": "Selected due to overgeneralization: applying a single instance (a mistake at work) to your overall self-esteem and self-perception (“everyone thinks I’m a failure”).",
     "negativeThought": "I feel like everyone around me thinks I’m a failure.",
     "adaptiveResponse": "One mistake does not define me as a professional or as a person. I can learn from these situations by relying on my skills and past successes."
   },
