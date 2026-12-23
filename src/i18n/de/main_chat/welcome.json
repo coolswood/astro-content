@@ -2,48 +2,48 @@
   "welcome": {
     "greeting": "Hallo! 👋",
     "greetingNamed": "Hallo, **{name}**! 👋",
-    "intro": "Hier können Sie Ihre Gedanken und Gefühle ordnen, Unterstützung finden, sich selbst besser verstehen – und Schritt für Schritt verändern, was Ihnen im Weg steht.",
+    "intro": "Hier kannst du deine Gedanken und Gefühle ordnen, Unterstützung finden, dich selbst besser verstehen – und Schritt für Schritt verändern, was dir im Weg steht.",
     "lead": "Ich bin viel mehr als ein gewöhnlicher KI-Chat:",
     "tiles": {
       "memory": {
         "title": "Langzeitgedächtnis",
-        "text": "Ich erinnere mich an den Kontext unserer Gespräche – Sie müssen nicht jedes Mal alles von vorne erzählen."
+        "text": "Ich erinnere mich an den Kontext unserer Gespräche – du musst nicht jedes Mal alles von vorne erzählen."
       },
       "personal": {
         "title": "Persönlicher Ansatz",
-        "text": "Ich begleite Sie nicht nur, sondern führe Sie durch einen persönlichen Plan und verstehe Sie mit jedem Gespräch besser."
+        "text": "Ich begleite dich nicht nur, sondern führe dich durch einen persönlichen Plan und verstehe dich mit jedem Gespräch besser."
       },
       "summary": {
-        "title": "Tagesrückblicke",
-        "text": "Am Abend ziehe ich Bilanz: wo Ihre Stärke sichtbar wurde, was sich verändert hat und woran es sich lohnt zu arbeiten."
+        "title": "Erkenntnisse aus jedem Tag",
+        "text": "Am Abend ziehe ich Bilanz: wo deine Stärke sichtbar wurde, was sich verändert hat und woran es sich lohnt zu arbeiten."
       },
       "model": {
         "title": "Einzigartiges Modell",
-        "text": "In meinem Kern steckt ein einzigartiges Modell, das eigens dafür trainiert wurde, psychologische Gespräche zu führen, Emotionen feinfühlig zu verstehen und Ihnen zu helfen, sich selbst besser zu verstehen."
+        "text": "In meinem Kern steckt ein einzigartiges Modell, das eigens dafür trainiert wurde, psychologische Gespräche zu führen, Emotionen feinfühlig zu verstehen und dir zu helfen, dich selbst besser zu verstehen."
       }
     },
-    "outro": "Sie müssen nicht die richtigen Wörter finden oder auf einen besonderen Anlass warten. Beginnen Sie einfach mit dem, was Sie gerade jetzt fühlen.",
-    "question": "Erzählen Sie – wie geht es Ihnen heute?"
+    "outro": "Du musst nicht die richtigen Worte finden oder auf einen besonderen Anlass warten. Beginne einfach mit dem, was du gerade jetzt fühlst.",
+    "question": "Erzähl – wie geht es dir heute?"
   },
   "quickReplies": {
     "fallback": {
       "vent": "Muss mich einfach mal aussprechen",
       "insight": "Möchte mich selbst besser verstehen",
-      "techniques": "Schlagen Sie eine Technik vor, mit der ich zur Ruhe komme",
-      "explore": "Erzählen Sie mir, wie Sie helfen"
+      "techniques": "Schlag eine Technik vor, mit der ich zur Ruhe komme",
+      "explore": "Erzähl mir, wie du hilfst"
     },
     "goals": {
       "vent": {
         "anxiety": "Gerade jetzt habe ich große Angst und möchte erzählen, was mich bedrückt",
         "panic": "Manchmal kommen Panikattacken – ich muss darüber sprechen",
-        "burnout": "Ganz ohne Kraft, und es fällt schwer, das alles für sich zu behalten",
-        "partner": "Schwierigkeiten in der Beziehung – das möchte ich mit Ihnen besprechen",
-        "depression": "Nichts macht mir Freude; bitte hören Sie mir einfach zu",
-        "family": "Bei mir zu Hause ist ständig Anspannung; sprechen Sie mit mir darüber",
-        "sleep": "Schlafe schlecht und habe niemanden zum Reden – ich erzähle es Ihnen",
-        "loneliness": "Mir ist einsam; seien Sie einfach da und hören Sie zu",
+        "burnout": "Bin ganz kraftlos, und es fällt schwer, das alles für mich zu behalten",
+        "partner": "Schwierigkeiten in der Beziehung – das möchte ich mit dir besprechen",
+        "depression": "Nichts macht mir Freude; bitte hör mir einfach zu",
+        "family": "Bei mir zu Hause ist es ständig angespannt; sprich mit mir darüber",
+        "sleep": "Schlafe schlecht und habe niemanden zum Reden – ich erzähle es dir",
+        "loneliness": "Mir ist einsam; sei einfach da und hör zu",
         "selfesteem": "Kritisiere mich ständig; ich möchte das laut aussprechen",
-        "grief": "Verlust eines geliebten Menschen: es ist schwer, ich möchte es mit Ihnen teilen",
+        "grief": "Verlust eines geliebten Menschen: Es ist schwer, ich möchte es mit dir teilen",
         "anger": "Oft bin ich wütend; ich sage es, wie es ist",
         "procrastination": "Schiebe alles auf, und es drängt mich, alles herauszulassen",
         "other": "Möchte mich einfach aussprechen"
@@ -51,61 +51,61 @@
       "insight": {
         "anxiety": "Oft bin ich ängstlich und möchte verstehen, woher das kommt",
         "panic": "Warum entstehen Panikattacken? Ich möchte das verstehen",
-        "burnout": "Ständige Erschöpfung – helfen Sie mir zu verstehen, woran das liegt",
+        "burnout": "Ständige Erschöpfung – hilf mir zu verstehen, woran das liegt",
         "partner": "Wir streiten ständig. Was steckt dahinter?",
         "depression": "Nichts macht mir Freude – ich möchte den Ursachen auf den Grund gehen",
         "family": "Konflikte in der Familie – wo liegen ihre Wurzeln?",
-        "sleep": "Kann nicht richtig schlafen; helfen Sie mir zu verstehen, warum",
+        "sleep": "Kann nicht richtig schlafen; hilf mir zu verstehen, warum",
         "loneliness": "Einsamkeit begleitet mich, und ich möchte verstehen, warum",
-        "selfesteem": "Kritisiere mich ständig – helfen Sie mir zu verstehen, warum",
+        "selfesteem": "Kritisiere mich ständig – hilf mir zu verstehen, warum",
         "grief": "Nach dem Verlust eines geliebten Menschen möchte ich verstehen, wie ich damit leben kann",
         "anger": "Woher kommt meine Wut? Das möchte ich verstehen",
-        "procrastination": "Immer schiebe ich Dinge auf – helfen Sie mir, das zu sortieren",
+        "procrastination": "Immer schiebe ich Dinge auf – hilf mir, damit klarzukommen",
         "other": "Möchte mich selbst verstehen – wo soll ich anfangen?"
       },
       "techniques": {
-        "anxiety": "Raten Sie mir, was ich tun kann, wenn die Angst mich überwältigt",
+        "anxiety": "Rate mir, was ich tun kann, wenn die Angst mich überwältigt",
         "panic": "Wie soll ich mich während einer Panikattacke verhalten?",
         "burnout": "Was hilft gegen die ständige Erschöpfung?",
         "partner": "Gibt es eine Möglichkeit, Schwieriges mit dem Partner zu besprechen, ohne sich zu streiten?",
-        "depression": "Sagen Sie mir, was ich tun kann, wenn nichts mehr Freude macht",
+        "depression": "Sag mir, was ich tun kann, wenn nichts mehr Freude macht",
         "family": "Womit sollte ich anfangen, damit Konflikte zu Hause ruhiger ablaufen?",
         "sleep": "Welche Wege helfen, schneller einzuschlafen?",
         "loneliness": "Könnte ich etwas lernen, das die Einsamkeit lindert?",
         "selfesteem": "Möchte aufhören, mich zu kritisieren – welche Techniken helfen?",
-        "grief": "Helfen Sie mir mit einem Rat: Wie kann ich den Schmerz nach dem Verlust bewältigen?",
-        "anger": "Bringen Sie mir eine Technik bei, die gegen Wut hilft",
+        "grief": "Hilf mir mit einem Rat: Wie kann ich den Schmerz nach dem Verlust bewältigen?",
+        "anger": "Bring mir eine Technik bei, die gegen Wut hilft",
         "procrastination": "Vielleicht gibt es eine Technik gegen Prokrastination?",
-        "other": "Zeigen Sie eine einfache Technik, die hilft, zur Ruhe zu kommen"
+        "other": "Zeig eine einfache Technik, die hilft, zur Ruhe zu kommen"
       },
       "track": {
         "anxiety": "Ab heute möchte ich beginnen, meine Angst zu notieren",
         "panic": "Künftig notiere ich, wann Panikattacken auftreten",
-        "burnout": "Helfen Sie mir zu bemerken, wann ich ganz kraftlos bin",
-        "partner": "Notieren wir gemeinsam, wie sich meine Beziehung entwickelt",
+        "burnout": "Hilf mir zu bemerken, wann ich ganz kraftlos bin",
+        "partner": "Notieren wir gemeinsam, wie sich meine Beziehung mit dem Partner entwickelt",
         "depression": "Versuche ein Tagebuch zu führen: was Freude macht und was nicht",
-        "family": "Wie sich am besten festhalten, ob der Tag zu Hause ruhig verläuft?",
-        "sleep": "Zeigen Sie mir, wie ich meinen Schlaf beobachten kann",
+        "family": "Wie lässt sich am besten festhalten, ob der Tag zu Hause ruhig verläuft?",
+        "sleep": "Zeig mir, wie ich meinen Schlaf beobachten kann",
         "loneliness": "Mir ist wichtig zu bemerken, wann es mir einsam ist und wann nicht",
         "selfesteem": "Festhalten muss ich, wie ich im Laufe des Tages zu mir stehe",
-        "grief": "Heute möchte ich anfangen zu bemerken, wie es mir nach dem Verlust geht",
+        "grief": "Von heute an möchte ich darauf achten, wie es mir nach dem Verlust geht",
         "anger": "Lässt sich festhalten, wann ich wütend bin und warum?",
         "procrastination": "Gibt es eine Möglichkeit festzuhalten, wann ich Dinge aufschiebe und warum?",
-        "other": "Gerne würde ich mein Befinden festhalten – helfen Sie mir beim Start?"
+        "other": "Gerne würde ich mein Befinden festhalten – hilfst du mir beim Start?"
       },
       "explore": {
-        "anxiety": "Sehen wir uns an, wie Sie arbeiten. Ich habe oft Angst",
+        "anxiety": "Ich sehe mir an, wie du arbeitest. Ich habe oft Angst",
         "panic": "Das ist mein erstes solches Gespräch – beginnen wir mit Panikattacken?",
-        "burnout": "Versuchen wir es einmal – bei mir herrscht ständig Erschöpfung",
+        "burnout": "Versuchen wir es einmal – ich bin ständig erschöpft",
         "partner": "Anfangen möchte ich mit dem Wichtigsten – den Schwierigkeiten in der Beziehung",
-        "depression": "Interessiert mich, was Sie dazu sagen: Nichts macht mir Freude",
+        "depression": "Interessiert mich, was du dazu sagst: Nichts macht mir Freude",
         "family": "Mal sehen, was dabei herauskommt. Bei uns zu Hause gibt es häufig Konflikte",
         "sleep": "Beginne mit etwas Einfachem: Ich schlafe schlecht",
-        "loneliness": "Neugierig, wie Sie helfen. Mein Thema ist die Einsamkeit",
-        "selfesteem": "Prüfe, womit Sie helfen können – zuerst mit meinem Verhältnis zu mir selbst",
-        "grief": "Weiß nicht, wo ich anfangen soll. Ich habe einen nahen Menschen verloren",
-        "anger": "Was sagen Sie dazu? Ich bin oft wütend",
-        "procrastination": "Bin gespannt auf Ihren Rat: Ich schiebe immer alles auf",
+        "loneliness": "Neugierig, wie du hilfst. Mein Thema ist die Einsamkeit",
+        "selfesteem": "Prüfe, womit du helfen kannst – zuerst mit meinem Verhältnis zu mir selbst",
+        "grief": "Weiß nicht, wo ich anfangen soll. Ich habe einen geliebten Menschen verloren",
+        "anger": "Was sagst du dazu? Ich bin oft wütend",
+        "procrastination": "Bin gespannt auf deinen Rat: Ich schiebe immer alles auf",
         "other": "Möchte einfach mal sehen, wie so ein Gespräch läuft"
       }
     }

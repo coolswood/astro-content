@@ -2,14 +2,14 @@
   "steps": [
     "Siento más ansiedad y nerviosismo de lo habitual",
     "Siento miedo sin una razón aparente",
-    "Me resulta fácil perder el equilibrio o entrar en pánico",
+    "Me desestabilizo con facilidad o entro en pánico",
     "Me cuesta concentrarme y recuperar el control",
     "Tengo una sensación de seguridad y tranquilidad respecto a mi futuro",
     "Noto temblores en las manos y en las piernas",
     "Suelo tener dolores de cabeza, de cuello o de espalda",
-    "Me siento cansado y me fatigo con facilidad",
+    "Siento cansancio y me fatigo con facilidad",
     "Normalmente siento calma y una sensación de equilibrio interno",
-    "A veces siento que el corazón me late con fuerza",
+    "A veces siento que el corazón me late acelerado",
     "Suelo tener episodios de mareos",
     "A veces tengo la sensación de que podría desmayarme",
     "Respiro de forma fácil y fluida",
@@ -18,7 +18,7 @@
     "Tengo ganas frecuentes de orinar",
     "Siento las manos secas",
     "Siento que la cara me «arde» y se me pone roja",
-    "Me duermo fácilmente y me despierto descansado por la mañana",
+    "Me duermo fácilmente y duermo bien",
     "Sufro de pesadillas durante la noche"
   ],
   "steps_description": {
@@ -27,11 +27,11 @@
       "fact": "Según la Organización Mundial de la Salud, los trastornos de ansiedad son de las enfermedades mentales más comunes. Afectan a millones de personas en todo el mundo y, según las investigaciones, aproximadamente 1 de cada 13 personas a nivel global sufrirá alguna forma de trastorno de ansiedad a lo largo de su vida."
     },
     "1": {
-      "text": "Sentir miedo sin una causa evidente puede ser un síntoma del trastorno de ansiedad generalizado u otras formas de ansiedad, como los ataques de pánico. "
+      "text": "Sentir miedo sin una causa evidente puede ser un síntoma del trastorno de ansiedad generalizada u otras formas de ansiedad, como el trastorno de pánico."
     },
     "2": {
       "text": "La facilidad con la que una persona puede entristecerse o entrar en pánico puede estar relacionada con una mayor sensibilidad al estrés. Este estado suele estar vinculado a un umbral de excitación bajo en el sistema nervioso, lo que hace que la persona sea más vulnerable a los estímulos externos e internos.",
-      "fact": "Las investigaciones muestran que alrededor del 2-3 % de la población adulta mundial sufre de ataques de pánico cada año. Las mujeres tienen el doble de probabilidades de presentar este estado que los hombres."
+      "fact": "Las investigaciones muestran que alrededor del 2-3 % de la población adulta mundial sufre de trastorno de pánico cada año. Las mujeres tienen el doble de probabilidades de presentar este estado que los hombres."
     },
     "3": {
       "text": "Esta sensación puede estar relacionada con trastornos de ansiedad, depresión o estrés. La dificultad para concentrarse y controlar las propias acciones surge a menudo debido a la sobrecarga del sistema nervioso, lo que provoca un deterioro de las funciones cognitivas y de la regulación emocional.",
@@ -90,7 +90,7 @@
       "fact": "En momentos de ansiedad o estrés, los vasos sanguíneos de la cara pueden dilatarse, provocando un enrojecimiento conocido como «flushing». Es una reacción natural del organismo ante la tensión emocional y puede ir acompañada de una sensación de calor o ardor."
     },
     "18": {
-      "text": "Un descanso nocturno adecuado ayuda a regular las emociones, mejora las funciones cognitivas y mantiene el bienestar emocional general. Las personas que duermen con calidad con regularidad suelen afrontar mejor el estrés diario y son menos propensas a los trastornos de ansiedad.",
+      "text": "Un descanso nocturno adecuado ayuda a regular las emociones, mejora las funciones cognitivas y mantiene el bienestar emocional general. Las personas que tienen un sueño de calidad con regularidad suelen afrontar mejor el estrés diario y son menos propensas a los trastornos de ansiedad.",
       "fact": "Un sueño reparador mejora la función inmunológica y reduce el riesgo de desarrollar enfermedades crónicas. Jeff Bezos, fundador de Amazon, también subraya que un sueño completo es clave para mantener su rendimiento y bienestar."
     },
     "19": {
@@ -106,30 +106,30 @@
   "range": {
     "normal": "Estado normal",
     "light": "Ansiedad leve",
-    "severe": "Ansiedad grave",
-    "extreme": "Ansiedad extrema"
+    "severe": "Trastorno de ansiedad grave",
+    "extreme": "Grado extremo de trastorno de ansiedad"
   },
   "result": {
     "normal": {
       "title": "Estado normal",
-      "text": "Su resultado indica un nivel de ansiedad normal. Es posible que, en ocasiones, experimente una ligera inquietud o preocupación, pero esto es una parte natural de la vida. Este estado no requiere la intervención de un especialista; no obstante, el autocuidado y la higiene psicológica siguen siendo fundamentales."
+      "text": "Tu resultado indica un nivel de ansiedad normal. Es posible que, en ocasiones, experimentes una ligera inquietud o preocupación, pero esto es una parte natural de la vida. Este estado no requiere la intervención de un especialista; no obstante, el autocuidado y la higiene psicológica siguen siendo fundamentales."
     },
     "light": {
       "title": "Ansiedad leve",
-      "text": "Su resultado indica un nivel de ansiedad leve. Esto puede estar relacionado con eventos estresantes o desagradables, como dificultades en las relaciones, preocupaciones financieras o cambios en la vida. El estado de ánimo puede verse afectado, pero estas situaciones suelen ser pasajeras. El apoyo de sus seres queridos, el descanso y las prácticas de mindfulness o de atención plena pueden ayudarle a sentirse mejor."
+      "text": "Tu resultado indica un nivel de ansiedad leve. Esto puede estar relacionado con eventos estresantes o desagradables, como dificultades en las relaciones, preocupaciones financieras o cambios en la vida. El estado de ánimo puede verse afectado, pero estas situaciones suelen ser pasajeras. El apoyo de tus seres queridos, el descanso y las prácticas de mindfulness pueden ayudarte a sentirte mejor."
     },
     "severe": {
       "title": "Ansiedad grave",
-      "text": "Su resultado indica un nivel elevado de ansiedad, que puede afectar notablemente su estado de ánimo, su energía y su capacidad de concentración. Puede resultarle difícil mantener el optimismo, la productividad o la estabilidad emocional. El apoyo de un psicólogo y la práctica regular de técnicas de autoayuda pueden ayudarle a afrontar la ansiedad y mejorar su bienestar."
+      "text": "Tu resultado indica un nivel elevado de ansiedad, que puede afectar notablemente tu estado de ánimo, tu energía y tu capacidad de concentración. Puede resultarte difícil mantener el optimismo, la productividad o la estabilidad emocional. El apoyo de un psicólogo y la práctica regular de técnicas de autoayuda pueden ayudarte a afrontar la ansiedad y mejorar tu bienestar."
     },
     "extreme": {
       "title": "Ansiedad extrema",
-      "text": "Su resultado indica una ansiedad grave, que puede ir acompañada de un malestar emocional significativo y dificultades en la vida cotidiana. Si se siente deprimido, tiene pensamientos difíciles o le resulta complicado salir adelante por su cuenta, busque apoyo profesional. No está solo; la ayuda existe y buscarla puede ser un paso importante hacia la mejora de su bienestar."
+      "text": "Tu resultado indica una ansiedad grave, que puede ir acompañada de un malestar emocional significativo y dificultades en la vida cotidiana. Si te sientes mal, tienes pensamientos difíciles o te resulta complicado salir adelante por tu cuenta, busca apoyo profesional. No tienes que quedarte a solas con esto; la ayuda existe y buscarla puede ser un paso importante hacia la mejora de tu bienestar."
     }
   },
   "description": {
     "text": [
-      "Este test de autoevaluación de la ansiedad, desarrollado en la Universidad de Duke bajo la dirección de William Zung, ayuda a evaluar la presencia de síntomas de ansiedad, incluyendo la preocupación, las reacciones de pánico y la tensión. La escala ZARS (Zung Anxiety Rating Scale) permite comprender mejor cómo la ansiedad afecta su vida cotidiana y su estado emocional."
+      "Este test de autoevaluación de la ansiedad, desarrollado en la Universidad de Duke bajo la dirección de William Zung, ayuda a evaluar la presencia de síntomas de ansiedad, incluyendo la preocupación, las reacciones de pánico y la tensión. La escala ZARS (Zung Anxiety Rating Scale) permite comprender mejor cómo la ansiedad afecta tu vida cotidiana y tu estado emocional."
     ]
   }
 }

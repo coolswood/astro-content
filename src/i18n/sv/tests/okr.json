@@ -57,7 +57,7 @@
     "6": [
       "Inte alls, allt är som vanligt",
       "Knappt märkbart",
-      "De komplicerar saker lite, men inte kritiskt",
+      "De komplicerar sakerna lite, men inte kritiskt",
       "De stör mycket, jag ändrar mina planer på grund av dem",
       "Livet har förändrats till oigenkännlighet"
     ],
@@ -73,19 +73,19 @@
       "Jag lyckas ganska ofta",
       "Ibland kan jag avstå från dem",
       "Jag lyckas sällan undvika dem",
-      "Jag kan inte motstå alls"
+      "Jag kan inte motstå dem alls"
     ],
     "9": [
       "Helt under min kontroll",
       "Jag kontrollerar dem till största delen",
       "Ibland kan jag styra dem",
-      "Jag kontrollerar dem nästan inte",
+      "Jag kontrollerar dem knappt",
       "Jag kan inte kontrollera dem alls"
     ]
   },
   "steps_description": {
     "0": {
-      "text": "För personer med måttlig OCD kan tvångstankar och kompulsioner ta mellan 1 och 3 timmar per dag, medan vid svår form kan dessa tankar och ritualer ta mer än 8 timmar per dag.",
+      "text": "För personer med måttlig OCD kan tvångstankar och kompulsioner ta mellan 1 och 3 timmar per dag, medan dessa tankar och ritualer vid svår form kan ta mer än 8 timmar per dag.",
       "fact": "Forskning visar att mer än 60% av personer med OCD upplever tvångstankar dagligen."
     },
     "1": {
@@ -98,7 +98,7 @@
     },
     "3": {
       "text": "Styrkan och frekvensen av tvångstankar kan variera avsevärt mellan olika personer. Vissa kan hantera dem större delen av tiden, medan andra upplever konstanta svårigheter.",
-      "fact": "KBT, särskilt metoden exponering och förhindrande av ritualer (ERP), är den mest effektiva behandlingsmetoden för OCD, och hjälper människor att lära sig stå emot tvångstankar."
+      "fact": "KBT, särskilt metoden exponering med responsprevention (ERP), är den mest effektiva behandlingsmetoden för OCD och hjälper människor att lära sig stå emot tvångstankar."
     },
     "4": {
       "text": "Endast omkring 10-20% av personer med OCD rapporterar att de mestadels kan kontrollera sina tvångstankar.",
@@ -122,38 +122,38 @@
     },
     "9": {
       "text": "Ungefär 30-35% av personer noterar att de i de flesta fall kan kontrollera sina ritualer.",
-      "fact": "Medvetenhets- och meditationsövningar kan hjälpa till att förbättra kontrollen över ritualer, bidra till att minska ångest och förbättra den allmänna psykiska hälsan."
+      "fact": "Mindfulness- och meditationsövningar kan hjälpa till att förbättra kontrollen över ritualer, bidra till att minska ångest och förbättra den allmänna psykiska hälsan."
     }
   },
   "range": {
     "normal": "Normalt tillstånd",
-    "light": "Lätt uttryckt OCD",
-    "severe": "Måttligt uttryckt OCD",
+    "light": "Lindrig OCD",
+    "severe": "Måttlig OCD",
     "extreme": "Svår OCD"
   },
   "result": {
     "normal": {
-      "text": "Ditt tillstånd är inom normala gränser, symtom på tvångssyndrom saknas eller är extremt svaga. Du upplever inte något betydande obehag från tvångstankar och handlingar, och de påverkar inte ditt dagliga liv. Generellt känner du dig lugn och säker, dina tankar och handlingar är under kontroll.",
+      "text": "Dina resultat tyder på att uttalade tecken på tvångssyndrom saknas. Tvångstankar eller impulser väcker, om de alls uppstår, inget märkbart obehag och stör inte vardagslivet. Generellt kan du behålla kontrollen över dina tankar och ditt beteende och känner dig stabil.",
       "title": "Normalt tillstånd"
     },
     "light": {
-      "text": "Du kan märka vissa egenheter i ditt tänkande och beteende. Du kanske har tankar som dyker upp periodvis, men de skapar inga allvarliga störningar i ditt dagliga liv. Det finns stunder när du känner behov av att utföra vissa handlingar, till exempel att noggrant tvätta händerna efter obehaglig kontakt eller dubbelkolla olika aspekter av ditt liv - från hemmets tillstånd till de senaste nyheterna. Dessa impulser uppstår dock bara i vissa situationer och är inte konstanta. Det viktiga är att du kan kontrollera dessa impulser utan att låta dem påverka din vanliga dagsrutin och livsstil väsentligt.",
-      "title": "Lätt uttryckt OCD"
+      "text": "Ibland kan återkommande tankar eller en önskan att dubbelkolla saker dyka upp hos dig, särskilt i stressiga situationer. Sådana manifestationer är inte konstanta och brukar inte störa din vanliga livsrytm. Du lyckas behålla kontrollen över dessa impulser och anpassa dig till vardagens uppgifter. Om vissa tankar eller handlingar börjar väcka oro kan mjuka självregleringstekniker hjälpa dig att upprätthålla den känslomässiga balansen.",
+      "title": "Lindriga OCD-symtom"
     },
     "severe": {
-      "text": "Du känner ofta oro som tvingar dig att följa strikta regler i vardagen. Du har vissa preferenser som verkar extremt viktiga för dig - till exempel att använda sängkläder av ett specifikt märke eller att välja juice av en viss färg. Dina dagliga rutiner, som att klä på dig, följer en exakt ordning, och avvikelser från denna ordning orsakar obehag för dig. Du märker en tendens till överdriven noggrannhet, pedantiskt beteende och tvångsmässig strävan efter renlighet och ordning. Dessa egenskaper följer ofta med uttryckt OCD. Även om du ibland kan hoppa över några av dina ritualer och rationalisera din ångest i vissa situationer, inser du att din kontroll över dessa impulser är begränsad.",
-      "title": "Måttligt uttryckt OCD"
+      "text": "Du kan stöta på ihärdiga tankar eller ritualer som hjälper dig att minska ångest, men som ibland begränsar din handlingsfrihet eller tar en märkbar tid i anspråk. Strävan efter ordning, kontroll eller vissa ritualer kan skapa spänning, särskilt när omständigheterna hindrar dig från att följa dina vanliga regler. Ibland lyckas du hantera det på egen hand, men periodiskt stöd från en specialist kan vara till hjälp för att minska belastningen och öka flexibiliteten.",
+      "title": "Måttliga OCD-symtom"
     },
     "extreme": {
-      "text": "Ditt dagliga liv genomsyras av en djup, genomträngande känsla av ångest. För att tillfälligt lindra detta tillstånd tar du till komplexa, ofta ologiska ritualer. Ibland känns det som om gränsen mellan verklighet och fantasi suddas ut, och du börjar tro på den magiska kraften i vissa handlingar, även om de strider mot rationellt tänkande. Du känner ett överväldigande behov av att utföra upprepade handlingar, oförmögen att stoppa eller kontrollera dem. Alla försök från omgivningen att störa den ordning du etablerat väcker stark irritation eller till och med ilska hos dig. Att inte utföra ritualer skapar en känsla av obestämd men stark fara. Detta tillstånd påverkar avsevärt din livskvalitet, begränsar din förmåga att fungera normalt i vardagliga situationer och upprätthålla hälsosamma sociala relationer.",
-      "title": "Svår OCD"
+      "text": "Dina svar kan tyda på att tvångstankar och ritualer märkbart påverkar din vardag och ditt känsloläge. Du kan känna stark oro när det inte går att utföra de vanliga handlingarna, och det kan orsaka betydande stress. I sådana fall kan att söka professionell hjälp bli ett viktigt steg mot att må bättre och minska spänningen. Stödet finns verkligen, och du kan få det.",
+      "title": "Uttalade OCD-symtom"
     }
   },
   "description": {
     "text": [
-      "OCD eller tvångssyndrom är ett tillstånd där tvångstankar eller bilder dyker upp i huvudet utan särskild anledning, vilket tvingar personen att utföra vissa handlingar om och om igen.",
-      "Det är anmärkningsvärt att OCD kan manifestera sig i många olika former. Vissa personer med OCD kan känna behov av strikt symmetri, andra av att ständigt räkna föremål eller mentalt upprepa vissa fraser. Dessa symtom kan ta upp till flera timmar per dag och avsevärt påverka det dagliga livet.",
-      "Denna störning är ganska vanlig och förekommer hos ungefär 2-3 personer av 100. Dess tydligt uttryckta former kan dock avsevärt försämra livskvaliteten och ta mycket energi."
+      "Tvångssyndrom (OCD) hänger samman med tvångstankar och upprepade handlingar som personen utför för att minska ångest.",
+      "Manifestationerna av tvångssyndrom kan vara olika: från periodiska tvångstankar till upprepade handlingar och mentala ritualer som kräver tid och uppmärksamhet.",
+      "Tillståndet är ganska vanligt, och ett viktigt steg är att vara uppmärksam på dina upplevelser och söka stöd vid behov — det hjälper dig att bevara livskvalitet och känslomässigt välbefinnande."
     ]
   }
 }

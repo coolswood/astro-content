@@ -1,12 +1,12 @@
 {
   "info": {
     "event": "Commençons par identifier le déclencheur qui a provoqué des émotions ou des pensées désagréables. Un déclencheur peut être un événement marquant, un tout petit détail, ou même une simple pensée qui surgit.",
-    "thought": "Une pensée automatique apparaît en réponse à un événement et déclenche une vague d’émotions. Celles-ci peuvent s’intensifier et engendrer de nouvelles pensées négatives, créant ainsi un cercle vicieux. Pour éviter qu’il ne s’amplifie, essayez de repérer la pensée automatique le plus tôt possible et de la noter.",
-    "body": "Repensez au moment où le déclencheur est apparu et prêtez attention à vos sensations corporelles. Quelles réactions désagréables avez-vous ressenties précisément ?",
-    "behavior": "Comment avez-vous réagi une fois ces émotions apparues ? Qu’avez-vous fait ou, au contraire, qu’avez-vous pas fait ?",
-    "response": "Lorsque vous repérez une pensée automatique, il est important de l’examiner attentivement. Souvent, ces pensées contiennent des distorsions cognitives et des erreurs de logique. Votre objectif est de trouver une réponse adaptative, plus rationnelle et réaliste, afin de développer une attitude de soutien.",
-    "conclusion": "Décrivez les conclusions auxquelles vous êtes parvenu : votre état émotionnel a-t-il changé ? Comment voyez-vous la situation maintenant et que souhaiteriez-vous essayer la prochaine fois dans des circonstances similaires ?",
-    "comparison": "Notez les arguments qui soutiennent la pensée automatique ainsi que ceux qui la contredisent. Cela vous aidera à l’évaluer objectivement et à voir la situation sous un angle plus large."
+    "thought": "Une pensée automatique apparaît en réponse à un événement et déclenche une vague d’émotions. Celles-ci peuvent s’intensifier et engendrer de nouvelles pensées négatives, créant ainsi un cercle vicieux. Pour éviter qu’il ne s’amplifie, essaie de repérer la pensée automatique le plus tôt possible et de la noter.",
+    "body": "Repense au moment où le déclencheur est apparu et prête attention à tes sensations corporelles. Quelles réactions désagréables ressens-tu précisément ?",
+    "behavior": "Comment réagis-tu habituellement une fois ces émotions apparues ? Que fais-tu dans ces moments-là — ou, au contraire, qu’est-ce que tu ne fais pas ?",
+    "response": "Lorsque tu repères une pensée automatique, il est important de l’examiner attentivement. Souvent, ces pensées contiennent des distorsions cognitives et des erreurs de logique. Ton objectif est de trouver une réponse adaptative, plus rationnelle et réaliste, afin de développer une attitude de soutien.",
+    "conclusion": "Décris les conclusions auxquelles tu as pu parvenir : ton état émotionnel a-t-il changé ? Comment vois-tu la situation maintenant et qu’aimerais-tu essayer la prochaine fois dans des circonstances similaires ?",
+    "comparison": "Note les arguments qui soutiennent la pensée automatique ainsi que ceux qui la contredisent. Cela t’aidera à l’évaluer objectivement et à voir la situation sous un angle plus large."
   },
   "stepper": {
     "event": "J’ai commis une erreur dans une tâche au travail",
@@ -18,19 +18,19 @@
   },
   "analysis": {
     "description": [
-      "Transformez la tenue de votre journal : passez d’une simple tâche routinière à un processus créatif et captivant. Au lieu de simplement énumérer des faits, essayez de raconter votre journée comme une petite histoire.",
-      "L’intelligence artificielle vous accompagnera : elle analysera votre récit et vous proposera la meilleure façon de compléter votre journal en sélectionnant les catégories et les champs appropriés.",
-      "Vous pourrez toujours modifier ou compléter les suggestions de l’IA pour que votre entrée reste la plus personnelle et la plus précise possible.",
-      "Votre texte sera conservé dans le journal ; il ne disparaîtra pas après l’analyse et restera toujours à votre disposition.",
-      "L’IA rend le travail sur vos pensées non seulement utile, mais aussi inspirant, transformant la rédaction de votre journal en un espace d’expression de soi et de bien-être."
+      "Transforme la tenue de ton journal : passe d’une simple tâche routinière à un processus créatif et captivant. Au lieu de simplement énumérer des faits, essaie de raconter ta journée comme une petite histoire.",
+      "L’intelligence artificielle t’accompagnera : elle analysera ton récit et te proposera la meilleure façon de compléter ton journal en sélectionnant les catégories et les champs appropriés.",
+      "Tu peux toujours modifier et compléter les suggestions de l’IA pour que ton entrée reste la plus personnelle et la plus précise possible.",
+      "Ton texte sera conservé dans le journal ; il ne disparaîtra pas après l’analyse et restera toujours à ta disposition.",
+      "L’IA rend le travail sur tes pensées non seulement utile, mais aussi inspirant, transformant la rédaction de ton journal en un espace d’expression personnelle et de soin de soi."
     ],
     "hint": [
-      "Décrivez l’événement, vos sentiments et vos pensées. Dans votre récit, essayez de mentionner :",
+      "Décris l’événement, tes sentiments et tes pensées. Dans ton récit, essaie de mentionner :",
       "Quel événement s’est produit",
       "Quelle pensée automatique est apparue",
-      "Quelles émotions et sensations physiques vous avez ressenties",
-      "Votre réponse adaptative à la pensée automatique",
-      "La conclusion que vous avez tirée de cette situation"
+      "Quelles émotions et sensations physiques as-tu ressenties à ce moment-là",
+      "Ta réponse adaptative à la pensée automatique",
+      "La conclusion que tu tires de cette situation"
     ]
   },
   "automaticAnalysis": [
@@ -41,20 +41,20 @@
       "right": "Je pense que je ne vais pas y arriver"
     },
     {
-      "title": "Formulation trop vague",
-      "description": "Parfois, la pensée est enregistrée de manière trop générale, ce qui rend difficile la compréhension de ce qui provoque précisément le ressenti. Essayez d’être plus spécifique.",
+      "title": "Formulation trop générale",
+      "description": "Parfois, la pensée est enregistrée de manière trop générale, ce qui rend difficile la compréhension de ce qui provoque précisément le ressenti. Essaie d’être plus spécifique.",
       "wrong": "Tout va mal",
       "right": "Je pense que mes collègues me considèrent comme incompétente"
     },
     {
-      "title": "Enregistrement d’un fait au lieu d’une interprétation",
-      "description": "À cette étape, il est important de refléter votre interprétation de ce qui s’est passé, et non le fait brut. L’événement a déjà été consigné précédemment.",
+      "title": "Noter un fait au lieu d’une interprétation",
+      "description": "À cette étape, il est important de refléter ton interprétation de ce qui s’est passé, et non le fait brut. L’événement a déjà été consigné précédemment.",
       "wrong": "Je suis arrivée en retard au travail",
       "right": "Mon patron pourrait penser que je suis irresponsable"
     },
     {
       "title": "Formulation complexe et confuse",
-      "description": "Il est préférable d’écrire vos pensées avec des mots simples et clairs. Cela facilitera la formulation d’une réponse adaptative et bienveillante.",
+      "description": "Il est préférable d’écrire tes pensées avec des mots simples et clairs. Cela facilitera la formulation d’une réponse adaptative et bienveillante.",
       "wrong": "J’ai une tendance à supposer que mon opinion n’a aucune importance",
       "right": "Mon opinion n’a aucune importance"
     },
@@ -67,16 +67,16 @@
     {
       "title": "Ignorer les pensées clés",
       "description": "Il arrive que nous n’enregistrions que les pensées les plus douces, en évitant les plus douloureuses. Pourtant, c’est précisément en reconnaissant ces pensées clés que l’on parvient à mieux se comprendre.",
-      "wrong": "Je suis un peu anxieuse par rapport à l’avenir",
+      "wrong": "Je m’inquiète un peu pour l’avenir",
       "right": "Je ne réussirai jamais"
     }
   ],
   "smer": {
-    "h2": "Établissez le lien avec vos pensées automatiques",
+    "h2": "Établis le lien avec tes pensées automatiques",
     "texts": [
       "Les croyances intermédiaires sont les règles et les principes à travers lesquels nous percevons le monde qui nous entoure.",
       "Lorsque ces croyances sont déformées, elles peuvent engendrer des pensées automatiques, souvent dures et critiques envers soi-même.",
-      "Dans cette section, vous pouvez relier vos croyances et vos pensées automatiques afin de mieux les comprendre et de commencer à travailler sur ces changements."
+      "Dans cette section, tu peux relier tes croyances et tes pensées automatiques afin de mieux les comprendre et de commencer à travailler sur ces changements."
     ]
   }
 }

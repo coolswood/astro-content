@@ -1,12 +1,12 @@
 {
   "info": {
     "event": "Comencemos identificando el desencadenante que provocó las emociones o pensamientos desagradables. Un desencadenante puede ser tanto un evento significativo como algo muy pequeño, o incluso un solo pensamiento que surge de repente.",
-    "thought": "Un pensamiento automático surge como respuesta a un evento y desencadena una ola de emociones. Estas pueden intensificarse y generar nuevos pensamientos negativos, creando un círculo vicioso. Para evitar que este ciclo crezca, intente detectar el pensamiento automático lo antes posible y anótelo.",
-    "body": "Recuerde el momento en que surgió el desencadenante y preste atención a sus sensaciones corporales. ¿Qué sensaciones desagradables sintió exactamente?",
-    "behavior": "¿Cómo se comportó tras la aparición de esas emociones? ¿Qué hizo o, tal vez, qué dejó de hacer?",
-    "response": "Cuando detecte un pensamiento automático, es importante analizarlo detenidamente. A menudo, estos pensamientos contienen distorsiones cognitivas y errores lógicos. Su objetivo es encontrar una respuesta racional y más realista para, así, formar una creencia más adaptativa.",
-    "conclusion": "Describa las conclusiones a las que ha llegado: si su estado emocional ha cambiado, cómo ve la situación ahora y qué le gustaría intentar la próxima vez en circunstancias similares.",
-    "comparison": "Anote los argumentos que apoyan el pensamiento automático y aquellos que lo contradicen. Esto le ayudará a evaluarlo objetivamente y a ver la situación con mayor perspectiva."
+    "thought": "Un pensamiento automático surge como respuesta a un evento y desencadena una ola de emociones. Estas pueden intensificarse y generar nuevos pensamientos negativos, creando un círculo vicioso. Para evitar que este ciclo crezca, intenta detectar el pensamiento automático lo antes posible y anótalo.",
+    "body": "Recuerda el momento en que surgió el desencadenante y presta atención a tus sensaciones corporales. ¿Qué reacciones desagradables sientes exactamente?",
+    "behavior": "¿Cómo reaccionas normalmente tras la aparición de esas emociones? ¿Qué haces en esos momentos — o, al contrario, qué dejas de hacer?",
+    "response": "Cuando detectas un pensamiento automático, es importante analizarlo detenidamente. A menudo, estos pensamientos contienen distorsiones cognitivas y errores lógicos. Tu objetivo es encontrar una respuesta racional y más realista para, así, formar una creencia de apoyo.",
+    "conclusion": "Describe las conclusiones a las que has llegado: si tu estado emocional ha cambiado, cómo ves la situación ahora y qué te gustaría intentar la próxima vez en circunstancias similares.",
+    "comparison": "Anota los argumentos que apoyan el pensamiento automático y aquellos que lo contradicen. Esto te ayudará a evaluarlo objetivamente y a ver la situación con mayor perspectiva."
   },
   "stepper": {
     "event": "He cometido un error en una tarea del trabajo.",
@@ -18,19 +18,19 @@
   },
   "analysis": {
     "description": [
-      "Convierta el llevar el diario de una tarea rutinaria en un proceso creativo y ameno. En lugar de limitarse a enumerar eventos, intente relatar su día como si fuera una pequeña historia.",
-      "La inteligencia artificial le apoyará: analizará su relato y le propondrá la mejor manera de completar el diario, seleccionando las categorías y los campos adecuados.",
-      "Siempre puede modificar o ampliar lo que proponga la IA para que el registro sea lo más personal y preciso posible.",
-      "Su texto se guardará en el diario, por lo que no desaparecerá tras el análisis y siempre estará disponible para usted.",
+      "Convierte llevar el diario de una tarea rutinaria en un proceso creativo y ameno. En lugar de limitarte a enumerar eventos, intenta relatar tu día como si fuera una pequeña historia.",
+      "La inteligencia artificial te apoyará: analizará tu relato y te propondrá la mejor manera de completar el diario, seleccionando las categorías y los campos adecuados.",
+      "Siempre puedes modificar y ampliar lo que proponga la IA para que el registro sea lo más personal y preciso posible.",
+      "Tu texto se guardará en el diario, por lo que no desaparecerá tras el análisis y siempre estará disponible para ti.",
       "La IA hace que el trabajo con los pensamientos no solo sea útil, sino también inspirador, convirtiendo el diario en un espacio para la expresión personal y el autocuidado."
     ],
     "hint": [
-      "Describa el evento, sus sentimientos y sus pensamientos. En su relato, intente mencionar:",
-      "Qué evento ocurrió.",
-      "Qué pensamiento automático surgió.",
-      "Qué emociones y sensaciones corporales experimentó.",
-      "Su respuesta adaptativa al pensamiento automático.",
-      "Qué conclusión sacó de esta situación."
+      "Describe el evento, tus sentimientos y tus pensamientos. En tu relato, intenta mencionar:",
+      "Qué evento ocurrió",
+      "Qué pensamiento automático surgió",
+      "Qué emociones y sensaciones corporales experimentaste en ese momento",
+      "Tu respuesta adaptativa al pensamiento automático",
+      "Qué conclusión sacas para ti de esta situación"
     ]
   },
   "automaticAnalysis": [
@@ -42,13 +42,13 @@
     },
     {
       "title": "Formulación demasiado general",
-      "description": "A veces el pensamiento se registra de forma muy general, lo que dificulta entender qué es lo que exactamente provoca el malestar. Es mejor ser concreto.",
+      "description": "A veces el pensamiento se registra de forma muy general, lo que dificulta entender qué es lo que exactamente provoca el malestar. Es mejor concretar.",
       "wrong": "Todo está mal",
       "right": "Pienso que mis colegas me consideran incompetente"
     },
     {
       "title": "Registrar un hecho en lugar de una interpretación",
-      "description": "En este paso es importante reflejar su interpretación de lo sucedido, no el hecho en sí. El evento ya lo hemos registrado anteriormente.",
+      "description": "En este paso es importante reflejar tu interpretación de lo sucedido, no el hecho en sí. El evento ya lo hemos registrado anteriormente.",
       "wrong": "Llegué tarde al trabajo",
       "right": "Ahora mi jefe puede pensar que soy irresponsable"
     },
@@ -62,7 +62,7 @@
       "title": "Omitir el pensamiento automático",
       "description": "A veces queremos pasar directamente a las afirmaciones positivas. Sin embargo, es fundamental detectar y registrar primero el pensamiento automático para poder trabajar con él después.",
       "wrong": "Debo pensar en positivo",
-      "right": "No estoy segura de que pueda lograrlo"
+      "right": "No sé si podré lograrlo"
     },
     {
       "title": "Ignorar pensamientos clave",
@@ -72,11 +72,11 @@
     }
   ],
   "smer": {
-    "h2": "Establezca la conexión con sus pensamientos automáticos",
+    "h2": "Establece la conexión con tus pensamientos automáticos",
     "texts": [
       "Las creencias intermedias son las reglas y premisas a través de las cuales percibimos el mundo que nos rodea.",
       "Cuando estas creencias se distorsionan, pueden generar pensamientos automáticos que, a menudo, son bruscos y críticos con uno mismo.",
-      "En esta sección puede conectar sus creencias con sus pensamientos automáticos para, posteriormente, comprenderlos más profundamente y comenzar a trabajar en su cambio."
+      "En esta sección puedes conectar tus creencias con tus pensamientos automáticos para, posteriormente, comprenderlos más profundamente y comenzar a trabajar en su cambio."
     ]
   }
 }

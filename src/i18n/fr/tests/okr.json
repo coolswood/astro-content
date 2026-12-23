@@ -1,15 +1,15 @@
 {
   "steps": [
-    "Combien de temps, au cours d’une journée, vos pensées obsessionnelles vous occupent-elles ?",
-    "Quel impact ces pensées obsessionnelles ont-elles sur votre rythme de vie au quotidien ?",
-    "À quel point ces pensées vous préoccupent-elles ?",
-    "Vous est-il facile de résister aux pensées obsessionnelles ?",
-    "Pouvez-vous contrôler vos pensées obsessionnelles ?",
-    "Combien de temps, au cours d’une journée, consacrez-vous à des actes compulsifs (vérifier votre téléphone sans raison, vous laver les mains, etc.) ?",
-    "Quel impact ces actes ont-ils sur votre vie ?",
-    "Comment vous sentez-vous à cause de ces actes ?",
-    "Parvenez-vous à résister à l’accomplissement des rituels ?",
-    "Dans quelle mesure contrôlez-vous vos rituels ?"
+    "Combien de temps, au cours d’une journée, tes pensées intrusives t’occupent-elles ?",
+    "Quel impact ces pensées intrusives ont-elles sur ton rythme de vie au quotidien ?",
+    "À quel point ces pensées te préoccupent-elles ?",
+    "T’est-il facile de résister aux pensées intrusives ?",
+    "Peux-tu contrôler tes pensées intrusives ?",
+    "À quelle fréquence fais-tu des actes compulsifs (vérifier ton téléphone sans raison, te laver les mains, etc.) ?",
+    "Quel impact ces actes ont-ils sur ta vie ?",
+    "Comment te sens-tu à cause de ces actes ?",
+    "Parviens-tu à résister à l’accomplissement des rituels ?",
+    "Dans quelle mesure contrôles-tu tes rituels ?"
   ],
   "variants": {
     "0": [
@@ -28,7 +28,7 @@
     ],
     "2": [
       "Pas du tout",
-      "Un peu",
+      "Un peu désagréable",
       "Assez fort, mais supportable",
       "Très fort, cela influence mon humeur",
       "Je ressens en permanence un fort malaise"
@@ -85,24 +85,24 @@
   },
   "steps_description": {
     "0": {
-      "text": "Chez les personnes présentant un TOC modéré, les obsessions et les compulsions peuvent occuper de 1 à 3 heures par jour, tandis que, dans les formes sévères, elles peuvent dépasser 8 heures par jour.",
-      "fact": "Les études montrent que plus de 60 % des personnes souffrant de TOC ont des pensées obsessionnelles chaque jour."
+      "text": "Chez les personnes présentant un TOC modéré, les pensées intrusives et les compulsions peuvent occuper de 1 à 3 heures par jour, tandis que, dans les formes sévères, elles peuvent dépasser 8 heures par jour.",
+      "fact": "Les études montrent que plus de 60 % des personnes souffrant de TOC ont des pensées intrusives chaque jour."
     },
     "1": {
-      "text": "Environ 50 % des personnes souffrant de TOC rapportent que leurs obsessions et compulsions perturbent fortement la vie quotidienne, notamment le travail, les études et les relations sociales.",
-      "fact": "Des obsessions fréquentes et prolongées peuvent entraîner un épuisement physique et des problèmes de santé, comme des maux de tête, des troubles digestifs et une fatigue chronique."
+      "text": "Environ 50 % des personnes souffrant de TOC rapportent que leurs pensées intrusives et leurs compulsions perturbent fortement la vie quotidienne, notamment le travail, les études et les relations sociales.",
+      "fact": "Des pensées intrusives fréquentes et prolongées peuvent entraîner un épuisement physique et des problèmes de santé, comme des maux de tête, des troubles digestifs et une fatigue chronique."
     },
     "2": {
-      "text": "Une inquiétude intense liée aux pensées obsessionnelles peut se manifester par des symptômes physiques, comme des maux de tête, des tensions musculaires et des troubles digestifs.",
-      "fact": "Même si Franklin D. Roosevelt n’a jamais reçu de diagnostic officiel de TOC, certains historiens estiment que des pensées envahissantes lui causaient une inquiétude marquée, influençant son humeur et sa vie quotidienne."
+      "text": "Une inquiétude intense liée aux pensées intrusives peut se manifester par des symptômes physiques, comme des maux de tête, des tensions musculaires et des troubles digestifs.",
+      "fact": "Même si Franklin D. Roosevelt n’a jamais reçu de diagnostic officiel de TOC, certains historiens estiment que des pensées intrusives lui causaient une inquiétude marquée, influençant son humeur et sa vie quotidienne."
     },
     "3": {
-      "text": "L’intensité et la fréquence des pensées obsessionnelles varient fortement d’une personne à l’autre. Certains parviennent à les gérer la plupart du temps, tandis que d’autres éprouvent des difficultés constantes.",
-      "fact": "La TCC, en particulier l’exposition avec prévention de la réponse (EPR), est l’approche la plus efficace pour traiter le TOC, en aidant à apprendre à résister aux rituels et à tolérer l’inconfort."
+      "text": "L’intensité et la fréquence des pensées intrusives varient fortement d’une personne à l’autre. Certains parviennent à les gérer la plupart du temps, tandis que d’autres éprouvent des difficultés constantes.",
+      "fact": "La TCC, en particulier l’exposition avec prévention de la réponse (EPR), est l’approche la plus efficace pour traiter le TOC, en aidant à apprendre à résister aux pensées intrusives."
     },
     "4": {
-      "text": "Seules 10 à 20 % des personnes souffrant de TOC disent pouvoir contrôler leurs pensées obsessionnelles dans la plupart des situations.",
-      "fact": "Des antidépresseurs comme les ISRS peuvent réduire l’intensité des obsessions et améliorer le contrôle des symptômes chez certaines personnes."
+      "text": "Seuls environ 10 à 20 % des personnes souffrant de TOC disent pouvoir contrôler leurs pensées intrusives dans la plupart des situations.",
+      "fact": "Des antidépresseurs comme les ISRS aident souvent les personnes souffrant de TOC à réduire l’intensité de leurs pensées intrusives et à mieux les contrôler."
     },
     "5": {
       "text": "Les compulsions les plus fréquentes incluent le lavage répété des mains, la vérification multiple des serrures ou des appareils ménagers, ainsi que des actions répétitives comme toucher certains objets ou répéter des mots et des phrases.",
@@ -134,25 +134,25 @@
   "result": {
     "normal": {
       "title": "État normal",
-      "text": "Vos résultats ne suggèrent pas de signes marqués de trouble obsessionnel-compulsif. Les pensées intrusives ou les impulsions, si elles apparaissent, ne provoquent pas de malaise notable et ne gênent pas votre vie quotidienne. Globalement, vous parvenez à garder le contrôle sur vos pensées et vos comportements, et vous vous sentez stable."
+      "text": "Tes résultats ne suggèrent pas de signes marqués de trouble obsessionnel-compulsif. Les pensées intrusives ou les impulsions, si elles apparaissent, ne provoquent pas de malaise notable et ne gênent pas ta vie quotidienne. Globalement, tu parviens à garder le contrôle sur tes pensées et tes comportements, et tu te sens stable."
     },
     "light": {
       "title": "Manifestations légères de TOC",
-      "text": "Il peut vous arriver d’avoir des pensées répétitives ou l’envie de vérifier quelque chose, surtout en période de stress. Ces manifestations ne sont pas constantes et ne perturbent généralement pas votre rythme de vie. Vous réussissez à garder le contrôle sur ces impulsions et à gérer le quotidien. Si certaines pensées ou actions commencent à vous inquiéter, des techniques simples d’autorégulation peuvent vous aider à préserver votre équilibre émotionnel."
+      "text": "Il peut t’arriver d’avoir des pensées répétitives ou l’envie de vérifier quelque chose, surtout en période de stress. Ces manifestations ne sont pas constantes et ne perturbent généralement pas ton rythme de vie. Tu réussis à garder le contrôle sur ces impulsions et à gérer le quotidien. Si certaines pensées ou actions commencent à t’inquiéter, des techniques simples d’autorégulation peuvent t’aider à préserver ton équilibre émotionnel."
     },
     "severe": {
       "title": "Manifestations modérées de TOC",
-      "text": "Vous pouvez faire face à des pensées insistantes ou à des rituels qui diminuent l’anxiété, mais qui, parfois, limitent votre liberté d’action ou prennent un temps notable. Le besoin d’ordre, de contrôle ou de rituels spécifiques peut créer de la tension, surtout lorsque les circonstances empêchent de suivre vos règles habituelles. Vous parvenez parfois à faire face seul, mais un soutien ponctuel d’un professionnel peut aider à alléger la charge et à gagner en souplesse."
+      "text": "Tu peux faire face à des pensées insistantes ou à des rituels qui diminuent l’anxiété, mais qui, parfois, limitent ta liberté d’action ou prennent un temps notable. Le besoin d’ordre, de contrôle ou de rituels spécifiques peut créer de la tension, surtout lorsque les circonstances empêchent de suivre tes règles habituelles. Tu parviens parfois à y faire face par toi-même, mais un soutien ponctuel d’un professionnel peut aider à alléger la charge et à gagner en souplesse."
     },
     "extreme": {
       "title": "Signes marqués de TOC",
-      "text": "Vos réponses peuvent indiquer que les pensées obsessionnelles et les rituels influencent nettement votre vie quotidienne et votre état émotionnel. Il se peut que vous ressentiez une forte anxiété lorsque vous ne pouvez pas accomplir des actions habituelles, ce qui peut générer un stress important. Dans ce cas, demander une aide professionnelle peut être une étape clé pour améliorer votre bien-être et réduire la tension. Un soutien existe, et vous pouvez y accéder."
+      "text": "Tes réponses peuvent indiquer que les pensées intrusives et les rituels influencent nettement ta vie quotidienne et ton état émotionnel. Il se peut que tu ressentes une forte anxiété lorsque tu ne peux pas accomplir des actions habituelles, ce qui peut générer un stress important. Dans ce cas, demander une aide professionnelle peut être une étape clé pour améliorer ton bien-être et réduire la tension. Un soutien existe vraiment, et tu peux y accéder."
     }
   },
   "description": {
     "text": [
-      "Le trouble obsessionnel-compulsif (TOC) associe des pensées obsessionnelles et des comportements répétitifs accomplis pour réduire l’anxiété.",
-      "Les manifestations du TOC varient : pensées envahissantes occasionnelles, rituels répétitifs, ou encore rituels mentaux qui demandent du temps et de l’attention.",
+      "Le trouble obsessionnel-compulsif (TOC) associe des pensées intrusives et des comportements répétitifs accomplis pour réduire l’anxiété.",
+      "Les manifestations du TOC varient : pensées intrusives occasionnelles, rituels répétitifs, ou encore rituels mentaux qui demandent du temps et de l’attention.",
       "Ce trouble est relativement fréquent. Être attentif à ce que l’on vit et chercher du soutien si nécessaire aide à préserver la qualité de vie et le bien-être émotionnel."
     ]
   }
