@@ -2,15 +2,15 @@
   "steps": [
     "Tenho medo de engordar",
     "Abstenho-me de comer, mesmo quando sinto fome",
-    "Reparo que penso em comida com frequência",
-    "Já tive episódios de compulsão alimentar em que não conseguia controlar-me.",
+    "Reparo que a comida ocupa os meus pensamentos",
+    "Tenho episódios de compulsão alimentar em que não consigo parar",
     "Eu divido a comida no prato em pedaços muito pequenos",
     "Sei bem quantas calorias têm os alimentos que consumo",
     "Abstenho-me de alimentos com hidratos de carbono, como pão, batata ou arroz",
     "Sinto que as pessoas ao meu redor prefeririam que eu comesse mais",
-    "Sinto náuseas depois de comer",
+    "Vomito depois de comer",
     "Após as refeições, sinto uma culpa intensa",
-    "Estou constantemente a pensar em como perder peso",
+    "A ideia de emagrecer não me sai da cabeça",
     "Penso em queimar calorias quando faço exercícios",
     "As pessoas ao meu redor dizem que estou com um peso demasiado baixo",
     "Não consigo deixar de pensar na gordura do meu corpo",
@@ -25,7 +25,7 @@
     "Eu sigo uma dieta",
     "Gosto da sensação de ter o estômago vazio",
     "Depois de comer, tenho um forte impulso de induzir o vómito",
-    "Eu gosto de experimentar novos e deliciosos pratos"
+    "Gosto de experimentar pratos novos, ricos e calóricos"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Seguir uma dieta pode ser tanto um aspeto positivo de um estilo de vida saudável quanto um sinal de perturbações do comportamento alimentar, como anorexia, ortorexia ou bulimia. Dietas rigorosas estão frequentemente associadas a um controlo excessivo da alimentação e à ansiedade relacionada ao peso e à aparência.",
-      "fact": "Estudos mostram que cerca de 50% das pessoas que fazem dieta desenvolvem perturbações do comportamento alimentar. Isso destaca a importância de estar ciente dos riscos associados às dietas e da necessidade de procurar ajuda quando surgem problemas."
+      "fact": "Os estudos associam as dietas rigorosas a um risco acrescido de perturbações do comportamento alimentar. Isso destaca a importância de estar ciente dos riscos associados às dietas e da necessidade de procurar ajuda quando surgem problemas."
     },
     "23": {
       "text": "Para algumas pessoas, a sensação de estômago vazio pode estar associada a sucesso e autocontrolo. Essa condição pode temporariamente reduzir a ansiedade e proporcionar uma sensação de conquista, especialmente se o objetivo estiver relacionado à perda de peso.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Sempre",
+    "usually": "Geralmente",
     "often": "Frequentemente",
+    "sometimes_or_less": "Às vezes, raramente ou nunca",
+    "often_or_always": "Frequentemente ou sempre",
+    "sometimes": "Às vezes",
     "seldom": "Raramente",
     "never": "Nunca"
   },

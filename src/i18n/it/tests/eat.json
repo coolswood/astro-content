@@ -2,22 +2,22 @@
   "steps": [
     "L’idea di ingrassare mi spaventa",
     "Rifiuto il cibo anche quando ho fame",
-    "Noto di pensare spesso al cibo",
-    "Ho avuto episodi di abbuffate in cui non riuscivo a controllarmi",
+    "Noto che il cibo occupa i miei pensieri",
+    "Ho abbuffate in cui non riesco a fermarmi",
     "Divido il cibo nel piatto in pezzi molto piccoli",
     "So esattamente quante calorie ci sono nei cibi che mangio",
     "Evito i carboidrati, come ad esempio pane, patate o riso",
     "Sento che gli altri preferirebbero che io mangiassi di più",
-    "Dopo aver mangiato provo nausea",
+    "Dopo aver mangiato vomito",
     "Dopo i pasti mi assale un senso di colpa",
-    "Penso costantemente a come potrei dimagrire",
+    "Il pensiero di dimagrire mi assilla",
     "Quando faccio sport, penso alle calorie che sto consumando",
-    "Le persone intorno a me dicono che sono troppo sottile",
+    "Le persone intorno a me dicono che peso troppo poco",
     "Non riesco a smettere di pensare al grasso nel mio corpo",
     "I miei pasti durano più a lungo rispetto a quelli degli altri",
     "Cerco di non mangiare prodotti che contengono zucchero",
     "Scelgo prodotti con l’etichetta «dietetici»",
-    "Sento che il cibo controlli troppo la mia vita",
+    "Sento che il cibo controlla troppo la mia vita",
     "Per quanto riguarda il cibo, sento di avere un buon controllo",
     "Sento che le persone intorno a me mi spingono a mangiare",
     "Il pensiero del cibo occupa troppo spazio nella mia vita",
@@ -25,7 +25,7 @@
     "Seguo una dieta",
     "Mi piace la sensazione di vuoto nello stomaco",
     "Dopo i pasti sento un forte impulso di indurre il vomito",
-    "Provo piacere quando assaggio piatti nuovi e gustosi"
+    "Mi piace assaggiare piatti nuovi, ricchi e calorici"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "L’aderenza a una dieta può essere un aspetto salutare di uno stile di vita equilibrato, ma anche un segnale di disturbi del comportamento alimentare, quali anoressia, ortoressia o bulimia. Spesso, i regimi alimentari molto rigidi sono legati a un controllo ossessivo sul cibo e a una costante ansia per il peso e l’immagine corporea.",
-      "fact": "Le ricerche dimostrano che circa il 50% delle persone che seguono una dieta sviluppa disturbi del comportamento alimentare. Ciò sottolinea l’importanza di essere consapevoli dei rischi legati alle diete e della necessità di chiedere aiuto in caso di problemi."
+      "fact": "Le ricerche associano le diete rigide a un maggiore rischio di disturbi del comportamento alimentare. Ciò sottolinea l’importanza di essere consapevoli dei rischi legati alle diete e della necessità di chiedere aiuto in caso di problemi."
     },
     "23": {
       "text": "Per alcune persone, la sensazione di vuoto nello stomaco può essere associata al successo e all’autocontrollo. Questo stato può ridurre temporaneamente l’ansia e dare un senso di realizzazione, specialmente se l’obiettivo è legato alla perdita di peso.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Sempre",
+    "usually": "Di solito",
     "often": "Spesso",
+    "sometimes_or_less": "A volte, raramente o mai",
+    "often_or_always": "Spesso o sempre",
+    "sometimes": "A volte",
     "seldom": "Raramente",
     "never": "Mai"
   },

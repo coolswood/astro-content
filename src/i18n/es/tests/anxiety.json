@@ -3,20 +3,20 @@
     "Siento más ansiedad y nerviosismo de lo habitual",
     "Siento miedo sin una razón aparente",
     "Me desestabilizo con facilidad o entro en pánico",
-    "Me cuesta concentrarme y recuperar el control",
+    "Me cuesta recomponerme y recuperar el control",
     "Tengo una sensación de seguridad y tranquilidad respecto a mi futuro",
     "Noto temblores en las manos y en las piernas",
-    "Suelo tener dolores de cabeza, de cuello o de espalda",
+    "Tengo dolores de cabeza, de cuello o de espalda",
     "Siento cansancio y me fatigo con facilidad",
     "Normalmente siento calma y una sensación de equilibrio interno",
-    "A veces siento que el corazón me late acelerado",
-    "Suelo tener episodios de mareos",
-    "A veces tengo la sensación de que podría desmayarme",
+    "Siento que el corazón me late acelerado",
+    "Tengo mareos",
+    "Tengo la sensación de que podría desmayarme",
     "Respiro de forma fácil y fluida",
     "Siento hormigueo o entumecimiento en los dedos de las manos y los pies",
-    "Suelo tener dolores de estómago y problemas digestivos",
+    "Tengo dolores de estómago y problemas digestivos",
     "Tengo ganas frecuentes de orinar",
-    "Siento las manos secas",
+    "Tengo las manos calientes y secas",
     "Siento que la cara me «arde» y se me pone roja",
     "Me duermo fácilmente y duermo bien",
     "Sufro de pesadillas durante la noche"
@@ -83,7 +83,7 @@
       "fact": "Las investigaciones muestran que las ganas frecuentes de orinar pueden presentarse en un porcentaje significativo de personas con trastornos de ansiedad. Es importante comentar estos síntomas con un médico para descartar otras posibles causas médicas y recibir el tratamiento adecuado para la ansiedad."
     },
     "16": {
-      "text": "El estrés constante puede afectar negativamente las funciones de barrera de la piel y favorecer la pérdida de humedad, haciendo que la piel esté seca y sea menos resistente a los estímulos externos. Este fenómeno es objeto de estudio de la psicodermatología, que analiza la influencia del estado mental en la piel."
+      "text": "Con la ansiedad, las palmas suelen sudar y enfriarse: es la forma en que el cuerpo reacciona al estrés. Por eso, tener las manos calientes y secas se considera aquí una señal de calma."
     },
     "17": {
       "text": "El enrojecimiento de la cara puede ser causado por trastornos de ansiedad y el estrés, que estimula la liberación de adrenalina. Esta hormona dilata los vasos sanguíneos y aumenta el flujo sanguíneo hacia la piel del rostro, lo que provoca su enrojecimiento.",
@@ -98,10 +98,10 @@
     }
   },
   "variants": {
-    "always": "Siempre",
+    "always": "Casi siempre",
     "often": "A menudo",
-    "seldom": "Rara vez",
-    "never": "Nunca"
+    "seldom": "A veces",
+    "never": "Nunca o rara vez"
   },
   "range": {
     "normal": "Estado normal",
@@ -129,7 +129,7 @@
   },
   "description": {
     "text": [
-      "Este test de autoevaluación de la ansiedad, desarrollado en la Universidad de Duke bajo la dirección de William Zung, ayuda a evaluar la presencia de síntomas de ansiedad, incluyendo la preocupación, las reacciones de pánico y la tensión. La escala ZARS (Zung Anxiety Rating Scale) permite comprender mejor cómo la ansiedad afecta tu vida cotidiana y tu estado emocional."
+      "Este test de autoevaluación de la ansiedad, desarrollado en la Universidad de Duke bajo la dirección de William Zung, ayuda a evaluar la presencia de síntomas de ansiedad, incluyendo la preocupación, las reacciones de pánico y la tensión. La escala SAS (Zung Self-Rating Anxiety Scale) permite comprender mejor cómo la ansiedad afecta tu vida cotidiana y tu estado emocional."
     ]
   }
 }

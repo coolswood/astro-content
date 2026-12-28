@@ -2,15 +2,15 @@
   "steps": [
     "Saya takut memikirkan kemungkinan berat badan saya bertambah",
     "Saya menahan diri untuk tidak makan meskipun sedang lapar",
-    "Saya sering mendapati diri memikirkan makanan",
-    "Saya pernah mengalami episode makan berlebihan saat saya tidak mampu mengendalikan diri",
+    "Saya menyadari pikiran saya dipenuhi soal makanan",
+    "Saya mengalami episode makan berlebihan saat saya tidak bisa berhenti",
     "Saya membagi makanan di piring menjadi potongan-potongan yang sangat kecil",
     "Saya tahu dengan baik berapa kalori dalam makanan yang saya makan",
     "Saya menghindari makanan yang mengandung karbohidrat, misalnya roti, kentang, atau nasi",
     "Saya merasa orang lain lebih suka jika saya makan lebih banyak",
-    "Setelah makan, saya merasa mual",
+    "Saya muntah setelah makan",
     "Setelah makan, saya merasa bersalah",
-    "Saya terus memikirkan cara untuk menurunkan berat badan",
+    "Pikiran saya dipenuhi keinginan untuk menjadi lebih kurus",
     "Saat berolahraga, saya memikirkan berapa banyak kalori yang terbakar",
     "Orang-orang di sekitar saya mengatakan saya terlalu kurus",
     "Saya terpaku pada pikiran tentang lemak di tubuh saya",
@@ -25,7 +25,7 @@
     "Saya sedang menjalani diet",
     "Saya menyukai sensasi perut kosong",
     "Setelah makan, saya mendapat dorongan yang kuat untuk memuntahkan makanan",
-    "Saya menikmati mencoba hidangan baru yang enak"
+    "Saya senang mencoba makanan baru yang berlemak dan tinggi kalori"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Menjalani diet bisa menjadi bagian dari gaya hidup sehat, tetapi juga dapat menjadi tanda gangguan makan seperti anoreksia, ortoreksia, atau bulimia. Diet yang sangat ketat sering berkaitan dengan kontrol berlebihan terhadap makan dan kecemasan tentang berat badan serta penampilan.",
-      "fact": "Sejumlah penelitian menunjukkan bahwa sekitar 50% orang yang menjalani diet mengalami gangguan makan. Ini menegaskan pentingnya memahami risikonya dan mencari bantuan bila muncul masalah."
+      "fact": "Penelitian mengaitkan diet ketat dengan risiko gangguan makan yang lebih tinggi. Ini menegaskan pentingnya memahami risikonya dan mencari bantuan bila muncul masalah."
     },
     "23": {
       "text": "Bagi sebagian orang, sensasi perut kosong dapat terasa seperti tanda keberhasilan dan kontrol diri. Kondisi ini bisa menurunkan kecemasan untuk sementara dan memberi rasa “pencapaian”, terutama bila tujuannya terkait penurunan berat badan.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Selalu",
+    "usually": "Biasanya",
     "often": "Sering",
+    "sometimes_or_less": "Kadang-kadang, jarang, atau tidak pernah",
+    "often_or_always": "Sering atau selalu",
+    "sometimes": "Kadang-kadang",
     "seldom": "Jarang",
     "never": "Tidak pernah"
   },
@@ -152,7 +156,7 @@
   },
   "description": {
     "text": [
-      "Tes ini didasarkan pada Eating Attitudes Test (EAT-26), yang dikembangkan di Clark Institute of Psychiatry (Toronto) dan secara luas digunakan oleh para spesialis di seluruh dunia untuk menilai perilaku makan. Tes ini membantu mengidentifikasi kemungkinan kesulitan terkait anoreksia, bulimia, pola makan restriktif, dan binge eating."
+      "Tes ini didasarkan pada Eating Attitudes Test (EAT-26), yang dikembangkan di Clarke Institute of Psychiatry (Toronto) dan secara luas digunakan oleh para spesialis di seluruh dunia untuk menilai perilaku makan. Tes ini membantu mengidentifikasi kemungkinan kesulitan terkait anoreksia, bulimia, pola makan restriktif, dan binge eating."
     ]
   }
 }

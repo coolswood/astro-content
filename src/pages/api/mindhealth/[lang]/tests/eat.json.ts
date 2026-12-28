@@ -30,32 +30,34 @@ export const GET: APIRoute = async ({ params }) => {
       ),
     );
 
+    // Ключ EAT-26: всегда 3, обычно 2, часто 1, иногда/редко/никогда 0;
+    // последний вопрос обратный: иногда 1, редко 2, никогда 3, остальные 0.
+    // Ответы с 0 баллов объединены: приложение подсвечивает выбор по баллу,
+    // и при одинаковых баллах выделялось бы сразу несколько кнопок.
     const options = [
-      data.variants.always,
-      data.variants.often,
-      data.variants.seldom,
-      data.variants.never,
+      { t: data.variants.always, s: 3 },
+      { t: data.variants.usually, s: 2 },
+      { t: data.variants.often, s: 1 },
+      { t: data.variants.sometimes_or_less, s: 0 },
+    ];
+    const reversedOptions = [
+      { t: data.variants.often_or_always, s: 0 },
+      { t: data.variants.sometimes, s: 1 },
+      { t: data.variants.seldom, s: 2 },
+      { t: data.variants.never, s: 3 },
     ];
 
     const output = {
       title: constants.eat,
       steps: data.steps.map((key: string, i: number) => ({
         g: key,
-        v: options.map((text: any, id: number) => ({
-          t: text,
-          s: data.steps.length - 1 === i ? id : 3 - id,
-        })),
+        v: data.steps.length - 1 === i ? reversedOptions : options,
       })),
       result: [
         {
           text: data.result.low.text,
           title: data.result.low.title,
-          rangeBefore: 30,
-        },
-        {
-          text: data.result.middle.text,
-          title: data.result.middle.title,
-          rangeBefore: 45,
+          rangeBefore: 19,
         },
         {
           text: data.result.high.text,

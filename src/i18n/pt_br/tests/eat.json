@@ -2,15 +2,15 @@
   "steps": [
     "A ideia de ganhar peso me apavora",
     "Deixo de comer mesmo quando sinto fome",
-    "Percebo que penso em comida com frequência",
-    "Já tive episódios de compulsão alimentar em que não conseguia me controlar",
+    "Percebo que a comida ocupa meus pensamentos",
+    "Tenho episódios de compulsão alimentar em que não consigo parar",
     "Divido a comida no prato em pedaços bem pequenos",
     "Sei exatamente a quantidade de calorias dos alimentos que consumo",
     "Evito alimentos com carboidratos, como pães, batata ou arroz",
     "Sinto que as pessoas ao meu redor gostariam que eu comesse mais",
-    "Sinto náuseas após as refeições",
+    "Vomito depois de comer",
     "Sinto muita culpa depois de comer",
-    "Penso constantemente em como eu poderia emagrecer",
+    "A ideia de emagrecer não sai da minha cabeça",
     "Quando pratico exercícios, fico pensando no gasto calórico",
     "As pessoas dizem que meu peso está baixo demais",
     "Não consigo parar de pensar na gordura do meu corpo",
@@ -25,7 +25,7 @@
     "Sigo uma dieta",
     "Gosto da sensação de estar com o estômago vazio",
     "Sinto um forte impulso de provocar vômito após comer",
-    "Sinto prazer ao experimentar pratos novos e saborosos"
+    "Gosto de experimentar pratos novos, pesados e calóricos"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Seguir uma dieta pode ser tanto um aspecto positivo de um estilo de vida saudável quanto um sinal de transtornos alimentares, como anorexia, ortorexia ou bulimia. Dietas rígidas costumam estar associadas ao controle excessivo sobre a comida e à ansiedade em relação ao peso e à aparência.",
-      "fact": "Pesquisas mostram que cerca de 50% das pessoas que fazem dieta desenvolvem transtornos alimentares. Isso destaca a importância de estar ciente dos riscos associados às dietas e da necessidade de procurar ajuda se surgirem problemas."
+      "fact": "Pesquisas associam dietas rígidas a um risco maior de transtornos alimentares. Isso destaca a importância de estar ciente dos riscos associados às dietas e da necessidade de procurar ajuda se surgirem problemas."
     },
     "23": {
       "text": "Para algumas pessoas, a sensação de estômago vazio pode estar associada ao sucesso e ao autocontrole. Esse estado pode reduzir temporariamente a ansiedade e dar uma sensação de dever cumprido, especialmente se o objetivo estiver ligado à perda de peso.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Sempre",
+    "usually": "Geralmente",
     "often": "Frequentemente",
+    "sometimes_or_less": "Às vezes, raramente ou nunca",
+    "often_or_always": "Frequentemente ou sempre",
+    "sometimes": "Às vezes",
     "seldom": "Raramente",
     "never": "Nunca"
   },

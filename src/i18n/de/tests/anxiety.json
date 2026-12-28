@@ -9,14 +9,14 @@
     "Ich leide unter Kopf-, Nacken- oder Rückenschmerzen",
     "Ich fühle mich erschöpft und ermüde schnell",
     "Normalerweise fühle ich mich ruhig und innerlich gefasst",
-    "Ich habe manchmal das Gefühl von Herzrasen",
-    "Mir wird gelegentlich schwindelig",
-    "Ich habe manchmal das Gefühl, ohnmächtig zu werden",
+    "Ich habe Herzrasen",
+    "Mir ist schwindelig",
+    "Ich habe das Gefühl, ohnmächtig zu werden",
     "Ich atme leicht und frei",
     "Ich spüre ein Taubheitsgefühl oder Kribbeln in den Fingern und Zehen",
     "Ich habe Magenbeschwerden oder Verdauungsprobleme",
     "Ich habe häufig einen verstärkten Harndrang",
-    "Ich habe trockene Hände",
+    "Meine Hände sind warm und trocken",
     "Mein Gesicht „glüht“ und rötet sich",
     "Ich kann leicht einschlafen und wache morgens erholt auf",
     "Ich leide unter Albträumen"
@@ -83,7 +83,7 @@
       "fact": "Untersuchungen zeigen, dass häufiger Harndrang bei einem erheblichen Prozentsatz der Menschen mit Angststörungen vorkommen kann. Es ist wichtig, diese Symptome mit einem Arzt zu besprechen, um andere medizinische Ursachen auszuschließen und die Angst angemessen zu behandeln."
     },
     "16": {
-      "text": "Dauerhafter Stress kann die Barrierefunktion der Haut negativ beeinflussen und zu Feuchtigkeitsverlust führen, wodurch die Haut trocken und weniger widerstandsfähig gegen äußere Reize wird. Dieses Phänomen wird im Bereich der Psychodermatologie untersucht, die den Einfluss des psychischen Zustands auf die Haut erforscht."
+      "text": "Bei Angst werden die Handflächen oft feucht und kalt – so reagiert der Körper auf Stress. Deshalb gelten warme, trockene Hände hier als Zeichen von Ruhe."
     },
     "17": {
       "text": "Ein Erröten des Gesichts kann durch Angststörungen und Stress ausgelöst werden, der die Ausschüttung von Adrenalin stimuliert. Dieses Hormon weitet die Blutgefäße und verstärkt den Blutfluss zur Gesichtshaut, was zur Rötung führt.",
@@ -98,10 +98,10 @@
     }
   },
   "variants": {
-    "always": "Immer",
+    "always": "Fast immer",
     "often": "Häufig",
-    "seldom": "Selten",
-    "never": "Nie"
+    "seldom": "Manchmal",
+    "never": "Nie oder selten"
   },
   "range": {
     "normal": "Normaler Zustand",
@@ -129,7 +129,7 @@
   },
   "description": {
     "text": [
-      "Dieser Test zur Selbsteinschätzung der Angst, der an der Duke University unter der Leitung von William Zung entwickelt wurde, hilft dabei, das Ausmaß von Angsterscheinungen wie Unruhe, Panikreaktionen und Anspannung zu bewerten. Die ZARS-Skala (Zung Anxiety Rating Scale) ermöglicht ein besseres Verständnis dafür, wie sehr die Angst dein tägliches Leben und deinen emotionalen Zustand beeinflusst."
+      "Dieser Test zur Selbsteinschätzung der Angst, der an der Duke University unter der Leitung von William Zung entwickelt wurde, hilft dabei, das Ausmaß von Angsterscheinungen wie Unruhe, Panikreaktionen und Anspannung zu bewerten. Die SAS-Skala (Zung Self-Rating Anxiety Scale) ermöglicht ein besseres Verständnis dafür, wie sehr die Angst dein tägliches Leben und deinen emotionalen Zustand beeinflusst."
     ]
   }
 }

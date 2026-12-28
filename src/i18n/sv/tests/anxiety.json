@@ -5,18 +5,18 @@
     "Jag blir lätt upprörd eller får panik",
     "Det är svårt för mig att samla mig och ta kontroll över mig själv",
     "Jag har en känsla av trygghet och lugn inför framtiden",
-    "Mina händer och fötter darrar och skakar",
+    "Mina händer och ben darrar och skakar",
     "Jag har huvudvärk, smärtor i nacken och ryggen",
     "Jag känner mig matt och blir snabbt trött",
     "Vanligtvis känner jag mig lugn och inombords samlad",
     "Jag upplever hjärtklappning",
     "Jag får yrselattacker",
-    "Jag har ibland en känsla av att jag kan förlora medvetandet",
+    "Jag har en känsla av att jag kan svimma",
     "Jag andas lätt och fritt",
     "Jag känner domningar eller stickningar i fingrar och tår",
     "Jag har magsmärtor och matsmältningsproblem",
     "Jag har frekventa behov att urinera",
-    "Jag känner att mina händer är torra",
+    "Mina händer är varma och torra",
     "Mitt ansikte ”bränner” och rodnar",
     "Jag somnar lätt och vaknar utvilad på morgonen",
     "Jag plågas av mardrömmar"
@@ -83,7 +83,7 @@
       "fact": "Forskning visar att frekvent urinering kan förekomma hos en betydande andel av personerna som lider av ångeststörningar. Det är viktigt att diskutera dessa symptom med en läkare för att utesluta andra möjliga medicinska orsaker och få lämplig behandling för ångest."
     },
     "16": {
-      "text": "Konstant stress kan negativt påverka hudens barriärfunktioner och bidra till fuktförlust, vilket gör huden torr och mindre motståndskraftig mot externa irritationer. Detta fenomen kallas psykodermatologi, som studerar effekten av psykiskt tillstånd på huden."
+      "text": "Vid ångest blir handflatorna ofta svettiga och kalla – så reagerar kroppen på stress. Därför räknas varma och torra händer här som ett tecken på lugn."
     },
     "17": {
       "text": "Rodnad i ansiktet kan orsakas av ångeststörningar och stress, som stimulerar frisättningen av adrenalin. Detta hormon vidgar blodkärlen och ökar blodflödet till ansiktshuden, vilket leder till dess rodnad.",
@@ -98,10 +98,10 @@
     }
   },
   "variants": {
-    "always": "Alltid",
+    "always": "Nästan alltid",
     "often": "Ofta",
-    "seldom": "Sällan",
-    "never": "Aldrig"
+    "seldom": "Ibland",
+    "never": "Aldrig eller sällan"
   },
   "range": {
     "normal": "Normalt tillstånd",
@@ -129,7 +129,7 @@
   },
   "description": {
     "text": [
-      "Detta test för självbedömning av ångest, utvecklat vid Duke University under ledning av William Zung, hjälper till att bedöma nivån av ångestsymtom, inklusive oro, panikreaktioner och spänning. ZARS-skalan (Zung Anxiety Rating Scale) hjälper dig att bättre förstå hur ångesten påverkar din vardag och ditt emotionella tillstånd."
+      "Detta test för självbedömning av ångest, utvecklat vid Duke University under ledning av William Zung, hjälper till att bedöma nivån av ångestsymtom, inklusive oro, panikreaktioner och spänning. SAS-skalan (Zung Self-Rating Anxiety Scale) hjälper dig att bättre förstå hur ångesten påverkar din vardag och ditt emotionella tillstånd."
     ]
   }
 }

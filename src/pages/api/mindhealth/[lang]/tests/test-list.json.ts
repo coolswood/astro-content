@@ -110,15 +110,15 @@ export const GET: APIRoute = async ({ params }) => {
           title: constants.bdi,
           color: '#9181FF',
           levels: {
-            13: {
+            9: {
               title: bdi.result.normal.title,
               color: '#73F2BD',
             },
-            24: {
+            18: {
               title: bdi.result.mild.title,
               color: '#11D88E',
             },
-            40: {
+            29: {
               title: bdi.result.moderate.title,
               color: '#F2A873',
             },
@@ -133,15 +133,15 @@ export const GET: APIRoute = async ({ params }) => {
           title: constants.anxiety,
           color: '#00BEFB',
           levels: {
-            44: {
+            35: {
               title: anxiety.result.normal.title,
               color: '#73F2BD',
             },
-            59: {
+            47: {
               title: anxiety.result.light.title,
               color: '#11D88E',
             },
-            74: {
+            59: {
               title: anxiety.result.severe.title,
               color: '#F2A873',
             },
@@ -156,13 +156,9 @@ export const GET: APIRoute = async ({ params }) => {
           title: constants.eat,
           color: '#FDDB66',
           levels: {
-            30: {
+            19: {
               title: eat.result.low.title,
               color: '#73F2BD',
-            },
-            45: {
-              title: eat.result.middle.title,
-              color: '#F2A873',
             },
             78: {
               title: eat.result.high.title,
@@ -179,7 +175,7 @@ export const GET: APIRoute = async ({ params }) => {
               title: sdvg.result.low.title,
               color: '#73F2BD',
             },
-            45: {
+            39: {
               title: sdvg.result.middle.title,
               color: '#F2A873',
             },
@@ -244,11 +240,11 @@ export const GET: APIRoute = async ({ params }) => {
           title: constants.burnout,
           color: '#90AEE9',
           levels: {
-            32: {
+            46: {
               title: burnout.result.low.title,
               color: '#73F2BD',
             },
-            63: {
+            59: {
               title: burnout.result.middle.title,
               color: '#F2A873',
             },
@@ -271,7 +267,7 @@ export const GET: APIRoute = async ({ params }) => {
               title: okr.result.light.title,
               color: '#11D88E',
             },
-            31: {
+            23: {
               title: okr.result.severe.title,
               color: '#F2A873',
             },
@@ -309,7 +305,7 @@ export const GET: APIRoute = async ({ params }) => {
           title: constants.bipolar,
           color: '#9B9B9B',
           levels: {
-            5: {
+            6: {
               title: bipolar.result.normal.title,
               color: '#73F2BD',
             },
@@ -332,7 +328,7 @@ export const GET: APIRoute = async ({ params }) => {
               title: sociophobia.result.normal.title,
               color: '#73F2BD',
             },
-            90: {
+            66: {
               title: sociophobia.result.mild.title,
               color: '#F2A873',
             },

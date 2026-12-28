@@ -2,17 +2,17 @@
   "steps": [
     "Děsí mě představa, že přiberu",
     "Odmítám jídlo, i když mám hlad",
-    "Všímám si, že často myslím na jídlo",
-    "Stávaly se mi záchvaty přejídání, během kterých se mi nedařilo udržet kontrolu nad sebou.",
+    "Všímám si, že se mé myšlenky točí kolem jídla",
+    "Mívám záchvaty přejídání, kdy nedokážu přestat",
     "Dělím si jídlo na talíři na velmi malé kousky",
     "Dobře vím, kolik kalorií má jídlo, které jím",
     "Vyhýbám se potravinám s sacharidy, například chlebu, bramborám nebo rýži",
     "Mám pocit, že ostatní by raději viděli, jak jím více",
-    "Po jídle cítím nevolnost",
+    "Po jídle zvracím",
     "Po jídle mě pohlcuje pocit viny",
-    "Neustále přemýšlím o tom, jak zhubnout",
+    "Zaměstnává mě myšlenka na to, jak zhubnout",
     "Když cvičím, přemýšlím o tom, kolik kalorií tím spálím",
-    "Okolí mi říká, že mám příliš hubenou postavu",
+    "Okolí mi říká, že mám příliš nízkou váhu",
     "Nemohu se zbavit myšlenek na tuk v mém těle",
     "Jím déle než ostatní lidé",
     "Snažím se nejíst potraviny s cukrem",
@@ -25,7 +25,7 @@
     "Dodržuji dietu",
     "Líbí se mi pocit prázdnoty v žaludku",
     "Po jídle mám silné nutkání vyvolat zvracení",
-    "Mám radost, když ochutnávám nová a chutná jídla"
+    "Baví mě ochutnávat nová, vydatná a kalorická jídla"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Dodržování diety může být jak pozitivním aspektem zdravého životního stylu, tak příznakem poruch příjmu potravy, jako je anorexie, ortorexie nebo bulimie. Přísné diety jsou často spojovány s nadměrnou kontrolou jídla a úzkostí ohledně váhy a vzhledu.",
-      "fact": "Výzkumy ukazují, že přibližně 50 % lidí, kteří dodržují diety, rozvíjí poruchy příjmu potravy. To podtrhuje důležitost uvědomění si rizik spojených s dietami a potřebu vyhledat pomoc při výskytu problémů."
+      "fact": "Výzkumy spojují přísné diety s vyšším rizikem poruch příjmu potravy. To podtrhuje důležitost uvědomění si rizik spojených s dietami a potřebu vyhledat pomoc při výskytu problémů."
     },
     "23": {
       "text": "Pro některé lidi může být pocit prázdného žaludku spojován s úspěchem a sebekontrolou. Tento stav může dočasně snižovat úzkost a přinášet pocit dosažení cíle, zejména pokud je tento cíl spojen se snižováním hmotnosti.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Vždy",
+    "usually": "Obvykle",
     "often": "Často",
+    "sometimes_or_less": "Někdy, zřídka nebo nikdy",
+    "often_or_always": "Často nebo vždy",
+    "sometimes": "Někdy",
     "seldom": "Zřídka",
     "never": "Nikdy"
   },
@@ -152,7 +156,7 @@
   },
   "description": {
     "text": [
-      "Tento test vychází z Eating Attitudes Test (EAT-26), který vyvinul Clarke Institute of Psychiatry (Toronto) a který odborníci po celém světě široce využívají k hodnocení stravovacího chování. Pomáhá odhalit možné potíže spojené s anorexií, bulimií, omezujícím a kompulzivním přejídáním."
+      "Tento test vychází z Eating Attitudes Test (EAT-26), který vyvinul Clarke Institute of Psychiatry (Toronto) a který odborníci po celém světě široce využívají k hodnocení stravovacího chování. Pomáhá odhalit možné potíže spojené s anorexií, bulimií, omezováním v jídle a kompulzivním přejídáním."
     ]
   }
 }

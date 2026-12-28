@@ -2,15 +2,15 @@
   "steps": [
     "The thought of gaining weight scares me",
     "I refuse to eat, even when I’m hungry",
-    "I notice that I think about food often",
-    "I’ve had binge eating episodes where I couldn’t control myself",
+    "I find my mind is taken up with food",
+    "I have eating binges where I feel I can’t stop",
     "I cut my food into very small pieces",
     "I know exactly how many calories are in the food I eat",
     "I avoid carbs, such as bread, potatoes, or rice",
     "I feel like others would prefer me to eat more",
-    "I feel nauseous after eating",
+    "I vomit after eating",
     "I feel overwhelmed by guilt after eating",
-    "I constantly think about how to lose weight",
+    "I’m preoccupied with wanting to be thinner",
     "When I exercise, I think about calorie expenditure",
     "People around me say that I’m too thin",
     "I can’t stop thinking about the fat on my body",
@@ -25,7 +25,7 @@
     "I stick to a diet",
     "I like the feeling of an empty stomach",
     "After eating, I feel a strong urge to vomit",
-    "I enjoy trying new and delicious foods"
+    "I enjoy trying new rich, high-calorie foods"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Following a diet can be both a positive aspect of a healthy lifestyle and a sign of eating disorders like anorexia, orthorexia, or bulimia. Strict diets are often associated with excessive food control and anxiety regarding weight and appearance.",
-      "fact": "Research shows that about 50% of people who diet develop eating disorders. This highlights the importance of being aware of the risks associated with dieting and the need to seek help if problems arise."
+      "fact": "Research links strict dieting to a higher risk of eating disorders. This highlights the importance of being aware of the risks associated with dieting and the need to seek help if problems arise."
     },
     "23": {
       "text": "For some people, the feeling of an empty stomach can be associated with success and self-control. This state can temporarily reduce anxiety and provide a sense of achievement, especially if the goal is related to weight loss.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Always",
+    "usually": "Usually",
     "often": "Often",
+    "sometimes_or_less": "Sometimes, rarely, or never",
+    "often_or_always": "Often or always",
+    "sometimes": "Sometimes",
     "seldom": "Rarely",
     "never": "Never"
   },
