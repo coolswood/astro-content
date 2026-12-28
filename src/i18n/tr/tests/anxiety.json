@@ -2,13 +2,13 @@
   "steps": [
     "Kendimi her zamankinden daha gergin ve kaygılı hissediyorum",
     "Açık bir neden olmadan korku duyuyorum",
-    "Kolayca dengem bozuluyor ya da paniğe kapılıyorum",
+    "Kolayca huzursuzlanıyor ya da paniğe kapılıyorum",
     "Kendimi toparlayıp kontrol altına almakta zorlanıyorum",
     "İçimde geleceğimle ilgili bir güvenlik ve huzur hissi var",
-    "Ellerimde ve ayaklarımda titreme fark ediyorum",
+    "Ellerimde ve bacaklarımda titreme fark ediyorum",
     "Baş, boyun ve sırt ağrıları yaşıyorum",
     "Kendimi bitkin hissediyorum ve çabuk yoruluyorum",
-    "Genellikle kendimi sakin ve zihnen toparlanmış hissederim",
+    "Genellikle kendimi sakin ve dengeli hissederim",
     "Kalp atışlarımın hızlandığını hissediyorum",
     "Baş dönmeleri yaşıyorum",
     "Bayılacağım gibi bir his oluyor",
@@ -16,7 +16,7 @@
     "El ve ayak parmaklarımda uyuşma ya da karıncalanma hissediyorum",
     "Mide ağrıları ve sindirim sorunları yaşıyorum",
     "Sık idrara çıkma ihtiyacı hissediyorum",
-    "Avuçlarımın kuru olduğunu hissediyorum",
+    "Ellerim sıcak ve kuru",
     "Yüzüm yanıyormuş gibi oluyor ve kızarıyor",
     "Kolayca uykuya dalıyorum ve uykumu iyi alıyorum",
     "Gece kâbusları beni rahatsız ediyor"
@@ -83,7 +83,7 @@
       "fact": "Araştırmalar, kaygı bozukluğu olan kişilerin önemli bir bölümünde sık idrara çıkmaya rastlandığını gösteriyor. Bu belirtileri bir hekimle görüşmek, olabilecek diğer tıbbi nedenleri dışlamak ve kaygıya uygun tedaviyi almak için önemlidir."
     },
     "16": {
-      "text": "Süregiden stres, cilt bariyerini zayıflatıp nem kaybını artırabilir; cildi dış etkenlere karşı daha hassas kılar. Psikodermatoloji bu etkileşimi inceler."
+      "text": "Kaygı sırasında avuç içleri çoğu zaman terler ve soğur; beden strese böyle tepki verir. Bu yüzden sıcak ve kuru eller burada sakinlik belirtisi sayılır."
     },
     "17": {
       "text": "Yüz kızarması, stres ve kaygı sırasında salınan adrenalinle ilişkili olabilir. Adrenalin, damarları genişleterek yüzde kan akışını artırır ve kızarıklığa yol açar.",
@@ -98,10 +98,10 @@
     }
   },
   "variants": {
-    "always": "Her zaman",
+    "always": "Neredeyse her zaman",
     "often": "Sık sık",
-    "seldom": "Nadiren",
-    "never": "Asla"
+    "seldom": "Bazen",
+    "never": "Hiçbir zaman veya nadiren"
   },
   "range": {
     "normal": "Normal durum",
@@ -129,7 +129,7 @@
   },
   "description": {
     "text": [
-      "Duke Üniversitesi’nde William Zung liderliğinde geliştirilen bu öz değerlendirme ölçeği, kaygının düzeyini, endişe, panik tepkileri ve gerginlik gibi belirtiler üzerinden anlamaya yardımcı olur. ZARS (Zung Anxiety Rating Scale), kaygının günlük yaşamını ve duygusal durumunu ne ölçüde etkilediğini daha iyi anlamanı sağlar."
+      "Duke Üniversitesi’nde William Zung liderliğinde geliştirilen bu öz değerlendirme ölçeği, kaygının düzeyini, endişe, panik tepkileri ve gerginlik gibi belirtiler üzerinden anlamaya yardımcı olur. SAS (Zung Self-Rating Anxiety Scale), kaygının günlük yaşamını ve duygusal durumunu ne ölçüde etkilediğini daha iyi anlamanı sağlar."
     ]
   }
 }

@@ -16,7 +16,7 @@
     "J’ai une sensation d’engourdissement ou de picotements dans les doigts et les orteils",
     "J’ai des douleurs à l’estomac et des troubles digestifs",
     "J’ai souvent envie d’uriner",
-    "J’ai les mains sèches",
+    "J’ai les mains chaudes et sèches",
     "J’ai le visage qui « brûle » et qui rougit",
     "Je m’endors facilement et je me réveille en pleine forme le matin",
     "Des cauchemars me tourmentent la nuit"
@@ -83,7 +83,7 @@
       "fact": "Les recherches montrent que des envies fréquentes d’uriner peuvent être observées chez une part importante de personnes souffrant de troubles anxieux. Il est important d’en parler avec un médecin afin d’écarter d’autres causes médicales possibles et de recevoir une prise en charge adaptée de l’anxiété."
     },
     "16": {
-      "text": "Un stress chronique peut altérer la fonction barrière de la peau et favoriser la perte d’hydratation, rendant la peau plus sèche et plus sensible aux agressions extérieures. Ce phénomène est étudié par la psychodermatologie, qui s’intéresse à l’impact de l’état psychique sur la peau."
+      "text": "Sous l’effet de l’anxiété, les paumes deviennent souvent moites et froides : c’est la réaction du corps au stress. Des mains chaudes et sèches sont donc considérées ici comme un signe de calme."
     },
     "17": {
       "text": "Les rougeurs du visage peuvent être liées à l’anxiété et au stress, qui stimulent la libération d’adrénaline. Cette hormone dilate les vaisseaux sanguins et augmente l’afflux sanguin vers la peau du visage, provoquant une rougeur.",
@@ -98,10 +98,10 @@
     }
   },
   "variants": {
-    "always": "Toujours",
+    "always": "Presque toujours",
     "often": "Souvent",
-    "seldom": "Rarement",
-    "never": "Jamais"
+    "seldom": "Parfois",
+    "never": "Jamais ou rarement"
   },
   "range": {
     "normal": "État normal",
@@ -129,7 +129,7 @@
   },
   "description": {
     "text": [
-      "Ce test d’auto-évaluation de l’anxiété, développé à l’université Duke sous la direction de William Zung, aide à estimer l’intensité des manifestations anxieuses, notamment l’inquiétude, les réactions de panique et la tension. L’échelle ZARS (Zung Anxiety Rating Scale) permet de mieux comprendre dans quelle mesure l’anxiété influence ta vie quotidienne et ton état émotionnel."
+      "Ce test d’auto-évaluation de l’anxiété, développé à l’université Duke sous la direction de William Zung, aide à estimer l’intensité des manifestations anxieuses, notamment l’inquiétude, les réactions de panique et la tension. L’échelle SAS (Zung Self-Rating Anxiety Scale) permet de mieux comprendre dans quelle mesure l’anxiété influence ta vie quotidienne et ton état émotionnel."
     ]
   }
 }

@@ -2,15 +2,15 @@
   "steps": [
     "L’idée de prendre du poids m’effraie",
     "Je me prive de nourriture même quand j’ai faim",
-    "Je me surprends à penser souvent à la nourriture",
-    "Il m’est arrivé d’avoir des crises d’hyperphagie pendant lesquelles je n’arrivais pas à me contrôler",
+    "Je remarque que la nourriture occupe mes pensées",
+    "J’ai des crises d’hyperphagie pendant lesquelles je n’arrive pas à m’arrêter",
     "Je découpe la nourriture dans mon assiette en tout petits morceaux",
     "Je connais bien le nombre de calories de ce que je mange",
     "J’évite les aliments riches en glucides (par exemple le pain, les pommes de terre, le riz)",
     "J’ai le sentiment que les autres préféreraient que je mange davantage",
-    "Après avoir mangé, j’ai la nausée",
+    "Je vomis après avoir mangé",
     "Après avoir mangé, je ressens une culpabilité très forte",
-    "Je pense sans arrêt à comment maigrir",
+    "L’idée de maigrir me préoccupe",
     "Quand je fais du sport, je pense aux calories que je brûle",
     "Mon entourage me dit que je suis trop maigre",
     "Les pensées sur la graisse dans mon corps ne me lâchent pas",
@@ -25,7 +25,7 @@
     "Je suis au régime",
     "J’aime la sensation d’avoir l’estomac vide",
     "Après avoir mangé, j’ai une forte envie de me faire vomir",
-    "J’éprouve du plaisir à goûter des plats nouveaux et savoureux"
+    "J’aime goûter de nouveaux plats riches et caloriques"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Suivre un régime peut être à la fois un aspect d’un mode de vie sain et un signe de troubles des conduites alimentaires, comme l’anorexie, l’orthorexie ou la boulimie. Les régimes stricts sont souvent associés à un contrôle excessif de l’alimentation et à une anxiété autour du poids et de l’apparence.",
-      "fact": "Les études montrent qu’environ 50 % des personnes au régime développent des troubles des conduites alimentaires. Cela souligne l’importance de connaître les risques liés aux régimes et de demander de l’aide en cas de difficultés."
+      "fact": "Les études associent les régimes stricts à un risque accru de troubles des conduites alimentaires. Cela souligne l’importance de connaître les risques liés aux régimes et de demander de l’aide en cas de difficultés."
     },
     "23": {
       "text": "Pour certaines personnes, la sensation d’estomac vide est associée à la réussite et à la maîtrise de soi. Elle peut réduire temporairement l’anxiété et donner l’impression d’avoir atteint son objectif, surtout lorsque cet objectif est lié à la perte de poids.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Toujours",
+    "usually": "D’habitude",
     "often": "Souvent",
+    "sometimes_or_less": "Parfois, rarement ou jamais",
+    "often_or_always": "Souvent ou toujours",
+    "sometimes": "Parfois",
     "seldom": "Rarement",
     "never": "Jamais"
   },

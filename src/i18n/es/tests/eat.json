@@ -2,15 +2,15 @@
   "steps": [
     "Me asusta la idea de subir de peso",
     "Dejo de comer incluso cuando tengo hambre",
-    "Me doy cuenta de que pienso en la comida con frecuencia",
-    "He tenido episodios de atracones en los que no conseguía controlarme",
+    "Noto que la comida ocupa mis pensamientos",
+    "Tengo atracones en los que siento que no puedo parar",
     "Corto la comida en trozos muy pequeños en el plato",
     "Sé exactamente cuántas calorías tiene la comida que consumo",
     "Evito los alimentos con carbohidratos, como el pan, las papas o el arroz",
     "Siento que los demás preferirían que comiera más",
-    "Siento náuseas después de comer",
+    "Vomito después de comer",
     "Después de comer, me invade un sentimiento de culpa",
-    "Pienso constantemente en cómo perder peso",
+    "Me preocupa la idea de adelgazar",
     "Cuando hago deporte, pienso en el gasto de calorías",
     "La gente a mi alrededor dice que tengo un peso demasiado bajo",
     "No puedo dejar de pensar en la grasa de mi cuerpo",
@@ -25,7 +25,7 @@
     "Sigo una dieta",
     "Me gusta sentir el vacío en el estómago",
     "Después de comer, siento un impulso muy fuerte de provocarme el vómito",
-    "Disfruto probando platos nuevos y sabrosos"
+    "Disfruto probando platos nuevos, contundentes y calóricos"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Seguir una dieta puede ser tanto un aspecto positivo de un estilo de vida saludable como un signo de trastornos de la conducta alimentaria, como la anorexia, la ortorexia o la bulimia. Las dietas estrictas suelen asociarse con un control excesivo de la comida y con la ansiedad por el peso y la apariencia física.",
-      "fact": "Las investigaciones muestran que alrededor del 50 % de las personas que siguen una dieta desarrollan trastornos de la conducta alimentaria. Esto subraya la importancia de ser consciente de los riesgos asociados a las dietas y la necesidad de buscar ayuda cuando surgen problemas."
+      "fact": "Las investigaciones relacionan las dietas estrictas con un mayor riesgo de trastornos de la conducta alimentaria. Esto subraya la importancia de ser consciente de los riesgos asociados a las dietas y la necesidad de buscar ayuda cuando surgen problemas."
     },
     "23": {
       "text": "Para algunas personas, la sensación de tener el estómago vacío puede asociarse con el éxito y el autocontrol. Este estado puede reducir temporalmente la ansiedad y brindar una sensación de logro, especialmente si el objetivo está relacionado con la pérdida de peso.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Siempre",
+    "usually": "Normalmente",
     "often": "A menudo",
+    "sometimes_or_less": "A veces, rara vez o nunca",
+    "often_or_always": "A menudo o siempre",
+    "sometimes": "A veces",
     "seldom": "Rara vez",
     "never": "Nunca"
   },

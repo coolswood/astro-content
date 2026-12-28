@@ -40,7 +40,7 @@ export const GET: APIRoute = async ({ params }) => {
       data.variants.always,
     ];
 
-    const revItems = new Set([0, 1, 2, 4, 10, 15, 16, 17, 19]);
+    const revItems = new Set([1, 2, 4, 7, 10, 15, 16, 17, 19]);
 
     const output = {
       title: constants.acceptance,

@@ -53,7 +53,7 @@ export const GET: APIRoute = async ({ params }) => {
         {
           text: data.result.severe.text,
           title: data.result.severe.title,
-          rangeBefore: 31,
+          rangeBefore: 23,
         },
         {
           text: data.result.extreme.text,

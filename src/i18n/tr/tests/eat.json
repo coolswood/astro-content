@@ -2,15 +2,15 @@
   "steps": [
     "Kilo alabileceğim düşüncesi beni korkutuyor",
     "Aç olsam bile yemekten kaçınıyorum",
-    "Kendimi sık sık yemeği düşünürken yakalıyorum",
-    "Kendimi kontrol edemediğim tıkınırcasına yeme atakları yaşadım",
+    "Zihnimin yemekle meşgul olduğunu fark ediyorum",
+    "Kendimi durduramadığım tıkınırcasına yeme atakları yaşıyorum",
     "Yemeği tabakta çok küçük parçalara ayırıyorum",
     "Yediklerimin kaç kalori olduğunu iyi biliyorum",
     "Karbonhidratlı yiyeceklerden (ör. ekmek, patates ya da pirinç) kaçınıyorum",
     "Çevremdekilerin daha fazla yememi istediğini hissediyorum",
-    "Yemekten sonra midem bulanıyor",
+    "Yemekten sonra kusuyorum",
     "Yedikten sonra yoğun suçluluk hissediyorum",
-    "Sürekli nasıl zayıflayabileceğimi düşünüyorum",
+    "Zayıflama düşüncesi zihnimi meşgul ediyor",
     "Spor yaparken harcanan kalorileri düşünüyorum",
     "Çevremdekiler kilomun çok az olduğunu söylüyor",
     "Vücudumdaki yağ konusunda takıntılıyım",
@@ -25,7 +25,7 @@
     "Diyet yapıyorum",
     "Midemin boş olmasını seviyorum",
     "Yedikten sonra güçlü bir kusma dürtüsü yaşıyorum",
-    "Yeni ve lezzetli yemekleri tatmaktan keyif alıyorum"
+    "Yeni, ağır ve kalorili yemekleri denemekten keyif alıyorum"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Diyet yapmak, sağlıklı yaşamın olumlu bir yönü olabileceği gibi anoreksiya, ortoreksiya ya da bulimi gibi yeme bozukluklarının da belirtisi olabilir. Katı diyetler çoğu zaman yeme karşı aşırı kontrol ve kilo ile dış görünüş kaygısıyla ilişkilidir.",
-      "fact": "Araştırmalar, diyet yapanların yaklaşık %50’sinin yeme bozukluğu geliştirdiğini gösteriyor; bu, diyetlerle ilgili risklerin farkında olmanın ve sorun ortaya çıktığında yardım istemenin önemini vurguluyor."
+      "fact": "Araştırmalar, katı diyetleri daha yüksek yeme bozukluğu riskiyle ilişkilendiriyor. Bu, diyetlerle ilgili risklerin farkında olmanın ve sorun ortaya çıktığında yardım istemenin önemini vurguluyor."
     },
     "23": {
       "text": "Bazı kişiler için boş mide hissi, başarı ve özdenetimle özdeşleşebilir. Bu durum kaygıyı geçici olarak azaltabilir ve özellikle hedef kilo vermekle ilgiliyse amaca ulaşılmış gibi bir duygu verebilir.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Her zaman",
+    "usually": "Genellikle",
     "often": "Sık sık",
+    "sometimes_or_less": "Bazen, nadiren veya asla",
+    "often_or_always": "Sık sık veya her zaman",
+    "sometimes": "Bazen",
     "seldom": "Nadiren",
     "never": "Asla"
   },

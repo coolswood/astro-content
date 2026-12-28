@@ -2,15 +2,15 @@
   "steps": [
     "Der Gedanke, an Gewicht zuzunehmen, macht mir Angst.",
     "Ich verzichte auf Essen, selbst wenn ich Hunger habe.",
-    "Mir fällt auf, dass ich oft an Essen denke.",
-    "Ich hatte Essattacken, bei denen ich mich nicht kontrollieren konnte.",
+    "Ich merke, dass meine Gedanken ums Essen kreisen.",
+    "Ich habe Essanfälle, bei denen ich nicht aufhören kann.",
     "Ich schneide mein Essen auf dem Teller in sehr kleine Stücke.",
     "Ich weiß genau, wie viele Kalorien die Lebensmittel haben, die ich zu mir nehme.",
     "Ich vermeide kohlenhydrathaltige Lebensmittel wie Brot, Kartoffeln oder Reis.",
     "Ich habe das Gefühl, dass andere möchten, dass ich mehr esse.",
-    "Nach dem Essen fühle ich mich übel.",
+    "Nach dem Essen übergebe ich mich.",
     "Nach dem Essen überkommt mich ein Schuldgefühl.",
-    "Ich denke ständig darüber nach, wie ich abnehmen kann.",
+    "Mich beschäftigt der Gedanke, dünner zu werden.",
     "Wenn ich Sport treibe, denke ich an den Kalorienverbrauch.",
     "Menschen in meinem Umfeld sagen, dass ich zu dünn bin.",
     "Die Gedanken an mein Körperfett lassen mich nicht los.",
@@ -25,7 +25,7 @@
     "Ich halte mich an eine Diät.",
     "Ich mag das Gefühl der Leere in meinem Magen.",
     "Nach dem Essen verspüre ich einen starken Drang, mich zu erbrechen.",
-    "Es bereitet mir Freude, neue und leckere Gerichte zu probieren."
+    "Ich probiere gern neue, reichhaltige und kalorienreiche Gerichte."
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Eine Diät kann sowohl ein Aspekt eines gesunden Lebensstils als auch ein Anzeichen für Essstörungen wie Anorexie, Orthorexie oder Bulimie sein. Strenge Diäten sind oft mit übermäßigem Kontrollzwang beim Essen sowie Ängsten bezüglich des Gewichts und des Aussehens verbunden.",
-      "fact": "Studien zeigen, dass etwa 50 % der Menschen, die eine Diät machen, eine Essstörung entwickeln. Dies unterstreicht, wie wichtig es ist, die Risiken von Diäten zu erkennen und Hilfe zu suchen, wenn Probleme auftreten."
+      "fact": "Studien bringen strenge Diäten mit einem erhöhten Risiko für Essstörungen in Verbindung. Dies unterstreicht, wie wichtig es ist, die Risiken von Diäten zu erkennen und Hilfe zu suchen, wenn Probleme auftreten."
     },
     "23": {
       "text": "Für manche Menschen kann sich das Gefühl eines leeren Magens mit Erfolg und Selbstkontrolle verbinden. Dieser Zustand kann die Angst vorübergehend lindern und das Gefühl vermitteln, ein Ziel erreicht zu haben – besonders dann, wenn dieses Ziel mit Gewichtsverlust verbunden ist.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Immer",
+    "usually": "Meistens",
     "often": "Häufig",
+    "sometimes_or_less": "Manchmal, selten oder nie",
+    "often_or_always": "Häufig oder immer",
+    "sometimes": "Manchmal",
     "seldom": "Selten",
     "never": "Nie"
   },

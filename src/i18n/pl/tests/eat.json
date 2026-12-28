@@ -2,15 +2,15 @@
   "steps": [
     "Przeraża mnie myśl, że mogę przybrać na wadze",
     "Odmawiam sobie jedzenia, nawet gdy czuję głód",
-    "Zauważam, że często myślę o jedzeniu",
-    "Zdarzały mi się napady objadania się, podczas których nie udawało mi się panować nad sobą.",
+    "Zauważam, że moje myśli krążą wokół jedzenia",
+    "Miewam napady objadania się, podczas których nie mogę przestać",
     "Dzielę jedzenie na talerzu na bardzo małe kawałki",
     "Dobrze wiem, ile kalorii mają produkty, które jem",
     "Unikam produktów zawierających węglowodany, na przykład chleba, ziemniaków albo ryżu",
     "Czuję, że inni woleliby widzieć, że jem więcej",
-    "Po jedzeniu czuję mdłości",
+    "Po jedzeniu wymiotuję",
     "Po jedzeniu zalewa mnie poczucie winy",
-    "Ciągle myślę o tym, jak schudnąć",
+    "Zaprząta mnie myśl o tym, żeby schudnąć",
     "Kiedy ćwiczę, myślę o spalaniu kalorii",
     "Inni mówią, że moja waga jest zbyt niska",
     "Nie potrafię uwolnić się od myśli o tkance tłuszczowej w moim ciele",
@@ -25,7 +25,7 @@
     "Jestem na diecie",
     "Lubię uczucie pustki w żołądku",
     "Po jedzeniu pojawia się u mnie silny impuls, żeby wywołać wymioty",
-    "Sprawia mi przyjemność próbowanie nowych i smacznych potraw"
+    "Lubię próbować nowych, sycących i kalorycznych potraw"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Bycie na diecie może być elementem dbania o zdrowy styl życia, ale może też sygnalizować zaburzenia odżywiania, takie jak anoreksja, ortoreksja czy bulimia. Surowe diety często wiążą się z nadmierną kontrolą jedzenia oraz lękiem dotyczącym wagi i wyglądu.",
-      "fact": "Badania pokazują, że około 50% osób stosujących diety rozwija zaburzenia odżywiania. Podkreśla to, jak ważna jest świadomość ryzyka związanego z dietami oraz szukanie pomocy, gdy pojawiają się trudności."
+      "fact": "Badania wiążą restrykcyjne diety z wyższym ryzykiem zaburzeń odżywiania. Podkreśla to, jak ważna jest świadomość ryzyka związanego z dietami oraz szukanie pomocy, gdy pojawiają się trudności."
     },
     "23": {
       "text": "Dla niektórych osób uczucie pustego żołądka może kojarzyć się z sukcesem i samokontrolą. Może na krótko zmniejszać lęk i dawać poczucie osiągnięcia celu, szczególnie gdy celem jest utrata wagi.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Zawsze",
+    "usually": "Zazwyczaj",
     "often": "Często",
+    "sometimes_or_less": "Czasami, rzadko lub nigdy",
+    "often_or_always": "Często lub zawsze",
+    "sometimes": "Czasami",
     "seldom": "Rzadko",
     "never": "Nigdy"
   },
@@ -152,7 +156,7 @@
   },
   "description": {
     "text": [
-      "Ten test opiera się na Eating Attitudes Test (EAT-26), opracowanym w Clark Institute of Psychiatry w Toronto i szeroko stosowanym przez specjalistów na całym świecie do oceny zachowań związanych z jedzeniem. Pomaga zauważyć możliwe trudności związane z anoreksją, bulimią, restrykcyjnym ograniczaniem jedzenia i kompulsywnym objadaniem się."
+      "Ten test opiera się na Eating Attitudes Test (EAT-26), opracowanym w Clarke Institute of Psychiatry w Toronto i szeroko stosowanym przez specjalistów na całym świecie do oceny zachowań związanych z jedzeniem. Pomaga zauważyć możliwe trudności związane z anoreksją, bulimią, restrykcyjnym ograniczaniem jedzenia i kompulsywnym objadaniem się."
     ]
   }
 }

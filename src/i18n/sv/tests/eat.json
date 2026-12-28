@@ -2,15 +2,15 @@
   "steps": [
     "Tanken på att gå upp i vikt skrämmer mig",
     "Jag avstår från mat även när jag är hungrig",
-    "Jag märker att jag ofta tänker på mat",
-    "Jag har haft perioder av hetsätning då jag inte kunde kontrollera mig själv",
+    "Jag märker att mina tankar kretsar kring mat",
+    "Jag hetsäter och känner att jag inte kan sluta",
     "Jag delar maten på tallriken i mycket små bitar",
     "Jag vet noga hur många kalorier maten jag äter innehåller",
     "Jag undviker mat som innehåller kolhydrater, till exempel bröd, potatis eller ris",
     "Jag känner att andra skulle föredra om jag åt mer",
-    "Jag mår illa efter måltider",
+    "Jag kräks efter att ha ätit",
     "Jag känner stark skuld efter att ha ätit",
-    "Jag tänker konstant på hur jag kan gå ner i vikt",
+    "Tanken på att bli smalare upptar mig",
     "Jag tänker på att förbränna kalorier när jag tränar",
     "Andra människor påpekar att jag är för smal",
     "Jag är upptagen av tankar om fettet på min kropp",
@@ -25,7 +25,7 @@
     "Jag följer en diet",
     "Jag tycker om känslan av en tom mage",
     "Efter måltider känner jag en stark impuls att kräkas",
-    "Jag njuter av att prova nya och smakrika rätter"
+    "Jag tycker om att prova nya, mäktiga och kaloririka rätter"
   ],
   "steps_description": {
     "0": {
@@ -111,7 +111,7 @@
     },
     "22": {
       "text": "Att följa en diet kan vara både en positiv aspekt av en hälsosam livsstil och ett tecken på ätstörningar som anorexi, ortorexi eller bulimi. Strikta dieter associeras ofta med överdriven kontroll över mat och ångest kring vikt och utseende.",
-      "fact": "Forskning visar att cirka 50% av personer som går på diet utvecklar ätstörningar. Detta understryker vikten av att vara medveten om risker förknippade med dieter och behovet av att söka hjälp vid problem."
+      "fact": "Forskning kopplar strikt bantning till en ökad risk för ätstörningar. Detta understryker vikten av att vara medveten om risker förknippade med dieter och behovet av att söka hjälp vid problem."
     },
     "23": {
       "text": "För vissa personer kan känslan av en tom mage associeras med framgång och självkontroll. Detta tillstånd kan tillfälligt minska ångest och ge en känsla av måluppfyllelse, särskilt om målet är relaterat till viktminskning.",
@@ -127,7 +127,11 @@
   },
   "variants": {
     "always": "Alltid",
+    "usually": "Oftast",
     "often": "Ofta",
+    "sometimes_or_less": "Ibland, sällan eller aldrig",
+    "often_or_always": "Ofta eller alltid",
+    "sometimes": "Ibland",
     "seldom": "Sällan",
     "never": "Aldrig"
   },
