@@ -34,7 +34,7 @@ function availableLangs(): string[] {
   );
 }
 
-const WELCOME_KEYS = ['greeting', 'greetingNamed', 'intro', 'lead', 'outro', 'question', 'tiles'];
+const WELCOME_KEYS = ['greeting', 'greetingNamed', 'intro', 'lead', 'cardsLead', 'outro', 'question', 'tiles'];
 const TILE_KEYS = ['memory', 'personal', 'summary', 'model'];
 const TILE_LEAF_KEYS = ['title', 'text'];
 const QUICK_REPLY_KEYS = ['fallback', 'goals'];
@@ -114,7 +114,7 @@ describe('разговорник главного чата (welcome.json)', () =
     for (const goal of GOAL_KEYS) {
       expect(Object.keys(ru.quickReplies.goals[goal]).sort()).toEqual([...PROBLEM_KEYS].sort());
     }
-    expect(ruStructure.length).toBe(83);
+    expect(ruStructure.length).toBe(84);
   });
 
   test('RU: каждый лист — непустая обрезанная строка', () => {

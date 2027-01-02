@@ -346,7 +346,7 @@ bun scripts/canonicalize-media-paths.ts   # медиа-пути (img/video): с�
 bun test                           # тесты state/диффа/валидации/дерева
 ```
 
-Разговорник главного чата `src/i18n/<lang>/main_chat/welcome.json` (83 листа:
+Разговорник главного чата `src/i18n/<lang>/main_chat/welcome.json` (84 листа:
 welcome-экран + 69 чипов быстрых ответов; раздаётся
 `/api/mindhealth/<lang>/main_chat/welcome.json`) защищён тестом
 `tests/main-chat-welcome.test.ts`: точная структура ключей по RU-эталону,
